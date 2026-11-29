@@ -9,6 +9,10 @@ permalink: /updates/
 
 # Updates
 
+**2026-11-29**
+
+- Restored *Keli Ḥemda* (Isaac ibn al-Aḥdab, late 14th c.), a description of the construction and use of an equatorium, an instrument for computing planetary positions geometrically.
+
 **2026-11-27**
 
 - Added *De Opere Dei Creationis* (Helisaeus Roeslin, 1597): a complete account of the created world in numbered theses, closing with the systems of Ptolemy, Copernicus, Ursus and Tycho set beside the author's own.
@@ -20,13 +24,13 @@ permalink: /updates/
 - Added the second part of Riccioli's *Almagestum Novum* (1651), Books VIII–X, with its 126 arguments for and against the Earth's motion.
 - Each work's page now says when this is the first English translation, or the first complete one.
 
+<!-- The most recent entries live in the README and are spliced in above
+     this archive by publish.py. Age an entry out by moving it here. -->
+
 **2026-11-03**
 
 - Added four works on the instruments of computation and observation around Tycho Brahe: his own *Triangulorum Planorum et Sphaericorum Praxis Arithmetica* (1591), the working manual of trigonometry behind the Uraniborg observations; the *Fundamentum Astronomicum* (Nicolaus Reimers Ursus, 1588), whose world system Tycho accused Ursus of stealing from him; and the *Observationes Hassiacae* (ed. Willebrord Snellius, 1618), the Kassel observations of Landgrave Wilhelm IV, the other great body of precision observation from before the telescope.
 - Added the first part of Giovanni Battista Riccioli's *Almagestum Novum* (1651), Books I–VII, with the map of the Moon whose crater names astronomers still use.
-
-<!-- The most recent entries live in the README and are spliced in above
-     this archive by publish.py. Age an entry out by moving it here. -->
 
 **2026-10-29**
 

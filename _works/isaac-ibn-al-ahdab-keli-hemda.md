@@ -4,7 +4,7 @@ title: "Keli Ḥemda"
 work_author: "R. Isaac ibn al-Aḥdab"
 author_slug: "isaac-ibn-al-ahdab"
 author_url: "/authors/isaac-ibn-al-ahdab/"
-date_label: "late 14th c. (composition; this is a later manuscript copy)"
+date_label: "late 14th c."
 seo:
   type: WebPage
 permalink: /works/isaac-ibn-al-ahdab-keli-hemda/
@@ -13,6 +13,7 @@ seo_title: "Keli Ḥemda (late 14th c.) by Isaac ibn al-Aḥdab: English Transla
 pdf: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda.pdf"
 footnotes: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda_Footnotes.pdf"
 grade: "reading"
+first_translation: "First complete English translation"
 source_title: "Gallica / BnF — Hébreu 1031, ff. 208r–215v"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b10539303j"
 more_by_author:

@@ -12,6 +12,7 @@ permalink: /works/helisaeus-roeslin-de-opere-dei-creationis/
 description: "Five systems of the world set side by side in 1597: Ptolemy, Copernicus, Ursus, Tycho and the author's own, in which the planets circle a moving Sun."
 seo_title: "De Opere Dei Creationis (1597) by Helisaeus Roeslin: English Translation"
 pdf: "https://books.arsastronomica.com/Helisaeus_Roeslin_De_Opere_Dei_Creationis.pdf"
+footnotes: "https://books.arsastronomica.com/Helisaeus_Roeslin_De_Opere_Dei_Creationis_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
 source_title: "Universitäts- und Landesbibliothek Sachsen-Anhalt, Halle Saale — shelfmark Ig 2800; urn:nbn:de:gbv:3:1-348324; doi:10.25673/opendata2-3379"

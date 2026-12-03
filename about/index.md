@@ -11,7 +11,7 @@ permalink: /about/
 
 Translations are produced with an automated, AI-assisted pipeline that takes each text through a multi-stage workflow before final collation. For technical details, see the translator's [translation-pipeline](https://github.com/sweisman/translation-pipeline) repo.
 
-The translations available here are prepublication texts: substantially complete and nearly publication-ready, with diagrams and illustrations still in progress.
+The translations available here are prepublication texts: substantially complete and nearly publication-ready, with diagrams and illustrations still in progress. Each work's page says whether this is the first English translation of it, or the first complete one, and links a companion PDF of editorial footnotes alongside the translation.
 
 ## Reading grade, not citation grade
 
@@ -22,6 +22,8 @@ It is useful to distinguish between two standards for this kind of work.
 **Citation grade** is stricter. It means that every line has been independently checked against the printed or manuscript page and that the remaining uncertainties are known and explicitly recorded. That is the standard required before a translation can be treated as a critical scholarly text.
 
 Eight works in this corpus are citation grade: the Maharal's *Be'er HaGolah*, David Gans's *Nechmad VeNa'im*, Riccioli's *Astronomia Reformata*, R. Chaim Vital's *Sefer HaTechunah*, Tycho Brahe's *Astronomiae Instauratae Progymnasmata* and *De Mundi Aetherei Recentioribus Phaenomenis*, Scheiner's *Rosa Ursina sive Sol* and Longomontanus's *Astronomia Danica*, each read complete against its source. The rest are reading grade and are not offered as more. Where a passage in them carries scholarly weight, it should be checked against the original source, which is linked from every work's page.
+
+Fourteen of the reading-grade works have had part of that stricter check, and their PDFs open with a note headed "This edition has been checked at citation grade." A stratified sample of each was re-read from the original page by readers given no sight of the translation, and every disagreement in the layer a citing reader depends on -- figures, names, headings, whether a passage is present at all -- was settled against the page before publication. As the note itself says, that is a claim about a sample, not about every line. A work is listed as citation grade here only once all of it has been read against the source.
 
 Grade records how thoroughly a translation was checked, not how it was produced. *Be'er HaGolah* reached citation grade without being retranslated -- the text was independently re-read and adjudicated.
 
@@ -68,7 +70,7 @@ For final verification, the page itself has to be read.
 
 ## What is possible
 
-One work has now been carried the whole way. The Maharal's *Be'er HaGolah* was collated clause by clause against the Hebrew -- 5,711 sentences, the complete book rather than a sample.
+The first work carried the whole way was the Maharal's *Be'er HaGolah*. It was collated clause by clause against the Hebrew -- 5,711 sentences, the complete book rather than a sample.
 
 That pass found 38 defects, four of which changed meaning. All were fixed. About 1,150 citations were checked against the verses themselves rather than against their labels, and none was wrong. Several hundred enumerations -- a fourteen-member derashah, a seven-tradent sugya, the seven Noahide commandments -- were counted in Hebrew against English, and every one was complete. The only text dropped anywhere in the book was at word scale: two words and one relative clause. Where the copy-text diverges from the Masoretic text or the received Gemara, the translation follows the copy-text, consistently throughout.
 
@@ -76,7 +78,7 @@ The four meaning-changing defects are the argument for reading all of it rather 
 
 One qualification on these figures: this work was translated from a fully digitized Hebrew text rather than from page images, so none of its defects originate in a misread scan. The rates in the table above are dominated by what the scan destroyed. This pass measures something else -- what survives translation when the source text itself is not in doubt.
 
-The result is a text whose remaining uncertainties are written down rather than assumed absent. Bringing another book to that standard takes the same thing: reading all of it against the source. The pipeline makes producing the first English text cheap enough that this final pass is the affordable part.
+The result is a text whose remaining uncertainties are written down rather than assumed absent. Eight works have now reached that standard, each the same way: by reading all of it against the source. The pipeline makes producing the first English text cheap enough that this final pass is the affordable part.
 
 ## Fidelity and readability
 

@@ -8,15 +8,19 @@ seo:
   type: WebPage
 permalink: /works/unknown-mishnat-hamiddot/
 description: "The earliest known Hebrew geometry: terse rules of measurement, each with a figure and a worked example, and an early value for π. Its date is disputed."
-seo_title: "Mishnat HaMiddot (c. 150–850 CE): English Translation"
+seo_title: "Mishnat HaMiddot (The Mishnah of Measures, c. 150–850 CE): English Translation"
 pdf: "https://books.arsastronomica.com/Unknown_Mishnat_HaMiddot.pdf"
+aka: "The Mishnah of Measures · Mishnat ha-Middot"
+topics:
+  - title: "Mathematics, Geometry and Measurement"
+    url: "/topics/mathematics-and-geometry/"
 redirect_from:
   - "/works/unknown-mishnat-ha-middot/"
 footnotes: "https://books.arsastronomica.com/Unknown_Mishnat_HaMiddot_Footnotes.pdf"
 grade: "reading"
 source_title: "HebrewBooks.org — ID 39044"
 source_url: "https://hebrewbooks.org/39044"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/unknown-mishnat-hamiddot/#book\",\"name\":\"Mishnat HaMiddot\",\"url\":\"https://arsastronomica.com/works/unknown-mishnat-hamiddot/\",\"inLanguage\":\"en\",\"description\":\"The earliest known Hebrew geometry: terse rules of measurement, each with a figure and a worked example, and an early value for π. Its date is disputed.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Mishnat HaMiddot\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Unknown_Mishnat_HaMiddot.pdf\",\"encodingFormat\":\"application/pdf\"},\"isBasedOn\":\"https://hebrewbooks.org/39044\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Works\",\"item\":\"https://arsastronomica.com/works/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Mishnat HaMiddot\",\"item\":\"https://arsastronomica.com/works/unknown-mishnat-hamiddot/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/unknown-mishnat-hamiddot/#book\",\"name\":\"Mishnat HaMiddot\",\"url\":\"https://arsastronomica.com/works/unknown-mishnat-hamiddot/\",\"inLanguage\":\"en\",\"description\":\"The earliest known Hebrew geometry: terse rules of measurement, each with a figure and a worked example, and an early value for π. Its date is disputed.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Mishnat HaMiddot\",\"alternateName\":[\"The Mishnah of Measures\",\"Mishnat ha-Middot\"]},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Unknown_Mishnat_HaMiddot.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Mishnah of Measures\",\"Mishnat ha-Middot\"],\"isBasedOn\":\"https://hebrewbooks.org/39044\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Works\",\"item\":\"https://arsastronomica.com/works/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Mishnat HaMiddot\",\"item\":\"https://arsastronomica.com/works/unknown-mishnat-hamiddot/\"}]}]}"
 ---
 
 The earliest known Hebrew treatise on geometry — a concise practical manual of
@@ -55,3 +59,9 @@ product of the Arabic scientific world.
 
 This volume presents Moritz Steinschneider's critical edition (Berlin, 1864), where
 the work appears under the title *Mischnat ha-Middot*.
+
+## From the translation
+
+> §1. There are five kinds [of figures] among the quadrilaterals, and these they are: There is one that is straight [equal] in its sides and in its angles. §2 [ב']. And there is one that is unequal [varied] in its sides and straight in its angles. §3 [ג']. And there is one that is straight in its sides and unequal in its angles. §4 [ד']. And there is one that is straight in its sides and in its angles but its two lengths are equal apart and its two breadths apart [a rectangle: opposite sides equal]. §5 [ה']. And there is one that is unequal in its sides and in its angles altogether [an irregular quadrilateral].
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Unknown_Mishnat_HaMiddot.pdf)

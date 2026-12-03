@@ -10,8 +10,12 @@ seo:
   type: WebPage
 permalink: /works/david-gans-nechmad-venaim/
 description: "A Hebrew textbook of astronomy by a man who visited Tycho Brahe's observatory, with the author's own preface restored from a single surviving prospectus."
-seo_title: "Nechmad VeNa'im (c. 1613) by David Gans: English Translation"
+seo_title: "Nechmad VeNa'im (Pleasant and Delightful, c. 1613) by David Gans: English Translation"
 pdf: "https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim.pdf"
+aka: "Pleasant and Delightful · Nehmad ve-Naim"
+topics:
+  - title: "Hebrew Science in the Early Modern Age"
+    url: "/topics/early-modern-hebrew-science/"
 redirect_from:
   - "/works/david-gans-nechmad-ve-naim/"
 footnotes: "https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim_Footnotes.pdf"
@@ -24,7 +28,7 @@ more_by_author:
   - title: "Tzemach David"
     url: "/works/david-gans-tzemach-david/"
     date: "1592"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/david-gans-nechmad-venaim/#book\",\"name\":\"Nechmad VeNa'im\",\"url\":\"https://arsastronomica.com/works/david-gans-nechmad-venaim/\",\"inLanguage\":\"en\",\"description\":\"A Hebrew textbook of astronomy by a man who visited Tycho Brahe's observatory, with the author's own preface restored from a single surviving prospectus.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Nechmad VeNa'im\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/david-gans/#person\"},\"datePublished\":\"1613\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/david-gans/#person\",\"name\":\"David Gans\",\"url\":\"https://arsastronomica.com/authors/david-gans/\"},\"isBasedOn\":\"https://www.nli.org.il/en/books/NNL_ALEPH990011964030205171/NLI\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"David Gans\",\"item\":\"https://arsastronomica.com/authors/david-gans/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Nechmad VeNa'im\",\"item\":\"https://arsastronomica.com/works/david-gans-nechmad-venaim/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/david-gans-nechmad-venaim/#book\",\"name\":\"Nechmad VeNa'im\",\"url\":\"https://arsastronomica.com/works/david-gans-nechmad-venaim/\",\"inLanguage\":\"en\",\"description\":\"A Hebrew textbook of astronomy by a man who visited Tycho Brahe's observatory, with the author's own preface restored from a single surviving prospectus.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Nechmad VeNa'im\",\"alternateName\":[\"Pleasant and Delightful\",\"Nehmad ve-Naim\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/david-gans/#person\"},\"datePublished\":\"1613\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Pleasant and Delightful\",\"Nehmad ve-Naim\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/david-gans/#person\",\"name\":\"David Gans\",\"url\":\"https://arsastronomica.com/authors/david-gans/\"},\"isBasedOn\":\"https://www.nli.org.il/en/books/NNL_ALEPH990011964030205171/NLI\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"David Gans\",\"item\":\"https://arsastronomica.com/authors/david-gans/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Nechmad VeNa'im\",\"item\":\"https://arsastronomica.com/works/david-gans-nechmad-venaim/\"}]}]}"
 ---
 
 A Hebrew textbook of astronomy that presents the Ptolemaic model of the heavens
@@ -90,3 +94,11 @@ bracketed front and back by editorial notice, so that no reader can mistake the
 1612 leaves for part of the 1743 printing; the modern edition's section numbers
 are kept so passages can be cited; and nothing within the insertion is reordered
 or abridged, the gap at §§1–2 being the damage to the prospectus's first leaf.
+
+## From the translation
+
+> Most of the sages agreed that beneath the sphere of the moon there are found four elements, one above the other. These are: fire (א"ש), air (רו"ח), water (מי"ם), and earth (עפ"ר) — their mnemonic, from top to bottom, being ארמ"ע. And the nature of each of them is that it surrounds its fellow that lies beneath it on every side. (Explanation [פירש]: six directions — four sides, namely right and left, front and back, and up and down; you might call these the four directions of the world, together with up and down. Thus their extremities are, as it were, filled with every corporeal thing in the world.)
+>
+> I shall set out for you the order of the four elements according to their place and their surroundings, one above the other. We shall begin with the lowest element, which is the sphere of the earth; and after that [we shall treat] the remaining three elements that are above [it]; [and from there] we ascend heavenward and take up the nine firmaments and celestial spheres, one above the other.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim.pdf)

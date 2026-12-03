@@ -10,14 +10,18 @@ seo:
   type: WebPage
 permalink: /works/pedro-nunes-opera/
 description: "The mathematics of sailing a constant bearing, the twilight treatise that introduced the nonius, and a demolition of Oronce Finé."
-seo_title: "Opera (1573) by Pedro Nunes: English Translation"
+seo_title: "Opera (Collected Works, 1573) by Pedro Nunes: English Translation"
 pdf: "https://books.arsastronomica.com/Pedro_Nunes_Opera.pdf"
+aka: "Collected Works · Petri Nonii Salaciensis Opera"
+topics:
+  - title: "Mathematics, Geometry and Measurement"
+    url: "/topics/mathematics-and-geometry/"
 footnotes: "https://books.arsastronomica.com/Pedro_Nunes_Opera_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
 source_title: "Internet Archive — bub_gb_N7WJTq-MwDQC"
 source_url: "https://archive.org/details/bub_gb_N7WJTq-MwDQC"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/pedro-nunes-opera/#book\",\"name\":\"Opera (Coimbra, 1573)\",\"url\":\"https://arsastronomica.com/works/pedro-nunes-opera/\",\"inLanguage\":\"en\",\"description\":\"The mathematics of sailing a constant bearing, the twilight treatise that introduced the nonius, and a demolition of Oronce Finé.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Opera (Coimbra, 1573)\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/pedro-nunes/#person\"},\"datePublished\":\"1573\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Pedro_Nunes_Opera.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/pedro-nunes/#person\",\"name\":\"Pedro Nunes\",\"url\":\"https://arsastronomica.com/authors/pedro-nunes/\"},\"isBasedOn\":\"https://archive.org/details/bub_gb_N7WJTq-MwDQC\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Pedro Nunes\",\"item\":\"https://arsastronomica.com/authors/pedro-nunes/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Opera (Coimbra, 1573)\",\"item\":\"https://arsastronomica.com/works/pedro-nunes-opera/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/pedro-nunes-opera/#book\",\"name\":\"Opera (Coimbra, 1573)\",\"url\":\"https://arsastronomica.com/works/pedro-nunes-opera/\",\"inLanguage\":\"en\",\"description\":\"The mathematics of sailing a constant bearing, the twilight treatise that introduced the nonius, and a demolition of Oronce Finé.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Opera (Coimbra, 1573)\",\"alternateName\":[\"Collected Works\",\"Petri Nonii Salaciensis Opera\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/pedro-nunes/#person\"},\"datePublished\":\"1573\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Pedro_Nunes_Opera.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Collected Works\",\"Petri Nonii Salaciensis Opera\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/pedro-nunes/#person\",\"name\":\"Pedro Nunes\",\"url\":\"https://arsastronomica.com/authors/pedro-nunes/\",\"alternateName\":[\"Petrus Nonius\"]},\"isBasedOn\":\"https://archive.org/details/bub_gb_N7WJTq-MwDQC\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Pedro Nunes\",\"item\":\"https://arsastronomica.com/authors/pedro-nunes/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Opera (Coimbra, 1573)\",\"item\":\"https://arsastronomica.com/works/pedro-nunes-opera/\"}]}]}"
 ---
 
 The collected Latin works of Pedro Nunes (1502–1578), Cosmógrafo-Mor of Portugal
@@ -75,3 +79,13 @@ The translated source is the 1573 Coimbra printing, the last and fullest gatheri
 of Nunes's Latin works and the one he prepared himself. The full title page runs
 to a paragraph, naming each treatise in turn; the volume is cited in the
 scholarship simply as his *Opera*.
+
+## From the translation
+
+> In the year of salvation 1530 that distinguished man Martinus Alphonsus à Sosa [Martim Afonso de Sousa], by order of our most invincible king, sailed with a fleet toward the winter sunset, as far as the Silver River [*argenteum fluuium*, the River Plate]. Returning to Portugal in the third year of his voyage, he told me how carefully and how diligently he had investigated the positions of places, and that he had nevertheless met with a number of things that astonished him.
+>
+> First, that on the days of the equinox he had observed the sun at its rising and at its setting, and had seen that it rose at *Leste* and set at *Oeste*. He therefore asked me — and pressed me hard — why it is that, as long as we hold a course to *Leste* while at sea, we stay upon one and the same parallel and can never reach the equinoctial circle, toward which we keep the ship's prow perpetually directed as we sail in that way.
+>
+> He said, besides, that he had reached a southern latitude of 35 degrees while the sun was at the beginning of Capricorn, and that on the very day of the winter solstice he had seen it rise at *Sueste* with a quarter of *Leste* (that is, one point toward the east) and set at *Sudoeste* with a quarter of *Oeste*; and he admitted that he did not know the cause of this. For the rising in southern regions, when the sun moves through the southern signs, ought to be such as it is in northern regions when it moves through the northern ones. Now at north latitude 35 degrees, when the sun is at the beginning of Cancer, it rises at *Nordeste* with a quarter of *Leste*; therefore at a southern latitude of the same 35 degrees, when the sun is at the beginning of Capricorn, it ought likewise to rise at *Nordeste* with a quarter of *Leste*.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Pedro_Nunes_Opera.pdf)

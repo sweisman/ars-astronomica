@@ -11,7 +11,7 @@ jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Collectio
 
 # The corpus
 
-All 62 works. Each title opens a page about the work; the PDF link under it is the translation itself. [Browse by author instead](/authors/).
+All 62 works. Each title opens a page about the work; the PDF link under it is the translation itself. Browse [by author](/authors/) or [by subject](/topics/) instead.
 
 | Date | Author | Work | Source | Description |
 | -------- | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

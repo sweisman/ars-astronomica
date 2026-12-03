@@ -9,8 +9,12 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-thesaurus-observationum-tomus-tertius/
 description: "Tycho's observation logs for 1590 to 1595, the last full years of the Hven observatory."
-seo_title: "Thesaurus Observationum, Tomus Tertius (1590–1595) by Tycho Brahe: English Translation"
+seo_title: "Thesaurus Observationum, Tomus Tertius (Treasury of Observations, Volume III, 1590–1595) by Tycho Brahe: English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf"
+aka: "Treasury of Observations, Volume III"
+topics:
+  - title: "Tycho Brahe and His Circle"
+    url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -41,7 +45,7 @@ more_by_author:
   - title: "Triangulorum Planorum et Sphaericorum Praxis Arithmetica"
     url: "/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/"
     date: "1591"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/#book\",\"name\":\"Thesaurus Observationum, Tomus Tertius\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs for 1590 to 1595, the last full years of the Hven observatory.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Tertius\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\"},\"isBasedOn\":\"https://archive.org/details/operaomniaedidit12brahuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Tertius\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/#book\",\"name\":\"Thesaurus Observationum, Tomus Tertius\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs for 1590 to 1595, the last full years of the Hven observatory.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Tertius\",\"alternateName\":[\"Treasury of Observations, Volume III\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Treasury of Observations, Volume III\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\",\"alternateName\":[\"Tyge Ottesen Brahe\"]},\"isBasedOn\":\"https://archive.org/details/operaomniaedidit12brahuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Tertius\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-tertius/\"}]}]}"
 ---
 
 For twenty-one years on the island of Hven, and afterwards in Bohemia, Tycho
@@ -72,3 +76,11 @@ The source is volume XII of Dreyer's *Tychonis Brahe Dani Opera Omnia*
 and [*Tomus Secundus*](/works/tycho-brahe-thesaurus-observationum-tomus-secundus/);
 the record continues in
 [*Tomus Quartus*](/works/tycho-brahe-thesaurus-observationum-tomus-quartus/).
+
+## From the translation
+
+> From this it is gathered that this eclipse of the Sun began at 6<sup>h</sup> 50<sup>m</sup> [H. 6 M. 50] and ended at 9<sup>h</sup> 0<sup>m</sup> [H. 9 M. 0]. It therefore lasted 2 hours 10 minutes [per horas 2 M. 10]. And at least a third part of the Sun was eclipsed, at most 4 digits. Hence the tables, which give twice as much, namely about 9 digits, are too far astray. And these results hold quite precisely and can safely be trusted, for the sky was exceptionally clear. [Ex his colligitur, incepiſse hanc Eclipſin ⊙ H. 6 M. 50 & deſiiſse H. 9 M. 0. Durauit itaque per horas 2 M. 10. Et eclipſabatur ſaltem de ⊙ tertia pars, ad ſummum 4 digiti. Ideoque in tabulis duplo plus ponentibus vtpote digitos ferme 9 nimium aberratur. Atque hæc ſatis præciſe ſe ita habent, quibus tuto licet fidere, erat enim apprime ſerenum.]
+>
+> The middle of this eclipse was at about 7<sup>h</sup> 55<sup>m</sup> [7ᴴ 55ᴹ]. From this it will be possible to reason about the parallaxes of the Moon. Or rather, seek the middle itself from the beginning and the end, by the course of the Moon relative to the ecliptic [per ductum ☾ ad eclipticam].
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf)

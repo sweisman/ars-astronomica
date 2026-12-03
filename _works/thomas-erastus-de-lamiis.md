@@ -10,14 +10,18 @@ seo:
   type: WebPage
 permalink: /works/thomas-erastus-de-lamiis/
 description: "A physician grants that witches exist and deserve death, then dismantles, on medical and physical grounds, nearly every marvel attributed to them."
-seo_title: "De Lamiis (1578) by Thomas Erastus: English Translation"
+seo_title: "De Lamiis (On Witches, 1578) by Thomas Erastus: English Translation"
 pdf: "https://books.arsastronomica.com/Thomas_Erastus_De_Lamiis.pdf"
+aka: "On Witches · Disputatio de Lamiis seu Strigibus"
+topics:
+  - title: "Witchcraft and Demonology"
+    url: "/topics/witchcraft-and-demonology/"
 footnotes: "https://books.arsastronomica.com/Thomas_Erastus_De_Lamiis_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
 source_title: "Gallica / Bibliothèque nationale de France — ark:/12148/bpt6k1093221 BnF, dép. Philosophie, histoire, sciences de l'homme, D-39257"
 source_url: "https://gallica.bnf.fr/ark:/12148/bpt6k1093221"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/thomas-erastus-de-lamiis/#book\",\"name\":\"De Lamiis\",\"url\":\"https://arsastronomica.com/works/thomas-erastus-de-lamiis/\",\"inLanguage\":\"en\",\"description\":\"A physician grants that witches exist and deserve death, then dismantles, on medical and physical grounds, nearly every marvel attributed to them.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"De Lamiis\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/thomas-erastus/#person\"},\"datePublished\":\"1578\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Thomas_Erastus_De_Lamiis.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/thomas-erastus/#person\",\"name\":\"Thomas Erastus\",\"url\":\"https://arsastronomica.com/authors/thomas-erastus/\"},\"isBasedOn\":\"https://gallica.bnf.fr/ark:/12148/bpt6k1093221\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Thomas Erastus\",\"item\":\"https://arsastronomica.com/authors/thomas-erastus/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"De Lamiis\",\"item\":\"https://arsastronomica.com/works/thomas-erastus-de-lamiis/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/thomas-erastus-de-lamiis/#book\",\"name\":\"De Lamiis\",\"url\":\"https://arsastronomica.com/works/thomas-erastus-de-lamiis/\",\"inLanguage\":\"en\",\"description\":\"A physician grants that witches exist and deserve death, then dismantles, on medical and physical grounds, nearly every marvel attributed to them.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"De Lamiis\",\"alternateName\":[\"On Witches\",\"Disputatio de Lamiis seu Strigibus\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/thomas-erastus/#person\"},\"datePublished\":\"1578\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Thomas_Erastus_De_Lamiis.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"On Witches\",\"Disputatio de Lamiis seu Strigibus\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/thomas-erastus/#person\",\"name\":\"Thomas Erastus\",\"url\":\"https://arsastronomica.com/authors/thomas-erastus/\",\"alternateName\":[\"Thomas Lieber\",\"Thomas Lüber\"]},\"isBasedOn\":\"https://gallica.bnf.fr/ark:/12148/bpt6k1093221\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Thomas Erastus\",\"item\":\"https://arsastronomica.com/authors/thomas-erastus/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"De Lamiis\",\"item\":\"https://arsastronomica.com/works/thomas-erastus-de-lamiis/\"}]}]}"
 ---
 
 Thomas Erastus (Thomas Lieber, 1524–1583) was professor of medicine at
@@ -48,3 +52,10 @@ of them, Nicolas Jacquier's
 [*Flagellum Haereticorum Fascinariorum*](/works/nicolas-jacquier-flagellum-haereticorum-fascinariorum/) and Martín de Arles's
 [*Tractatus de Superstitionibus*](/works/martin-de-arles-tractatus-de-superstitionibus/), are also in this corpus, as is Bartolomeo
 Spina's [*Quaestio de Strigibus*](/works/bartolomeo-spina-quaestio-de-strigibus/).
+
+## From the translation
+
+> The third meaning of τῆς φαρμακείας [Greek: τῆς φαρμακείας (tēs pharmakeias, "of *pharmakeia*")] is somewhat more general: it is used for every kind of enchantment [incantatione], in whatever manner or with whatever instruments it is performed, and for whatever end it is practised — unless perhaps it does not include necromancy [Necromantium] and the other kinds of divination. Between this meaning and the second the difference is almost solely this: in the *veneficium* of love [amoris veneficio] everything is done only to win love, whether it is accomplished by a spell [carmine] or by any other means; in the third, everything — and sometimes the very same things — is employed, but the ends differ from case to case. And yet even
+> love incantations [amorum incantamenta] — I mean those that are not drunk and are not applied to the body — were sometimes used for the purpose of killing a lover [amasius] who refused to come back. So the difference between the two meanings is very slight, and what is said of the second kind can rightly be said of the third as well.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Thomas_Erastus_De_Lamiis.pdf)

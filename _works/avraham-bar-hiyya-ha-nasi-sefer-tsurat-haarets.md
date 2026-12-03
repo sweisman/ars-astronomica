@@ -10,8 +10,12 @@ seo:
   type: WebPage
 permalink: /works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/
 description: "One of the first scientific works written in Hebrew rather than Arabic: the shape of the cosmos, the paths of Sun and Moon, and the inhabited world."
-seo_title: "Sefer Tsurat HaArets (c. 1132) by Avraham bar Ḥiyya ha-Nasi: English Translation"
+seo_title: "Sefer Tsurat HaArets (The Form of the Earth, c. 1132) by Avraham bar Ḥiyya ha-Nasi: English Translation"
 pdf: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets.pdf"
+aka: "The Form of the Earth · Tzurat ha-Aretz"
+topics:
+  - title: "Medieval Hebrew Astronomy"
+    url: "/topics/medieval-hebrew-astronomy/"
 redirect_from:
   - "/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-ha-arets/"
 footnotes: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets_Footnotes.pdf"
@@ -26,7 +30,7 @@ more_by_author:
   - title: "Sefer HaIbbur"
     url: "/works/avraham-bar-hiyya-ha-nasi-sefer-haibbur/"
     date: "c. 1122"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/#book\",\"name\":\"Sefer Tsurat HaArets\",\"url\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/\",\"inLanguage\":\"en\",\"description\":\"One of the first scientific works written in Hebrew rather than Arabic: the shape of the cosmos, the paths of Sun and Moon, and the inhabited world.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Sefer Tsurat HaArets\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/#person\"},\"datePublished\":\"1132\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/#person\",\"name\":\"R. Avraham bar Ḥiyya ha-Nasi\",\"url\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/\"},\"isBasedOn\":\"https://digitalcollections.nypl.org/items/ce668260-c766-0132-045a-58d385a7b928\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Avraham bar Ḥiyya ha-Nasi\",\"item\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Sefer Tsurat HaArets\",\"item\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/#book\",\"name\":\"Sefer Tsurat HaArets\",\"url\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/\",\"inLanguage\":\"en\",\"description\":\"One of the first scientific works written in Hebrew rather than Arabic: the shape of the cosmos, the paths of Sun and Moon, and the inhabited world.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Sefer Tsurat HaArets\",\"alternateName\":[\"The Form of the Earth\",\"Tzurat ha-Aretz\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/#person\"},\"datePublished\":\"1132\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Form of the Earth\",\"Tzurat ha-Aretz\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/#person\",\"name\":\"R. Avraham bar Ḥiyya ha-Nasi\",\"url\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/\",\"alternateName\":[\"Abraham bar Hiyya\",\"Savasorda\"]},\"isBasedOn\":\"https://digitalcollections.nypl.org/items/ce668260-c766-0132-045a-58d385a7b928\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Avraham bar Ḥiyya ha-Nasi\",\"item\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Sefer Tsurat HaArets\",\"item\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/\"}]}]}"
 ---
 
 A foundational work of medieval cosmology that lays out the shape of the cosmos
@@ -65,3 +69,9 @@ apparatus of Münster and Erasmus Oswald Schreckenfuchs — and only the
 Hebrew portion was translated, with Münster's facing annotations used as a
 parallel witness to resolve the difficult sixteenth-century type. The edition
 includes its own note on how it was produced.
+
+## From the translation
+
+> The proof of this is from the stars that begin to become visible at the eastern extremity: they appear as though emerging from beneath the earth, and as they grow distant from their place they rise [in the sky] and climb higher, increasing [their] elevation until they reach the middle of the firmament — at the highest point of [their] visibility to the eye. From there onward they appear to be descending and sinking, drawing nearer to the earth, until they reach the setting-point [נקודת מערב] at the west and are hidden by it. These are, in fact, the [same] stars that were [visible] beneath the earth, hidden from the eyes of men — they appeared not at all during the period in which they were [below], [whereas] they were visible above the earth; and afterward [the cycle] returns [שבים, "they return"].
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets.pdf)

@@ -10,14 +10,18 @@ seo:
   type: WebPage
 permalink: /works/immanuel-bonfils-shesh-kenafayim/
 description: "Six sets of tables for the Sun and Moon, eclipses and calendars, using decimal fractions long before Europe adopted them."
-seo_title: "Shesh Kenafayim (c. 1365) by Immanuel Bonfils: English Translation"
+seo_title: "Shesh Kenafayim (Six Wings, c. 1365) by Immanuel Bonfils: English Translation"
 pdf: "https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim.pdf"
+aka: "Six Wings"
+topics:
+  - title: "Medieval Hebrew Astronomy"
+    url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
 source_title: "University of Pennsylvania — Kislak Center, LJS 204 Digital Scriptorium DS129"
 source_url: "https://search.digital-scriptorium.org/catalog/DS129"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/#book\",\"name\":\"Shesh Kenafayim\",\"url\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/\",\"inLanguage\":\"en\",\"description\":\"Six sets of tables for the Sun and Moon, eclipses and calendars, using decimal fractions long before Europe adopted them.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Shesh Kenafayim\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/immanuel-bonfils/#person\"},\"datePublished\":\"1365\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/immanuel-bonfils/#person\",\"name\":\"R. Immanuel Bonfils\",\"url\":\"https://arsastronomica.com/authors/immanuel-bonfils/\"},\"isBasedOn\":\"https://search.digital-scriptorium.org/catalog/DS129\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Immanuel Bonfils\",\"item\":\"https://arsastronomica.com/authors/immanuel-bonfils/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Shesh Kenafayim\",\"item\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/#book\",\"name\":\"Shesh Kenafayim\",\"url\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/\",\"inLanguage\":\"en\",\"description\":\"Six sets of tables for the Sun and Moon, eclipses and calendars, using decimal fractions long before Europe adopted them.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Shesh Kenafayim\",\"alternateName\":[\"Six Wings\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/immanuel-bonfils/#person\"},\"datePublished\":\"1365\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Six Wings\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/immanuel-bonfils/#person\",\"name\":\"R. Immanuel Bonfils\",\"url\":\"https://arsastronomica.com/authors/immanuel-bonfils/\",\"alternateName\":[\"Immanuel ben Jacob Bonfils\"]},\"isBasedOn\":\"https://search.digital-scriptorium.org/catalog/DS129\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Immanuel Bonfils\",\"item\":\"https://arsastronomica.com/authors/immanuel-bonfils/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Shesh Kenafayim\",\"item\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/\"}]}]}"
 ---
 
 One of the most widely copied Hebrew astronomical handbooks of the late Middle
@@ -56,3 +60,9 @@ This English version is drawn from an Italian manuscript copy made in 1509 —
 some hundred and fifty years after composition — held at the University of
 Pennsylvania's Kislak Center. The work also circulated under the name *Kanfei
 Nesharim*, "Wings of Eagles."
+
+## From the translation
+
+> And take for yourself the figure (*ha-olah*) in the column upon which is inscribed the time, the hour, and the additional measure [*ha-dor yeterah* (?)] — the time reckoned from the moment when the whole Moon enters into the shadow up to the midpoint of the eclipse, or from the midpoint of the eclipse up to the end of its emergence from the shadow. And you already know that the moment of the true opposition (*ha-niggud ha-amitti*) is the moment of the midpoint of the eclipse. This is sufficient for you concerning the understanding of the matter of the Fourth Wing.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim.pdf)

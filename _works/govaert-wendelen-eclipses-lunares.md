@@ -10,8 +10,12 @@ seo:
   type: WebPage
 permalink: /works/govaert-wendelen-eclipses-lunares/
 description: "Seventy years of lunar-eclipse observations, 1573 to 1643, laid down as the foundation for a new set of astronomical tables."
-seo_title: "Eclipses Lunares (1644) by Govaert Wendelen: English Translation"
+seo_title: "Eclipses Lunares (Lunar Eclipses, 1644) by Govaert Wendelen: English Translation"
 pdf: "https://books.arsastronomica.com/Govaert_Wendelen_Eclipses_Lunares.pdf"
+aka: "Lunar Eclipses"
+topics:
+  - title: "Astronomy After the Telescope"
+    url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Govaert_Wendelen_Eclipses_Lunares_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -24,7 +28,7 @@ more_by_author:
   - title: "Loxias"
     url: "/works/govaert-wendelen-loxias/"
     date: "1626"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/govaert-wendelen-eclipses-lunares/#book\",\"name\":\"Eclipses Lunares\",\"url\":\"https://arsastronomica.com/works/govaert-wendelen-eclipses-lunares/\",\"inLanguage\":\"en\",\"description\":\"Seventy years of lunar-eclipse observations, 1573 to 1643, laid down as the foundation for a new set of astronomical tables.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Eclipses Lunares\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/govaert-wendelen/#person\"},\"datePublished\":\"1644\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Govaert_Wendelen_Eclipses_Lunares.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/govaert-wendelen/#person\",\"name\":\"Govaert Wendelen\",\"url\":\"https://arsastronomica.com/authors/govaert-wendelen/\"},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10873761\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Govaert Wendelen\",\"item\":\"https://arsastronomica.com/authors/govaert-wendelen/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Eclipses Lunares\",\"item\":\"https://arsastronomica.com/works/govaert-wendelen-eclipses-lunares/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/govaert-wendelen-eclipses-lunares/#book\",\"name\":\"Eclipses Lunares\",\"url\":\"https://arsastronomica.com/works/govaert-wendelen-eclipses-lunares/\",\"inLanguage\":\"en\",\"description\":\"Seventy years of lunar-eclipse observations, 1573 to 1643, laid down as the foundation for a new set of astronomical tables.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Eclipses Lunares\",\"alternateName\":[\"Lunar Eclipses\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/govaert-wendelen/#person\"},\"datePublished\":\"1644\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Govaert_Wendelen_Eclipses_Lunares.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Lunar Eclipses\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/govaert-wendelen/#person\",\"name\":\"Govaert Wendelen\",\"url\":\"https://arsastronomica.com/authors/govaert-wendelen/\",\"alternateName\":[\"Godefridus Wendelinus\",\"Godefroy Wendelin\",\"Vendelinus\"]},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10873761\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Govaert Wendelen\",\"item\":\"https://arsastronomica.com/authors/govaert-wendelen/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Eclipses Lunares\",\"item\":\"https://arsastronomica.com/works/govaert-wendelen-eclipses-lunares/\"}]}]}"
 ---
 
 Govaert Wendelen (Godefridus Wendelinus, 1580–1667) was a Flemish priest and
@@ -54,3 +58,11 @@ tables on fresh, well-dated observations.
 The source is the 1644 printing, from the Bavarian State Library. Wendelen's
 [*Loxias*](/works/govaert-wendelen-loxias/) and
 [*Arcanorum Caelestium Lampas*](/works/govaert-wendelen-arcanorum-caelestium-lampas/) are also in this corpus.
+
+## From the translation
+
+> And certainly the science of the stars [sideralis disciplina] has nothing greater than the eclipses [deliquiis] of the Sun and Moon; nothing that so equally either terrifies the ignorant or holds the learned in suspense. The learned, even though they have somehow grasped the account of these eclipses, and seem to have been admitted more intimately into the secrets of Nature, as if they were counsellors of the heavens, nevertheless still wonder at many things more than they understand them [suspiciunt magis, quàm capiunt]. They confess that much is lacking for the perfection of the science, since they consider that over so many centuries nothing has yet been achieved, so long as eclipses cannot be gathered and predicted with certainty by computation.
+>
+> A lifetime would scarcely suffice to list those whose Calculations and Tables [Calculi ac Tabulae], devoted to this one matter, survive from the remotest times onward. Yet all of them neither agree among themselves nor ever represent any eclipse in its moments without from time to time going astray by whole hours — which is too much. So it is that the very lengthy complaints of the most learned have long been in circulation; and among them even the leaders of leaders [Ducum adeo Duces], having confessed their ignorance and broken off in despair, correct the heavens, lest they should seem not to know.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Govaert_Wendelen_Eclipses_Lunares.pdf)

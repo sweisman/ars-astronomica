@@ -10,8 +10,12 @@ seo:
   type: WebPage
 permalink: /works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/
 description: "An encyclopedia of logic, natural science and astronomy, translated by its author from his own Arabic for Hebrew readers."
-seo_title: "Midrash HaḤokhmah (c. 1247) by Judah ben Solomon ha-Kohen: English Translation"
+seo_title: "Midrash HaḤokhmah (The Exposition of Wisdom, c. 1247) by Judah ben Solomon ha-Kohen: English Translation"
 pdf: "https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah.pdf"
+aka: "The Exposition of Wisdom · Midrash ha-Hokhmah"
+topics:
+  - title: "Medieval Hebrew Astronomy"
+    url: "/topics/medieval-hebrew-astronomy/"
 redirect_from:
   - "/works/judah-ben-solomon-ha-kohen-midrash-ha-hokhmah/"
 footnotes: "https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah_Footnotes.pdf"
@@ -19,7 +23,7 @@ grade: "reading"
 first_translation: "First complete English translation"
 source_title: "NLI Ktiv Palatina partner collection — DocId PNX_MANUSCRIPTS990000837360205171-1"
 source_url: "https://iiif.nli.org.il/IIIFv21/990000837360205171/manifest"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/#book\",\"name\":\"Midrash HaḤokhmah\",\"url\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/\",\"inLanguage\":\"en\",\"description\":\"An encyclopedia of logic, natural science and astronomy, translated by its author from his own Arabic for Hebrew readers.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Midrash HaḤokhmah\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/#person\"},\"datePublished\":\"1247\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/#person\",\"name\":\"R. Judah ben Solomon ha-Kohen\",\"url\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/\"},\"isBasedOn\":\"https://iiif.nli.org.il/IIIFv21/990000837360205171/manifest\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Judah ben Solomon ha-Kohen\",\"item\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Midrash HaḤokhmah\",\"item\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/#book\",\"name\":\"Midrash HaḤokhmah\",\"url\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/\",\"inLanguage\":\"en\",\"description\":\"An encyclopedia of logic, natural science and astronomy, translated by its author from his own Arabic for Hebrew readers.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Midrash HaḤokhmah\",\"alternateName\":[\"The Exposition of Wisdom\",\"Midrash ha-Hokhmah\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/#person\"},\"datePublished\":\"1247\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Exposition of Wisdom\",\"Midrash ha-Hokhmah\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/#person\",\"name\":\"R. Judah ben Solomon ha-Kohen\",\"url\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/\",\"alternateName\":[\"Ibn Matkah\"]},\"isBasedOn\":\"https://iiif.nli.org.il/IIIFv21/990000837360205171/manifest\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Judah ben Solomon ha-Kohen\",\"item\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Midrash HaḤokhmah\",\"item\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/\"}]}]}"
 ---
 
 The first scientific encyclopedia written in Hebrew. *Midrash HaḤokhmah* —
@@ -60,3 +64,9 @@ The translated witness is the Parma manuscript (Cod. Parm. 2769), a fourteenth-
 century copy. Its rubrics are executed in heavy display ink, and several are
 abraded to the point where the reading is uncertain; the translation marks those
 places rather than silently choosing.
+
+## From the translation
+
+> And if you wish to refer the form of the resemblance back to father or to mother: if [the offspring] was male and resembles the father, it is because of the strength of the man's seed, an extra strength in forming it; and likewise if it was female and resembles the mother. [Margin: יתירה ("extra")] But if it was a male resembling the mother, or a female resembling the father — [this is] only because the nature did not proceed as [it should for] that which is the man's seed; rather the female's seed prevailed [over it] in one of its accidents, and that accident is the resemblance. And its formation will not be in vain, but proceeds in accordance with nature.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah.pdf)

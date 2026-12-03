@@ -15,6 +15,7 @@ that may carry inline Markdown, date_label and source_title, are rendered.
 </nav>
 
 <h1>{{ page.title | escape }}</h1>
+{% if page.aka %}<p><em>Also known as</em> {{ page.aka | escape }}</p>{% endif %}
 
 <p>
   <strong>{% if page.author_url %}<a href="{{ page.author_url | relative_url }}">{{ page.work_author | escape }}</a>{% else %}{{ page.work_author | escape }}{% endif %}</strong>
@@ -40,6 +41,10 @@ that may carry inline Markdown, date_label and source_title, are rendered.
     {% if page.source_url %}<a href="{{ page.source_url }}">{{ source_html }}</a>
     {% else %}{{ source_html }}{% endif %}
   </dd>
+  {% endif %}
+  {% if page.topics %}
+  <dt>Subjects</dt>
+  <dd>{% for t in page.topics %}<a href="{{ t.url | relative_url }}">{{ t.title | escape }}</a>{% unless forloop.last %} &middot; {% endunless %}{% endfor %}</dd>
   {% endif %}
 </dl>
 

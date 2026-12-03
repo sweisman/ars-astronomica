@@ -10,8 +10,12 @@ seo:
   type: WebPage
 permalink: /works/johannes-hevelius-selenographia/
 description: "The first lunar atlas drawn from systematic telescopic observation, the Moon night by night through its phases, engraved by the astronomer himself."
-seo_title: "Selenographia (1647) by Johannes Hevelius: English Translation"
+seo_title: "Selenographia (Selenography, or a Description of the Moon, 1647) by Johannes Hevelius: English Translation"
 pdf: "https://books.arsastronomica.com/Johannes_Hevelius_Selenographia.pdf"
+aka: "Selenography, or a Description of the Moon"
+topics:
+  - title: "Astronomy After the Telescope"
+    url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Johannes_Hevelius_Selenographia_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -24,7 +28,7 @@ more_by_author:
   - title: "Machina Coelestis, Pars Prior"
     url: "/works/johannes-hevelius-machina-coelestis-pars-prior/"
     date: "1673"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/johannes-hevelius-selenographia/#book\",\"name\":\"Selenographia\",\"url\":\"https://arsastronomica.com/works/johannes-hevelius-selenographia/\",\"inLanguage\":\"en\",\"description\":\"The first lunar atlas drawn from systematic telescopic observation, the Moon night by night through its phases, engraved by the astronomer himself.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Selenographia\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/johannes-hevelius/#person\"},\"datePublished\":\"1647\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Johannes_Hevelius_Selenographia.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/johannes-hevelius/#person\",\"name\":\"Johannes Hevelius\",\"url\":\"https://arsastronomica.com/authors/johannes-hevelius/\"},\"isBasedOn\":\"https://data.onb.ac.at/ABO/%2BZ197066105\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Johannes Hevelius\",\"item\":\"https://arsastronomica.com/authors/johannes-hevelius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Selenographia\",\"item\":\"https://arsastronomica.com/works/johannes-hevelius-selenographia/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/johannes-hevelius-selenographia/#book\",\"name\":\"Selenographia\",\"url\":\"https://arsastronomica.com/works/johannes-hevelius-selenographia/\",\"inLanguage\":\"en\",\"description\":\"The first lunar atlas drawn from systematic telescopic observation, the Moon night by night through its phases, engraved by the astronomer himself.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Selenographia\",\"alternateName\":[\"Selenography, or a Description of the Moon\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/johannes-hevelius/#person\"},\"datePublished\":\"1647\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Johannes_Hevelius_Selenographia.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Selenography, or a Description of the Moon\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/johannes-hevelius/#person\",\"name\":\"Johannes Hevelius\",\"url\":\"https://arsastronomica.com/authors/johannes-hevelius/\",\"alternateName\":[\"Jan Heweliusz\"]},\"isBasedOn\":\"https://data.onb.ac.at/ABO/%2BZ197066105\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Johannes Hevelius\",\"item\":\"https://arsastronomica.com/authors/johannes-hevelius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Selenographia\",\"item\":\"https://arsastronomica.com/works/johannes-hevelius-selenographia/\"}]}]}"
 ---
 
 Johannes Hevelius, a Danzig brewer and city councillor, spent four years
@@ -55,3 +59,11 @@ Hevelius's
 [*Cometographia*](/works/johannes-hevelius-cometographia/) and
 [*Machina Coelestis*](/works/johannes-hevelius-machina-coelestis-pars-prior/)
 are also in this corpus.
+
+## From the translation
+
+> If ever at any time the sciences and faculties have been cultivated and have grown from day to day, this can certainly be affirmed of the present. In our time not only the various disciplines but also the mechanical arts have been enriched by the most ingenious and skilful men with solid growth, with new additions and with most excellent inventions — inventions that not only arouse great admiration and delight in the minds of people eager for knowledge, but also bring outstanding usefulness. [Margin: In our age the disciplines and the mechanical arts have grown enormously.]
+>
+> For — not to go too far back — let me speak for the present only of that cheap and lowly material which is fused from sand and ashes. How few indeed of the rough and unskilled common people, who have never before seen this craft, could be brought to believe that from sand, or sandy pebbles and ashes, or a salt-like earth, there is produced a material so fine, pure, compact, hard and durable, and yet clear and transparent — the material we usually call glass, and which we know to be on sale in such abundance that large pieces can be bought for a small price?
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Johannes_Hevelius_Selenographia.pdf)

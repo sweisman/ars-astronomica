@@ -10,8 +10,14 @@ seo:
   type: WebPage
 permalink: /works/christoph-scheiner-refractiones-coelestes/
 description: "Why the setting Sun looks flattened: a geometrical account of refraction near the horizon, and the corrections it forces on solar measurements."
-seo_title: "Refractiones Coelestes (1617) by Christoph Scheiner: English Translation"
+seo_title: "Refractiones Coelestes (Celestial Refractions, 1617) by Christoph Scheiner: English Translation"
 pdf: "https://books.arsastronomica.com/Christoph_Scheiner_Refractiones_Coelestes.pdf"
+aka: "Celestial Refractions"
+topics:
+  - title: "Jesuit Astronomy and Mathematics"
+    url: "/topics/jesuit-science/"
+  - title: "Astronomy After the Telescope"
+    url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Christoph_Scheiner_Refractiones_Coelestes_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -21,7 +27,7 @@ more_by_author:
   - title: "Rosa Ursina sive Sol"
     url: "/works/christoph-scheiner-rosa-ursina-sive-sol/"
     date: "1630"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-scheiner-refractiones-coelestes/#book\",\"name\":\"Refractiones Coelestes\",\"url\":\"https://arsastronomica.com/works/christoph-scheiner-refractiones-coelestes/\",\"inLanguage\":\"en\",\"description\":\"Why the setting Sun looks flattened: a geometrical account of refraction near the horizon, and the corrections it forces on solar measurements.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Refractiones Coelestes\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-scheiner/#person\"},\"datePublished\":\"1617\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Scheiner_Refractiones_Coelestes.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-scheiner/#person\",\"name\":\"Christoph Scheiner\",\"url\":\"https://arsastronomica.com/authors/christoph-scheiner/\"},\"isBasedOn\":\"https://dl.ub.uni-freiburg.de/diglit/scheiner1617\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Scheiner\",\"item\":\"https://arsastronomica.com/authors/christoph-scheiner/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Refractiones Coelestes\",\"item\":\"https://arsastronomica.com/works/christoph-scheiner-refractiones-coelestes/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-scheiner-refractiones-coelestes/#book\",\"name\":\"Refractiones Coelestes\",\"url\":\"https://arsastronomica.com/works/christoph-scheiner-refractiones-coelestes/\",\"inLanguage\":\"en\",\"description\":\"Why the setting Sun looks flattened: a geometrical account of refraction near the horizon, and the corrections it forces on solar measurements.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Refractiones Coelestes\",\"alternateName\":[\"Celestial Refractions\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-scheiner/#person\"},\"datePublished\":\"1617\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Scheiner_Refractiones_Coelestes.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Celestial Refractions\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-scheiner/#person\",\"name\":\"Christoph Scheiner\",\"url\":\"https://arsastronomica.com/authors/christoph-scheiner/\"},\"isBasedOn\":\"https://dl.ub.uni-freiburg.de/diglit/scheiner1617\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Scheiner\",\"item\":\"https://arsastronomica.com/authors/christoph-scheiner/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Refractiones Coelestes\",\"item\":\"https://arsastronomica.com/works/christoph-scheiner-refractiones-coelestes/\"}]}]}"
 ---
 
 *Refractiones coelestes* addresses atmospheric refraction and the apparent
@@ -63,3 +69,9 @@ the solar work of *Rosa Ursina*.
 The translated source is the 1617 printing, opening with a dedicatory epistle to
 Archduke Maximilian III of Austria and a set of verses applauding the author for
 having discovered and explained the solar ellipse.
+
+## From the translation
+
+> Since every plane of refraction is a vertical plane, by preliminary theorem 7, chapter 2; and yet no longitude plane, under the assumed hypothesis, is a vertical plane; therefore no longitude plane is a plane of refraction. The minor premise is proved. The longitude of the Sun is perpendicular to the primary altitude plane, by number 9, chapter 1. The secondary longitudes are parallel to the Sun's longitude, by number 11, chapter 1; therefore they too are perpendicular to the primary altitude plane (Euclid, *Elements* XI.8). Therefore the planes drawn through all these longitudes and the vertex of the solar cone are perpendicular to the primary altitude plane (*Elements* XI.18). Therefore their common section, being a straight line drawn through the apex of the solar cone, is perpendicular to the primary altitude plane (*Elements* XI.19). Therefore it is also perpendicular to the vertical line, by definition 3 of Book 11. But the primary altitude plane passes through the vertical line, by definitions 6 and 7 of chapter 1; and with the Sun placed wholly outside the Zenith, this line lies wholly outside the solar cone and shares only its apex, whereas all longitude planes cut the whole solar cone along the longitude. Therefore, by *Elements* XI.1, it is impossible that the vertical line be in any longitude plane when the Sun is placed wholly outside the Zenith. Therefore no longitude plane, and so forth, is a plane of refraction. Which was to be demonstrated.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Christoph_Scheiner_Refractiones_Coelestes.pdf)

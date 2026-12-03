@@ -10,8 +10,12 @@ seo:
   type: WebPage
 permalink: /works/levi-ben-gershom-milchamot-hashem/
 description: "On the soul, prophecy, divine knowledge, providence, the heavens and creation, dissenting from Maimonides wherever reason demands."
-seo_title: "Milchamot HaShem (c. 1329) by Levi ben Gershom: English Translation"
+seo_title: "Milchamot HaShem (The Wars of the Lord, c. 1329) by Gersonides: English Translation"
 pdf: "https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem.pdf"
+aka: "The Wars of the Lord · Milhamot ha-Shem"
+topics:
+  - title: "Medieval Hebrew Astronomy"
+    url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem_Footnotes.pdf"
 grade: "reading"
 first_translation: "First complete English translation"
@@ -21,7 +25,7 @@ more_by_author:
   - title: "Sefer HaTechunah"
     url: "/works/levi-ben-gershom-sefer-hatechunah/"
     date: "c. 1328"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/#book\",\"name\":\"Milchamot HaShem\",\"url\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/\",\"inLanguage\":\"en\",\"description\":\"On the soul, prophecy, divine knowledge, providence, the heavens and creation, dissenting from Maimonides wherever reason demands.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Milchamot HaShem\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/levi-ben-gershom/#person\"},\"datePublished\":\"1329\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/levi-ben-gershom/#person\",\"name\":\"R. Levi ben Gershom (Gersonides)\",\"url\":\"https://arsastronomica.com/authors/levi-ben-gershom/\"},\"isBasedOn\":\"https://archive.org/details/sefermilamothash00leviuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Levi ben Gershom (Gersonides)\",\"item\":\"https://arsastronomica.com/authors/levi-ben-gershom/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Milchamot HaShem\",\"item\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/#book\",\"name\":\"Milchamot HaShem\",\"url\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/\",\"inLanguage\":\"en\",\"description\":\"On the soul, prophecy, divine knowledge, providence, the heavens and creation, dissenting from Maimonides wherever reason demands.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Milchamot HaShem\",\"alternateName\":[\"The Wars of the Lord\",\"Milhamot ha-Shem\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/levi-ben-gershom/#person\"},\"datePublished\":\"1329\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Wars of the Lord\",\"Milhamot ha-Shem\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/levi-ben-gershom/#person\",\"name\":\"R. Levi ben Gershom (Gersonides)\",\"url\":\"https://arsastronomica.com/authors/levi-ben-gershom/\",\"alternateName\":[\"Gersonides\",\"Ralbag\",\"Leo de Balneolis\"]},\"isBasedOn\":\"https://archive.org/details/sefermilamothash00leviuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Levi ben Gershom (Gersonides)\",\"item\":\"https://arsastronomica.com/authors/levi-ben-gershom/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Milchamot HaShem\",\"item\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/\"}]}]}"
 ---
 
 *The Wars of the Lord* is the philosophical and theological masterwork of Levi
@@ -61,3 +65,11 @@ to metaphysics.
 The translated source is the printed edition digitized by the Internet Archive,
 which presents the Hebrew under the German title *Die Kämpfe Gottes* and
 carries the words of Jacob Marcaria alongside the author's own introduction.
+
+## From the translation
+
+> Since the intellect is the most honored of the parts of the soul, it is fitting to begin with reflection upon the immortality and the eternity that lie in it. For the rest of the parts of the soul are, as is clear, matters that perish with the corruption of the matter, since their actions are performed by means of bodily organs. Now it is fitting, before we investigate the matter of the immortality of the soul — whether it is something existent or not, and, if it should be existent, how it is existent — that there be investigated the quiddity of the human intellect. For human immortality and human felicity belong to its apprehensions, and it is not fitting to investigate the matter that is investigated before [investigating] its quiddity; for one who does not know the quiddity of a thing does not know its apprehensions.
+>
+> And because the philosophers have differed about this with great difference, it is fitting first to investigate their opinions about it, and what straight path may be taken from them, and what is found in them that is not straight — which will be clarified [only] after the right path has been clarified — to the end that the matter come to nullification through truth. In this manner we shall remove from the reflectors what may have taken hold in them by which the prior opinions which are not straight are corroborated, and so that what they were raised upon and grew accustomed to believing should not prevent them from reaching the truth in this investigation.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem.pdf)

@@ -10,14 +10,18 @@ seo:
   type: WebPage
 permalink: /works/nicolaus-reimers-ursus-fundamentum-astronomicum/
 description: "A new method of sines and triangles, and the world system Tycho Brahe accused its author of stealing."
-seo_title: "Fundamentum Astronomicum (1588) by Nicolaus Reimers Ursus: English Translation"
+seo_title: "Fundamentum Astronomicum (The Foundation of Astronomy, 1588) by Nicolaus Reimers Ursus: English Translation"
 pdf: "https://books.arsastronomica.com/Nicolaus_Reimers_Ursus_Fundamentum_Astronomicum.pdf"
+aka: "The Foundation of Astronomy"
+topics:
+  - title: "Tycho Brahe and His Circle"
+    url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Nicolaus_Reimers_Ursus_Fundamentum_Astronomicum_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
 source_title: "Det Kongelige Bibliotek, Copenhagen, digitised for Early European Books ProQuest; distributed through the Internet Archive as den-kbd-all-130017588436-001"
 source_url: "https://archive.org/details/den-kbd-all-130017588436-001"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/#book\",\"name\":\"Fundamentum Astronomicum\",\"url\":\"https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/\",\"inLanguage\":\"en\",\"description\":\"A new method of sines and triangles, and the world system Tycho Brahe accused its author of stealing.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Fundamentum Astronomicum\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/nicolaus-reimers-ursus/#person\"},\"datePublished\":\"1588\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Nicolaus_Reimers_Ursus_Fundamentum_Astronomicum.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/nicolaus-reimers-ursus/#person\",\"name\":\"Nicolaus Reimers Ursus\",\"url\":\"https://arsastronomica.com/authors/nicolaus-reimers-ursus/\"},\"isBasedOn\":\"https://archive.org/details/den-kbd-all-130017588436-001\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Nicolaus Reimers Ursus\",\"item\":\"https://arsastronomica.com/authors/nicolaus-reimers-ursus/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Fundamentum Astronomicum\",\"item\":\"https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/#book\",\"name\":\"Fundamentum Astronomicum\",\"url\":\"https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/\",\"inLanguage\":\"en\",\"description\":\"A new method of sines and triangles, and the world system Tycho Brahe accused its author of stealing.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Fundamentum Astronomicum\",\"alternateName\":[\"The Foundation of Astronomy\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/nicolaus-reimers-ursus/#person\"},\"datePublished\":\"1588\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Nicolaus_Reimers_Ursus_Fundamentum_Astronomicum.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Foundation of Astronomy\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/nicolaus-reimers-ursus/#person\",\"name\":\"Nicolaus Reimers Ursus\",\"url\":\"https://arsastronomica.com/authors/nicolaus-reimers-ursus/\",\"alternateName\":[\"Nicolaus Reimers\",\"Raimarus Ursus\"]},\"isBasedOn\":\"https://archive.org/details/den-kbd-all-130017588436-001\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Nicolaus Reimers Ursus\",\"item\":\"https://arsastronomica.com/authors/nicolaus-reimers-ursus/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Fundamentum Astronomicum\",\"item\":\"https://arsastronomica.com/works/nicolaus-reimers-ursus-fundamentum-astronomicum/\"}]}]}"
 ---
 
 Nicolaus Reimers Ursus (1551–1600) was a self-taught mathematician from
@@ -42,3 +46,10 @@ Tychone* belongs.
 
 The source is the 1588 Strasbourg printing, from a copy in Copenhagen. A German
 translation exists; this is the first in English.
+
+## From the translation
+
+> Logistic is a certain compendious method of computing in astronomical number, which does not reach the number sixty and does not grow as far as 60. For whenever 60 have accumulated in any order [ſpecie], the 60 are discarded and in their place a unit is customarily added to the immediately preceding order, just as in common numbers the number ten [numerus Denarius] is collected from ten units. And therefore that which in nume-
+> ber of the common kind [ro vulgari] is a figure [figura] is, in logistic number, an order [ſpecies]. Every logistic computation, therefore, is carried out by means of a certain inclusive number, contained in another, greater number as many times as that other is itself contained in one greater still.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Nicolaus_Reimers_Ursus_Fundamentum_Astronomicum.pdf)

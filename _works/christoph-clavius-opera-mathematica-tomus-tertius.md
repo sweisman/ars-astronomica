@@ -10,8 +10,14 @@ seo:
   type: WebPage
 permalink: /works/christoph-clavius-opera-mathematica-tomus-tertius/
 description: "The most influential Renaissance astronomy textbook, a commentary on Sacrobosco's Sphere, with a full treatise on the astrolabe."
-seo_title: "Opera Mathematica, Tomus Tertius (1611) by Christoph Clavius: English Translation"
+seo_title: "Clavius, Opera Mathematica III (1611): Sacrobosco's Sphere and the Astrolabe, in English"
 pdf: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Tertius.pdf"
+aka: "Mathematical Works, Volume III · Commentary on Sacrobosco's Sphere"
+topics:
+  - title: "Astronomical Instruments"
+    url: "/topics/astronomical-instruments/"
+  - title: "Jesuit Astronomy and Mathematics"
+    url: "/topics/jesuit-science/"
 footnotes: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Tertius_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -30,7 +36,7 @@ more_by_author:
   - title: "Opera Mathematica, Tomus Quintus (Gregorian calendar reform)"
     url: "/works/christoph-clavius-opera-mathematica-tomus-quintus/"
     date: "1612"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-tertius/#book\",\"name\":\"Opera Mathematica, Tomus Tertius (Sacrobosco's Sphere, astrolabe)\",\"url\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-tertius/\",\"inLanguage\":\"en\",\"description\":\"The most influential Renaissance astronomy textbook, a commentary on Sacrobosco's Sphere, with a full treatise on the astrolabe.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Opera Mathematica, Tomus Tertius (Sacrobosco's Sphere, astrolabe)\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\"},\"datePublished\":\"1611\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Tertius.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\",\"name\":\"Christoph Clavius\",\"url\":\"https://arsastronomica.com/authors/christoph-clavius/\"},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10496546\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Clavius\",\"item\":\"https://arsastronomica.com/authors/christoph-clavius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Opera Mathematica, Tomus Tertius (Sacrobosco's Sphere, astrolabe)\",\"item\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-tertius/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-tertius/#book\",\"name\":\"Opera Mathematica, Tomus Tertius (Sacrobosco's Sphere, astrolabe)\",\"url\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-tertius/\",\"inLanguage\":\"en\",\"description\":\"The most influential Renaissance astronomy textbook, a commentary on Sacrobosco's Sphere, with a full treatise on the astrolabe.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Opera Mathematica, Tomus Tertius (Sacrobosco's Sphere, astrolabe)\",\"alternateName\":[\"Mathematical Works, Volume III\",\"Commentary on Sacrobosco's Sphere\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\"},\"datePublished\":\"1611\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Tertius.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Mathematical Works, Volume III\",\"Commentary on Sacrobosco's Sphere\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\",\"name\":\"Christoph Clavius\",\"url\":\"https://arsastronomica.com/authors/christoph-clavius/\",\"alternateName\":[\"Christopher Clavius\"]},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10496546\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Clavius\",\"item\":\"https://arsastronomica.com/authors/christoph-clavius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Opera Mathematica, Tomus Tertius (Sacrobosco's Sphere, astrolabe)\",\"item\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-tertius/\"}]}]}"
 ---
 
 Tomus III holds Clavius's astronomy. The first and larger part is his commentary
@@ -71,3 +77,9 @@ Kepler and Galileo were arguing.
 ## About this edition
 
 The translated source is the Mainz printing of 1611.
+
+## From the translation
+
+> The Author set out, in the first chapter, the principles and foundations of the whole of Astronomy. Now, in this second chapter, he explains those ten primary circles out of which the material sphere is composed, and by which the celestial sphere — for whose sake this material sphere is constructed — is understood to be composed; namely because without these circles the causes of the celestial appearances can in no way be given — such appearances as the risings and settings of the signs, the risings and settings of the stars, the variation of days and nights in different regions, and so forth. This chapter may not inaptly be divided into three parts. For in the first the Author treats the circles of the sphere in general; in the second he discusses these same circles individually, explaining the name, function, and use of each; and in the third, finally, he adds that in the world five Zones are constituted out of these circles.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Tertius.pdf)

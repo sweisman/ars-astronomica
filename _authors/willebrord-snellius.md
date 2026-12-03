@@ -22,5 +22,5 @@ the telescope.
 
 ## In the corpus
 
-- [*Eratosthenes Batavus*](/works/willebrord-snellius-eratosthenes-batavus/) (1617). How the Earth was measured by chaining triangles across Holland, the survey that founded modern geodesy. [PDF](https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus.pdf)
+- [*Eratosthenes Batavus*](/works/willebrord-snellius-eratosthenes-batavus/) (1617). Willebrord Snell measures the Earth by chaining triangles across Holland: the 1617 survey that founded modern geodesy. [PDF](https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus.pdf)
 - [*Observationes Hassiacae*](/works/willebrord-snellius-observationes-hassiacae/) (1618). The Kassel observations of Landgrave Wilhelm IV, the other great body of pre-telescopic precision, with Regiomontanus's Nuremberg observations. [PDF](https://books.arsastronomica.com/Willebrord_Snellius_Observationes_Hassiacae.pdf)

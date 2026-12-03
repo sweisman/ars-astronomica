@@ -10,8 +10,12 @@ seo:
   type: WebPage
 permalink: /works/pierre-gassendi-tychonis-brahei-vita/
 description: "Tycho Brahe's life, from Hven and its instruments to the final Prague years, with shorter lives of Copernicus, Peurbach and Regiomontanus."
-seo_title: "Tychonis Brahei Vita (1654) by Pierre Gassendi: English Translation"
+seo_title: "Tychonis Brahei Vita (The Life of Tycho Brahe, 1654) by Pierre Gassendi: English Translation"
 pdf: "https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita.pdf"
+aka: "The Life of Tycho Brahe"
+topics:
+  - title: "Tycho Brahe and His Circle"
+    url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -21,7 +25,7 @@ more_by_author:
   - title: "Institutio Astronomica"
     url: "/works/pierre-gassendi-institutio-astronomica/"
     date: "1647"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/#book\",\"name\":\"Tychonis Brahei Vita\",\"url\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/\",\"inLanguage\":\"en\",\"description\":\"Tycho Brahe's life, from Hven and its instruments to the final Prague years, with shorter lives of Copernicus, Peurbach and Regiomontanus.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Tychonis Brahei Vita\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/pierre-gassendi/#person\"},\"datePublished\":\"1654\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/pierre-gassendi/#person\",\"name\":\"Pierre Gassendi\",\"url\":\"https://arsastronomica.com/authors/pierre-gassendi/\"},\"isBasedOn\":\"https://archive.org/details/den-kbd-pil-130018157889-001\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Pierre Gassendi\",\"item\":\"https://arsastronomica.com/authors/pierre-gassendi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tychonis Brahei Vita\",\"item\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/#book\",\"name\":\"Tychonis Brahei Vita\",\"url\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/\",\"inLanguage\":\"en\",\"description\":\"Tycho Brahe's life, from Hven and its instruments to the final Prague years, with shorter lives of Copernicus, Peurbach and Regiomontanus.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Tychonis Brahei Vita\",\"alternateName\":[\"The Life of Tycho Brahe\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/pierre-gassendi/#person\"},\"datePublished\":\"1654\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Life of Tycho Brahe\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/pierre-gassendi/#person\",\"name\":\"Pierre Gassendi\",\"url\":\"https://arsastronomica.com/authors/pierre-gassendi/\"},\"isBasedOn\":\"https://archive.org/details/den-kbd-pil-130018157889-001\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Pierre Gassendi\",\"item\":\"https://arsastronomica.com/authors/pierre-gassendi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tychonis Brahei Vita\",\"item\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/\"}]}]}"
 ---
 
 A life of the Danish astronomer Tycho Brahe (1546–1601): his fabled observatory
@@ -65,3 +69,9 @@ printing privilege, the author's preface, and a list of errata in the preface to
 corrected by the reader. Gassendi's textbook of astronomy, the
 [*Institutio Astronomica*](/works/pierre-gassendi-institutio-astronomica/), is
 also in this corpus.
+
+## From the translation
+
+> Otto Brahe was lord of Knudstorp [Knutstorp], a hereditary fief situated in Scania [Skåne], beyond the shore of the Baltic, not far from Helsingborg. While he was living there, he took Beate Bille to wife, and by her he had ten children, five of them sons and five daughters. He himself recorded them, born in this order, in his private papers: Elizabeth, Tycho, Steno, Marina, Axelia, Margareta, Christiana, Georgius [Jørgen], Canutus [Knud], Sophia. From this it follows that Tycho was the firstborn of the sons — something he himself testified more than once, and which he noted in particular about himself, in the elegy he composed on his departure from Denmark, in this couplet:
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita.pdf)

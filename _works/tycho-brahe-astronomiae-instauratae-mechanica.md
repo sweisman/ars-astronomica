@@ -10,8 +10,14 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-astronomiae-instauratae-mechanica/
 description: "The most accurate instruments built before the telescope, each engraved and described, with a tour of Uraniborg and Stjerneborg."
-seo_title: "Astronomiae Instauratae Mechanica (1598) by Tycho Brahe: English Translation"
+seo_title: "Astronomiae Instauratae Mechanica (Instruments for the Restoration of Astronomy, 1598) by Tycho Brahe: English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf"
+aka: "Instruments for the Restoration of Astronomy"
+topics:
+  - title: "Astronomical Instruments"
+    url: "/topics/astronomical-instruments/"
+  - title: "Tycho Brahe and His Circle"
+    url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica_Footnotes.pdf"
 grade: "reading"
 source_title: "Internet Archive — gri_tychonisbrah00brah"
@@ -41,7 +47,7 @@ more_by_author:
   - title: "Triangulorum Planorum et Sphaericorum Praxis Arithmetica"
     url: "/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/"
     date: "1591"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/#book\",\"name\":\"Astronomiae Instauratae Mechanica\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/\",\"inLanguage\":\"en\",\"description\":\"The most accurate instruments built before the telescope, each engraved and described, with a tour of Uraniborg and Stjerneborg.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomiae Instauratae Mechanica\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"},\"datePublished\":\"1598\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\"},\"isBasedOn\":\"https://archive.org/details/gri_tychonisbrah00brah\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomiae Instauratae Mechanica\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/#book\",\"name\":\"Astronomiae Instauratae Mechanica\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/\",\"inLanguage\":\"en\",\"description\":\"The most accurate instruments built before the telescope, each engraved and described, with a tour of Uraniborg and Stjerneborg.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomiae Instauratae Mechanica\",\"alternateName\":[\"Instruments for the Restoration of Astronomy\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"},\"datePublished\":\"1598\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Instruments for the Restoration of Astronomy\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\",\"alternateName\":[\"Tyge Ottesen Brahe\"]},\"isBasedOn\":\"https://archive.org/details/gri_tychonisbrah00brah\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomiae Instauratae Mechanica\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/\"}]}]}"
 ---
 
 A sumptuously illustrated catalog of the most accurate astronomical instruments
@@ -84,3 +90,11 @@ pre-telescopic astronomy at its peak.
 
 The translated source is the 1602 printing, opening with an engraved title page,
 Brahe's preface to the Emperor Rudolf II, and a commendatory poem to the author.
+
+## From the translation
+
+> Astronomy is the most ancient of the sciences, granted by God to the human race ever since Adam, the first-formed man, and by far the most excellent — excellent precisely in the degree to which the heavenly and sublime things surpass these earthly and inferior ones. This divine astronomy, I say, takes its origin from the very evidence of the eyes, as men observe the ever-shifting vicissitudes of the stars; and so, from the earliest creation of the world, it has long exercised the talents and genius of the most outstanding men in the pursuit of things beyond ordinary reach. So great, indeed, is the majesty of God, the Best and thrice-Greatest, that the wisdom of his works can be exhausted by none of his creatures.
+>
+> Since mere ocular inspection could not grasp, with the subtlety and accuracy the task demanded, all the mysteries of that theater of the heavens — so far beyond our wonder — together with their intricate apparent variations, craftsmen in every age devised aids and instruments to assist the sight in perceiving the hidden motions of the stars. To this purpose belong those famous columns which Josephus, the historian of Jewish affairs, reports that the descendants of Adam set up in Syria, inscribing upon them, for the sake of posterity, the knowledge they had discovered. Here belong too the Egyptians' — and other peoples' — towering and immensely costly pyramids, and many other structures built for this use by the most ancient kings: such as could once be seen in India, Syria, Arabia, Chaldaea, Ethiopia, and Egypt, and especially in the Alexandrian portico there, and elsewhere too in the surrounding regions, wherever men lived diligently intent upon the science of the stars.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf)

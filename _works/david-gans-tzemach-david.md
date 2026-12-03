@@ -10,8 +10,14 @@ seo:
   type: WebPage
 permalink: /works/david-gans-tzemach-david/
 description: "The first history book printed in Hebrew: Jewish history in one part, world history in the other, and a preface defending the study of the gentile past."
-seo_title: "Tzemach David (1592) by David Gans: English Translation"
+seo_title: "Tzemach David (The Offshoot of David, 1592) by David Gans: English Translation"
 pdf: "https://books.arsastronomica.com/David_Gans_Tzemach_David.pdf"
+aka: "The Offshoot of David · Zemah David · Tsemah David"
+topics:
+  - title: "Calendars and Chronology"
+    url: "/topics/calendars-and-chronology/"
+  - title: "Hebrew Science in the Early Modern Age"
+    url: "/topics/early-modern-hebrew-science/"
 footnotes: "https://books.arsastronomica.com/David_Gans_Tzemach_David_Footnotes.pdf"
 grade: "reading"
 first_translation: "First complete English translation"
@@ -21,7 +27,7 @@ more_by_author:
   - title: "Nechmad VeNa'im"
     url: "/works/david-gans-nechmad-venaim/"
     date: "c. 1613"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/david-gans-tzemach-david/#book\",\"name\":\"Tzemach David\",\"url\":\"https://arsastronomica.com/works/david-gans-tzemach-david/\",\"inLanguage\":\"en\",\"description\":\"The first history book printed in Hebrew: Jewish history in one part, world history in the other, and a preface defending the study of the gentile past.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Tzemach David\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/david-gans/#person\"},\"datePublished\":\"1592\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/David_Gans_Tzemach_David.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/david-gans/#person\",\"name\":\"David Gans\",\"url\":\"https://arsastronomica.com/authors/david-gans/\"},\"isBasedOn\":\"https://www.nli.org.il/en/books/NNL_ALEPH990013239260205171/NLI\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"David Gans\",\"item\":\"https://arsastronomica.com/authors/david-gans/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tzemach David\",\"item\":\"https://arsastronomica.com/works/david-gans-tzemach-david/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/david-gans-tzemach-david/#book\",\"name\":\"Tzemach David\",\"url\":\"https://arsastronomica.com/works/david-gans-tzemach-david/\",\"inLanguage\":\"en\",\"description\":\"The first history book printed in Hebrew: Jewish history in one part, world history in the other, and a preface defending the study of the gentile past.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Tzemach David\",\"alternateName\":[\"The Offshoot of David\",\"Zemah David\",\"Tsemah David\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/david-gans/#person\"},\"datePublished\":\"1592\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/David_Gans_Tzemach_David.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Offshoot of David\",\"Zemah David\",\"Tsemah David\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/david-gans/#person\",\"name\":\"David Gans\",\"url\":\"https://arsastronomica.com/authors/david-gans/\"},\"isBasedOn\":\"https://www.nli.org.il/en/books/NNL_ALEPH990013239260205171/NLI\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"David Gans\",\"item\":\"https://arsastronomica.com/authors/david-gans/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tzemach David\",\"item\":\"https://arsastronomica.com/works/david-gans-tzemach-david/\"}]}]}"
 ---
 
 A Hebrew historical chronicle in two parts by David Gans: the first traces Jewish
@@ -60,3 +66,9 @@ which is considerably more than the 1592 book: it carries the Part III
 continuation down to 1692, together with later supplements running as far as
 1871. The chronicle a nineteenth-century reader held had been extended by three
 centuries of other hands.
+
+## From the translation
+
+> The years from Adam to Noah, from Noah to Abraham, and from Abraham until our forefathers went down to Egypt, are all clearly stated in Scripture, in such a way that no cavil or quibble is possible, as said above at the year 238. From the day our forefathers went down to Egypt until they went out we reckon 210 years, the numerical value of רד״ו. On this basis, the beginning of the 430 years mentioned in parshas Bo would fall in the seventieth year of Abraham; and here there is dispute and differing opinion, as noted. This is the first locus [of doubt], in his view.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/David_Gans_Tzemach_David.pdf)

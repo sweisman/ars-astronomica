@@ -10,14 +10,20 @@ seo:
   type: WebPage
 permalink: /works/yitzchak-yisraeli-yesod-olam/
 description: "A complete system of mathematical astronomy, built from geometry upward to the rules of the Hebrew calendar."
-seo_title: "Yesod Olam (c. 1310) by Yitzchak Yisraeli: English Translation"
+seo_title: "Yesod Olam (The Foundation of the World, c. 1310) by Yitzchak Yisraeli: English Translation"
 pdf: "https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam.pdf"
+aka: "The Foundation of the World"
+topics:
+  - title: "Calendars and Chronology"
+    url: "/topics/calendars-and-chronology/"
+  - title: "Medieval Hebrew Astronomy"
+    url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
 source_title: "Digital Bodleian — MS. Huntington 299"
 source_url: "https://digital.bodleian.ox.ac.uk/objects/aa14af19-443e-4f76-99da-7f3a4cd067a0/"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/#book\",\"name\":\"Yesod Olam\",\"url\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/\",\"inLanguage\":\"en\",\"description\":\"A complete system of mathematical astronomy, built from geometry upward to the rules of the Hebrew calendar.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Yesod Olam\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/#person\"},\"datePublished\":\"1310\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/#person\",\"name\":\"R. Yitzchak Yisraeli\",\"url\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/\"},\"isBasedOn\":\"https://digital.bodleian.ox.ac.uk/objects/aa14af19-443e-4f76-99da-7f3a4cd067a0/\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Yitzchak Yisraeli\",\"item\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Yesod Olam\",\"item\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/#book\",\"name\":\"Yesod Olam\",\"url\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/\",\"inLanguage\":\"en\",\"description\":\"A complete system of mathematical astronomy, built from geometry upward to the rules of the Hebrew calendar.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Yesod Olam\",\"alternateName\":[\"The Foundation of the World\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/#person\"},\"datePublished\":\"1310\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Foundation of the World\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/#person\",\"name\":\"R. Yitzchak Yisraeli\",\"url\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/\",\"alternateName\":[\"Isaac Israeli ben Joseph\",\"Isaac Israeli the Younger\"]},\"isBasedOn\":\"https://digital.bodleian.ox.ac.uk/objects/aa14af19-443e-4f76-99da-7f3a4cd067a0/\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Yitzchak Yisraeli\",\"item\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Yesod Olam\",\"item\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/\"}]}]}"
 ---
 
 One of the great medieval Hebrew treatises on astronomy and the science of the
@@ -52,3 +58,13 @@ chosen as a cleaner and higher-resolution alternative to the Vatican copy. The
 translation follows the manuscript from its first text leaf, and the volume
 preserves the codex's front matter — binding, pastedown and flyleaves — before
 the text begins.
+
+## From the translation
+
+> For the heavens and all their host, the work of the celestial sphere and the turning of the zodiac — to comprehend them a man needs counsel and reflection and inquiry into their sources. And yet, even so: the words of the wise are like goads [cf. Kohelet 12:11]. Day after day they pour forth speech, and night after night they declare knowledge [cf. Tehillim 19:3]; in the morning a man sows his seed, and in the evening he does not withhold his hand [cf. Kohelet 11:6]. Honored is the glory of God, and good in the eyes of his Maker is the man who pursues it.
+>
+> And one of the wise composed a treatise on the working of the courses and their stations — reckoning each fixed day and the months of the year — and at its completion he said: these are mighty matters.
+>
+> So a later scholar took up this composition and copied it, setting its argument down in writing — yet he wrote only what was brief and limited. And just as any man may forget — and this scholar likewise — and at times stray and err in the copying; and as the chronicles of the gentiles, in their corruption, at times spoke falsely concerning the things hidden in the heavens' secrets: therefore I have undertaken to open up their hidden things and bring to light their concealed matters — to open their gates and gather in their scattered teachings, to make plain their reckonings and to give understanding to their words.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam.pdf)

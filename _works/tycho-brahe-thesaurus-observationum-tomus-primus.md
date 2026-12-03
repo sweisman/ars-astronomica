@@ -9,8 +9,12 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-thesaurus-observationum-tomus-primus/
 description: "Tycho's observation logs from 1563 to 1585, from his first recorded observation at sixteen: the raw record behind the best naked-eye astronomy ever made."
-seo_title: "Thesaurus Observationum, Tomus Primus (1563–1585) by Tycho Brahe: English Translation"
+seo_title: "Thesaurus Observationum, Tomus Primus (Treasury of Observations, Volume I, 1563–1585) by Tycho Brahe: English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus.pdf"
+aka: "Treasury of Observations, Volume I"
+topics:
+  - title: "Tycho Brahe and His Circle"
+    url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -41,7 +45,7 @@ more_by_author:
   - title: "Triangulorum Planorum et Sphaericorum Praxis Arithmetica"
     url: "/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/"
     date: "1591"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/#book\",\"name\":\"Thesaurus Observationum, Tomus Primus\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs from 1563 to 1585, from his first recorded observation at sixteen: the raw record behind the best naked-eye astronomy ever made.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Primus\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\"},\"isBasedOn\":\"https://archive.org/details/operaomniaedidit10brahuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Primus\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/#book\",\"name\":\"Thesaurus Observationum, Tomus Primus\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs from 1563 to 1585, from his first recorded observation at sixteen: the raw record behind the best naked-eye astronomy ever made.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Primus\",\"alternateName\":[\"Treasury of Observations, Volume I\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Treasury of Observations, Volume I\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\",\"alternateName\":[\"Tyge Ottesen Brahe\"]},\"isBasedOn\":\"https://archive.org/details/operaomniaedidit10brahuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Primus\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-primus/\"}]}]}"
 ---
 
 For twenty-one years on the island of Hven, and afterwards in Bohemia, Tycho
@@ -79,3 +83,9 @@ covering 1586 to 1589, is
 [*Thesaurus Observationum, Tomus Secundus*](/works/tycho-brahe-thesaurus-observationum-tomus-secundus/),
 and [*Tomus Tertius*](/works/tycho-brahe-thesaurus-observationum-tomus-tertius/) and
 [*Tomus Quartus*](/works/tycho-brahe-thesaurus-observationum-tomus-quartus/) carry the record on to 1601.
+
+## From the translation
+
+> In editing Tycho Brahe's observations the editor has used the manuscript books preserved in the Royal Library, Copenhagen, in which the observations were written down partly by Tycho himself and partly by his pupils; a description of these books and their history will be found in the preface to this volume. To fill the gaps — which are most numerous in the observations and computations of the years 1582–1589 — he consulted a contemporary transcript, cod. Vindob. lat. 10,657–10,675, which in this edition is designated by the letter V. For the observations made before the month of December in the year 1577 he also consulted the transcript of Erasmus Bartholin.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus.pdf)

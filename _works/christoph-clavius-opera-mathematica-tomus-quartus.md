@@ -10,8 +10,14 @@ seo:
   type: WebPage
 permalink: /works/christoph-clavius-opera-mathematica-tomus-quartus/
 description: "Eight books on sundials, the most exhaustive Renaissance treatment of their geometry, with an instrument for laying them out."
-seo_title: "Opera Mathematica, Tomus Quartus (1612) by Christoph Clavius: English Translation"
+seo_title: "Clavius, Opera Mathematica IV (1612): Gnomonics, the Science of Sundials, in English"
 pdf: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quartus.pdf"
+aka: "Mathematical Works, Volume IV · Gnomonices"
+topics:
+  - title: "Astronomical Instruments"
+    url: "/topics/astronomical-instruments/"
+  - title: "Jesuit Astronomy and Mathematics"
+    url: "/topics/jesuit-science/"
 footnotes: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quartus_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -30,7 +36,7 @@ more_by_author:
   - title: "Opera Mathematica, Tomus Quintus (Gregorian calendar reform)"
     url: "/works/christoph-clavius-opera-mathematica-tomus-quintus/"
     date: "1612"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-quartus/#book\",\"name\":\"Opera Mathematica, Tomus Quartus (Gnomonice)\",\"url\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-quartus/\",\"inLanguage\":\"en\",\"description\":\"Eight books on sundials, the most exhaustive Renaissance treatment of their geometry, with an instrument for laying them out.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Opera Mathematica, Tomus Quartus (Gnomonice)\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\"},\"datePublished\":\"1612\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quartus.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\",\"name\":\"Christoph Clavius\",\"url\":\"https://arsastronomica.com/authors/christoph-clavius/\"},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10496547\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Clavius\",\"item\":\"https://arsastronomica.com/authors/christoph-clavius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Opera Mathematica, Tomus Quartus (Gnomonice)\",\"item\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-quartus/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-quartus/#book\",\"name\":\"Opera Mathematica, Tomus Quartus (Gnomonice)\",\"url\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-quartus/\",\"inLanguage\":\"en\",\"description\":\"Eight books on sundials, the most exhaustive Renaissance treatment of their geometry, with an instrument for laying them out.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Opera Mathematica, Tomus Quartus (Gnomonice)\",\"alternateName\":[\"Mathematical Works, Volume IV\",\"Gnomonices\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\"},\"datePublished\":\"1612\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quartus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Mathematical Works, Volume IV\",\"Gnomonices\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\",\"name\":\"Christoph Clavius\",\"url\":\"https://arsastronomica.com/authors/christoph-clavius/\",\"alternateName\":[\"Christopher Clavius\"]},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10496547\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Clavius\",\"item\":\"https://arsastronomica.com/authors/christoph-clavius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Opera Mathematica, Tomus Quartus (Gnomonice)\",\"item\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-quartus/\"}]}]}"
 ---
 
 Tomus IV is Clavius's *Gnomonices* — the most exhaustive Renaissance treatise on
@@ -64,3 +70,9 @@ projects.
 
 The translated source is the Mainz printing of 1612, the year of Clavius's death,
 dedicated like the other volumes to Prince Johann Gottfried.
+
+## From the translation
+
+> Since all those things that can be known through the shadow of the gnomon when the Sun shines, we have undertaken to describe in this our *Gnomonics* by careful reasonings — that is, by the firmest geometrical demonstrations and, as far as it can be done (with the good help of God, the Best and Greatest), by the clearest ones — and since very few before us have done this (for we see that all the rest, with one or two exceptions, have handed down a bare description of these matters, applying no demonstration at all), we judge it will not be out of place to spend this whole first book on various problems and theorems, together with matters to be explained both geometrically and astronomically. These, I say, we judge will be greatly profitable — indeed altogether necessary — so that afterwards the individual points bearing on the description of sundials can be demonstrated more briefly and more clearly.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quartus.pdf)

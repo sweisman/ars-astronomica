@@ -10,8 +10,14 @@ seo:
   type: WebPage
 permalink: /works/giovanni-battista-riccioli-astronomia-reformata/
 description: "Telescopic observations of Saturn, Jupiter and the fixed stars, reduced to tables and marshalled against a moving Earth."
-seo_title: "Astronomia Reformata (1665) by Giovanni Battista Riccioli: English Translation"
+seo_title: "Astronomia Reformata (Astronomy Reformed, 1665) by Giovanni Battista Riccioli: English Translation"
 pdf: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata.pdf"
+aka: "Astronomy Reformed"
+topics:
+  - title: "Jesuit Astronomy and Mathematics"
+    url: "/topics/jesuit-science/"
+  - title: "Astronomy After the Telescope"
+    url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
@@ -25,7 +31,7 @@ more_by_author:
   - title: "Almagestum Novum, Tomus Primus, Pars Prior"
     url: "/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/"
     date: "1651"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/#book\",\"name\":\"Astronomia Reformata\",\"url\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/\",\"inLanguage\":\"en\",\"description\":\"Telescopic observations of Saturn, Jupiter and the fixed stars, reduced to tables and marshalled against a moving Earth.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomia Reformata\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/#person\"},\"datePublished\":\"1665\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/#person\",\"name\":\"Giovanni Battista Riccioli\",\"url\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/\"},\"isBasedOn\":\"https://www.e-rara.ch/zut/content/titleinfo/141744\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Giovanni Battista Riccioli\",\"item\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomia Reformata\",\"item\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/#book\",\"name\":\"Astronomia Reformata\",\"url\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/\",\"inLanguage\":\"en\",\"description\":\"Telescopic observations of Saturn, Jupiter and the fixed stars, reduced to tables and marshalled against a moving Earth.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomia Reformata\",\"alternateName\":[\"Astronomy Reformed\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/#person\"},\"datePublished\":\"1665\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Astronomy Reformed\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/#person\",\"name\":\"Giovanni Battista Riccioli\",\"url\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/\"},\"isBasedOn\":\"https://www.e-rara.ch/zut/content/titleinfo/141744\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Giovanni Battista Riccioli\",\"item\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomia Reformata\",\"item\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/\"}]}]}"
 ---
 
 A mature reckoning with the heavens as the telescope was revealing them — a
@@ -70,3 +76,9 @@ misleading.
 The translated source is the 1665 printing in two tomes, which opens with a
 dedicatory title page and epistle and supplies two separate indexes — one of the
 books, and a fuller one of books and chapters following the prolegomena.
+
+## From the translation
+
+> In the second year of Mardokempados — that is, 28 of Nabonassar — on the 18th of Thoth, on the following night, an eclipse of the Moon of 3 digits was observed at Babylon at the very midpoint of the night, on the southern side. So Ptolemy, book 4, chapter 6 of the *Almagest*, whose text Lansbergen corrupts in the *Thesaurus*, p. 55, by substituting three scruples for three digits, so that the observation may do no damage to his own tables — although the text has, in full, [Greek: δακτύλους τρεῖς (daktylous treis, "three digits")]. The day was 8 March, going into the 9th, of the year 720 before Christ.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata.pdf)

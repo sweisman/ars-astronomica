@@ -25,11 +25,13 @@ social:
     - https://x.com/ArsAstronomica
 # One page per work and one per author, so each has its own indexable URL.
 # Pages are generated from the private repo by publish.py, which also sets
-# each one's permalink; do not edit _works/ or _authors/ by hand.
+# each one's permalink; do not edit _works/, _authors/ or _topics/ by hand.
 collections:
   works:
     output: true
   authors:
+    output: true
+  topics:
     output: true
 # The front page is index.md. README.md is the same text for readers of the
 # GitHub repo, and serving it too would publish a second, unstyled copy of the

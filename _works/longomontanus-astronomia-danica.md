@@ -10,15 +10,19 @@ seo:
   type: WebPage
 permalink: /works/longomontanus-astronomia-danica/
 description: "The fullest account of the Tychonic system, by the assistant who computed at Tycho's side, with tables, trigonometry, new stars and comets."
-seo_title: "Astronomia Danica (1622) by Longomontanus: English Translation"
+seo_title: "Astronomia Danica (Danish Astronomy, 1622) by Longomontanus: English Translation"
 pdf: "https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf"
+aka: "Danish Astronomy"
+topics:
+  - title: "Tycho Brahe and His Circle"
+    url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Longomontanus_Astronomia_Danica_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
 first_translation: "First English translation"
 source_title: "Internet Archive — astronomiadanica00long"
 source_url: "https://archive.org/details/astronomiadanica00long"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/#book\",\"name\":\"Astronomia Danica\",\"url\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/\",\"inLanguage\":\"en\",\"description\":\"The fullest account of the Tychonic system, by the assistant who computed at Tycho's side, with tables, trigonometry, new stars and comets.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomia Danica\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/longomontanus/#person\"},\"datePublished\":\"1622\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/longomontanus/#person\",\"name\":\"Longomontanus\",\"url\":\"https://arsastronomica.com/authors/longomontanus/\"},\"isBasedOn\":\"https://archive.org/details/astronomiadanica00long\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Longomontanus\",\"item\":\"https://arsastronomica.com/authors/longomontanus/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomia Danica\",\"item\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/#book\",\"name\":\"Astronomia Danica\",\"url\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/\",\"inLanguage\":\"en\",\"description\":\"The fullest account of the Tychonic system, by the assistant who computed at Tycho's side, with tables, trigonometry, new stars and comets.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomia Danica\",\"alternateName\":[\"Danish Astronomy\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/longomontanus/#person\"},\"datePublished\":\"1622\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Danish Astronomy\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/longomontanus/#person\",\"name\":\"Longomontanus\",\"url\":\"https://arsastronomica.com/authors/longomontanus/\",\"alternateName\":[\"Christen Sørensen Longomontanus\",\"Christian Severin\"]},\"isBasedOn\":\"https://archive.org/details/astronomiadanica00long\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Longomontanus\",\"item\":\"https://arsastronomica.com/authors/longomontanus/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomia Danica\",\"item\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/\"}]}]}"
 ---
 
 A comprehensive textbook of astronomy and the definitive technical account of
@@ -57,3 +61,13 @@ that could not yet distinguish it from the alternatives.
 The translated source is the 1640 printing, which opens with a dedicatory epistle
 and a set of commendatory addresses to the author as professor in the Royal
 Danish Academy.
+
+## From the translation
+
+> For either the analysis is directed generally to any question whatever, and falls under the single golden rule of proportion — where the quantity of the unknown, fourth (and so on), latent term is found either by the customary procedure handed down in Arithmetic, or by the more compendious route through prosthaphaereses [prostaphaereses].
+>
+> Or else a solution is fitted to the particular kinds of the proposed triangle, both plane and spherical, according to what is sought, with the reasoning about each kind suitably adapted from the foregoing theorems.
+>
+> This, then, is the order, this the sum of our analytic doctrine concerning triangles. If it is asked why this is placed first of all, in the very vestibule of an astronomical work, the answer is ready at hand: because it embraces the measurement of the whole universe. But if it is asked further why most of the theorems to be produced below as aids to the analysis are presented with their proofs by suitable demonstrations [ἀποδείξεις — Greek: apodeixeis, "demonstrations, proofs"], this too can be answered: that those proofs are taught in Geometry, and are here only cited, lest, while we aim at brevity, we be overwhelmed by the multitude and mass of such things — which, more rightly cultivated and demonstrated in their own ground, are channeled by little streams to this present use.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf)

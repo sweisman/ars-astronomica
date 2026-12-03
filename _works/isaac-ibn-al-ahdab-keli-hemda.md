@@ -9,8 +9,14 @@ seo:
   type: WebPage
 permalink: /works/isaac-ibn-al-ahdab-keli-hemda/
 description: "How to make and use the equatorium, an instrument that finds planetary positions geometrically rather than by table."
-seo_title: "Keli Ḥemda (late 14th c.) by Isaac ibn al-Aḥdab: English Translation"
+seo_title: "Keli Ḥemda (The Precious Instrument, late 14th c.) by Isaac ibn al-Aḥdab: English Translation"
 pdf: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda.pdf"
+aka: "The Precious Instrument · Keli Hemdah"
+topics:
+  - title: "Astronomical Instruments"
+    url: "/topics/astronomical-instruments/"
+  - title: "Medieval Hebrew Astronomy"
+    url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda_Footnotes.pdf"
 grade: "reading"
 first_translation: "First complete English translation"
@@ -20,7 +26,7 @@ more_by_author:
   - title: "Orah Selulah"
     url: "/works/isaac-ibn-al-ahdab-orah-selulah/"
     date: "c. 1396"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/isaac-ibn-al-ahdab-keli-hemda/#book\",\"name\":\"Keli Ḥemda\",\"url\":\"https://arsastronomica.com/works/isaac-ibn-al-ahdab-keli-hemda/\",\"inLanguage\":\"en\",\"description\":\"How to make and use the equatorium, an instrument that finds planetary positions geometrically rather than by table.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Keli Ḥemda\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/isaac-ibn-al-ahdab/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/isaac-ibn-al-ahdab/#person\",\"name\":\"R. Isaac ibn al-Aḥdab\",\"url\":\"https://arsastronomica.com/authors/isaac-ibn-al-ahdab/\"},\"isBasedOn\":\"https://gallica.bnf.fr/ark:/12148/btv1b10539303j\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Isaac ibn al-Aḥdab\",\"item\":\"https://arsastronomica.com/authors/isaac-ibn-al-ahdab/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Keli Ḥemda\",\"item\":\"https://arsastronomica.com/works/isaac-ibn-al-ahdab-keli-hemda/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/isaac-ibn-al-ahdab-keli-hemda/#book\",\"name\":\"Keli Ḥemda\",\"url\":\"https://arsastronomica.com/works/isaac-ibn-al-ahdab-keli-hemda/\",\"inLanguage\":\"en\",\"description\":\"How to make and use the equatorium, an instrument that finds planetary positions geometrically rather than by table.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Keli Ḥemda\",\"alternateName\":[\"The Precious Instrument\",\"Keli Hemdah\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/isaac-ibn-al-ahdab/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Precious Instrument\",\"Keli Hemdah\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/isaac-ibn-al-ahdab/#person\",\"name\":\"R. Isaac ibn al-Aḥdab\",\"url\":\"https://arsastronomica.com/authors/isaac-ibn-al-ahdab/\",\"alternateName\":[\"Isaac ben Solomon ibn al-Ahdab\"]},\"isBasedOn\":\"https://gallica.bnf.fr/ark:/12148/btv1b10539303j\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Isaac ibn al-Aḥdab\",\"item\":\"https://arsastronomica.com/authors/isaac-ibn-al-ahdab/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Keli Ḥemda\",\"item\":\"https://arsastronomica.com/works/isaac-ibn-al-ahdab-keli-hemda/\"}]}]}"
 ---
 
 Isaac ibn al-Aḥdab's *Keli Ḥemda* ("The Precious Instrument") — a description of
@@ -60,3 +66,9 @@ routes.
 The translated witness is BnF Hébreu 1031, folios 208r–215v — a richly rubricated
 Hebrew astronomy anthology that also contains a Hebrew *De Sphaera* and works
 of ibn Ezra.
+
+## From the translation
+
+> This is how the small bar, which is called "the line of straightness" [קו היושר], is made. Make a straight bar that has only one side, with its centre at its one end; that end shall be round or square. That circle or square shall be twice as thick as the rest of the bar. In the centre of that circle, which is aligned with the edge of the bar, make a fixed pin like the pin in the plate that is called "the centre of the deferents," of the same thickness and height, neither less nor more, so that it enters the hole of the circle of the signs that is in the rete and does not exceed the thickness of the rete. The second end of the bar shall be made so that, when this bar is placed in the hole of the circle of the signs, it moves and passes over the face of the large bar that is fixed in the plate. Nothing needs to be written on it, except that, if you wish, you may write "the line of straightness" on its surface.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda.pdf)

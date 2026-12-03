@@ -9,8 +9,12 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-thesaurus-observationum-tomus-secundus/
 description: "Tycho's observation logs for 1586 to 1589, at the height of the Hven observatory, with a catalogue of the zodiacal stars."
-seo_title: "Thesaurus Observationum, Tomus Secundus (1586–1589) by Tycho Brahe: English Translation"
+seo_title: "Thesaurus Observationum, Tomus Secundus (Treasury of Observations, Volume II, 1586–1589) by Tycho Brahe: English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf"
+aka: "Treasury of Observations, Volume II"
+topics:
+  - title: "Tycho Brahe and His Circle"
+    url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -41,7 +45,7 @@ more_by_author:
   - title: "Triangulorum Planorum et Sphaericorum Praxis Arithmetica"
     url: "/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/"
     date: "1591"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/#book\",\"name\":\"Thesaurus Observationum, Tomus Secundus\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs for 1586 to 1589, at the height of the Hven observatory, with a catalogue of the zodiacal stars.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Secundus\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\"},\"isBasedOn\":\"https://archive.org/details/operaomniaedidit11brahuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Secundus\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/#book\",\"name\":\"Thesaurus Observationum, Tomus Secundus\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs for 1586 to 1589, at the height of the Hven observatory, with a catalogue of the zodiacal stars.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Secundus\",\"alternateName\":[\"Treasury of Observations, Volume II\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Treasury of Observations, Volume II\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\",\"alternateName\":[\"Tyge Ottesen Brahe\"]},\"isBasedOn\":\"https://archive.org/details/operaomniaedidit11brahuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Secundus\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-secundus/\"}]}]}"
 ---
 
 For twenty-one years on the island of Hven, and afterwards in Bohemia, Tycho
@@ -73,3 +77,11 @@ to 1585 and opening with Dreyer's introduction to the whole series, is
 The record continues in [*Tomus Tertius*](/works/tycho-brahe-thesaurus-observationum-tomus-tertius/),
 for 1590 to 1595, and
 [*Tomus Quartus*](/works/tycho-brahe-thesaurus-observationum-tomus-quartus/), for 1596 to 1601.
+
+## From the translation
+
+> At midday it was exceptionally clear, and the air was purer than it had been at any time since the beginning of this year. So, with the greater subterranean armillae, right around midday, the declination of the Sun was taken
+>
+> twice or three times, with both pinnules, as 13° 21′ south. The Tychonic quadrant fixed to the wall agrees with this fully: with both pinnules it gave the altitude of the Sun, fairly precisely, as 20° 44½′, and subtracting this from the elevation of the equator, 34° 5½′, leaves the apparent declination of the Sun as 13° 21′, in full agreement with the observation by the armillae. With both sextants, however, which had recently been corrected, the altitude of the Sun came out as 20° 44⅚′, the two giving exactly the same value; on this reckoning the declination of the Sun would be 20 seconds, or a third of one minute, smaller than the one observed with the armillae. But the observation by the mural and by the armilla is rather to be trusted.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf)

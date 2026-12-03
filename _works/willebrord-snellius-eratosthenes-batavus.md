@@ -9,9 +9,13 @@ date_year: "1617"
 seo:
   type: WebPage
 permalink: /works/willebrord-snellius-eratosthenes-batavus/
-description: "How the Earth was measured by chaining triangles across Holland, the survey that founded modern geodesy."
-seo_title: "Eratosthenes Batavus (1617): Snellius Measures the Earth"
+description: "Willebrord Snell measures the Earth by chaining triangles across Holland: the 1617 survey that founded modern geodesy."
+seo_title: "Eratosthenes Batavus (1617): Willebrord Snell Measures the Earth, in English"
 pdf: "https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus.pdf"
+aka: "The Dutch Eratosthenes"
+topics:
+  - title: "Mathematics, Geometry and Measurement"
+    url: "/topics/mathematics-and-geometry/"
 footnotes: "https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -21,7 +25,7 @@ more_by_author:
   - title: "Observationes Hassiacae"
     url: "/works/willebrord-snellius-observationes-hassiacae/"
     date: "1618"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/#book\",\"name\":\"Eratosthenes Batavus\",\"url\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/\",\"inLanguage\":\"en\",\"description\":\"How the Earth was measured by chaining triangles across Holland, the survey that founded modern geodesy.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Eratosthenes Batavus\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\"},\"datePublished\":\"1617\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\",\"name\":\"Willebrord Snellius\",\"url\":\"https://arsastronomica.com/authors/willebrord-snellius/\"},\"isBasedOn\":\"https://www.e-rara.ch/zut/doi/10.3931/e-rara-2205\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Willebrord Snellius\",\"item\":\"https://arsastronomica.com/authors/willebrord-snellius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Eratosthenes Batavus\",\"item\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/#book\",\"name\":\"Eratosthenes Batavus\",\"url\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/\",\"inLanguage\":\"en\",\"description\":\"Willebrord Snell measures the Earth by chaining triangles across Holland: the 1617 survey that founded modern geodesy.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Eratosthenes Batavus\",\"alternateName\":[\"The Dutch Eratosthenes\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\"},\"datePublished\":\"1617\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Dutch Eratosthenes\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\",\"name\":\"Willebrord Snellius\",\"url\":\"https://arsastronomica.com/authors/willebrord-snellius/\",\"alternateName\":[\"Willebrord Snel van Royen\",\"Snell\"]},\"isBasedOn\":\"https://www.e-rara.ch/zut/doi/10.3931/e-rara-2205\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Willebrord Snellius\",\"item\":\"https://arsastronomica.com/authors/willebrord-snellius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Eratosthenes Batavus\",\"item\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/\"}]}]}"
 ---
 
 The founding text of modern geodesy. In 1615 Snellius measured the arc of the
@@ -64,3 +68,10 @@ eventually measured.
 
 The translated source is the 1617 printing, which opens with commendatory
 verses to the author, including a scazon — a "limping" choliambic poem.
+
+## From the translation
+
+> In the beginning, when a single garden — a plot of no great size — could hold the whole human race, and the entire world was reckoned to lie under the roof of one head of a household, men lived out their lives content with the yield of the one soil they occupied, far removed from ambition and luxury. Afterwards, as humankind multiplied and a single estate and a single piece of ground no longer sufficed to feed so many, they gradually broke up into phratries [*phratrias*] and tribes and withdrew further from one another,
+> each giving way to the next as convenience dictated, and, as the heat grew, going off to lands that a different sun warmed. At last a stubborn race provoked the anger of the supreme Deity against itself, and for that reason — hateful to God — deserved to be rooted out utterly, so that a single Ark carried the very few souls held back as seed, the hope of a world that would grow up again. Once the Deity had at last been appeased by so pitiable a destruction of so many people, and the patriarchs had been enriched with a most numerous offspring, the territory of Mesopotamia or Babylonia alone could no longer hold so populous a nation. So they divided this whole world among themselves like an inheritance, each taking possession of some part of it to live in; and, leaving the plains of Mesopotamia, they were scattered by God into places as far apart as could be, divided not only in their dwellings but in their languages as well. Only then were they first placed under the necessity of describing the position of places and the courses of routes.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus.pdf)

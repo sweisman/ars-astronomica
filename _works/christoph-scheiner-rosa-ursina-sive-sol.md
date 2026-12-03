@@ -10,8 +10,14 @@ seo:
   type: WebPage
 permalink: /works/christoph-scheiner-rosa-ursina-sive-sol/
 description: "The first comprehensive treatise on sunspots: proof that the Sun rotates, the tilt of its axis, and a quarrel with Galileo over who saw the spots first."
-seo_title: "Rosa Ursina sive Sol (1630) by Christoph Scheiner: English Translation"
+seo_title: "Rosa Ursina sive Sol (The Bear's Rose, or The Sun, 1630) by Christoph Scheiner: English Translation"
 pdf: "https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol.pdf"
+aka: "The Bear's Rose, or The Sun"
+topics:
+  - title: "Jesuit Astronomy and Mathematics"
+    url: "/topics/jesuit-science/"
+  - title: "Astronomy After the Telescope"
+    url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
@@ -22,7 +28,7 @@ more_by_author:
   - title: "Refractiones Coelestes"
     url: "/works/christoph-scheiner-refractiones-coelestes/"
     date: "1617"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-scheiner-rosa-ursina-sive-sol/#book\",\"name\":\"Rosa Ursina sive Sol\",\"url\":\"https://arsastronomica.com/works/christoph-scheiner-rosa-ursina-sive-sol/\",\"inLanguage\":\"en\",\"description\":\"The first comprehensive treatise on sunspots: proof that the Sun rotates, the tilt of its axis, and a quarrel with Galileo over who saw the spots first.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Rosa Ursina sive Sol\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-scheiner/#person\"},\"datePublished\":\"1630\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-scheiner/#person\",\"name\":\"Christoph Scheiner\",\"url\":\"https://arsastronomica.com/authors/christoph-scheiner/\"},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb11348805\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Scheiner\",\"item\":\"https://arsastronomica.com/authors/christoph-scheiner/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Rosa Ursina sive Sol\",\"item\":\"https://arsastronomica.com/works/christoph-scheiner-rosa-ursina-sive-sol/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-scheiner-rosa-ursina-sive-sol/#book\",\"name\":\"Rosa Ursina sive Sol\",\"url\":\"https://arsastronomica.com/works/christoph-scheiner-rosa-ursina-sive-sol/\",\"inLanguage\":\"en\",\"description\":\"The first comprehensive treatise on sunspots: proof that the Sun rotates, the tilt of its axis, and a quarrel with Galileo over who saw the spots first.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Rosa Ursina sive Sol\",\"alternateName\":[\"The Bear's Rose, or The Sun\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-scheiner/#person\"},\"datePublished\":\"1630\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Bear's Rose, or The Sun\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-scheiner/#person\",\"name\":\"Christoph Scheiner\",\"url\":\"https://arsastronomica.com/authors/christoph-scheiner/\"},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb11348805\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Scheiner\",\"item\":\"https://arsastronomica.com/authors/christoph-scheiner/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Rosa Ursina sive Sol\",\"item\":\"https://arsastronomica.com/works/christoph-scheiner-rosa-ursina-sive-sol/\"}]}]}"
 ---
 
 *Rosa Ursina* is the first comprehensive treatise on sunspots and a foundational
@@ -63,3 +69,9 @@ remained the standard reference on solar phenomena for over a century.
 The translated source is the 1630 printing, dedicated to Paolo Giordano II Orsini,
 Duke of Bracciano — whose family emblem, the rose and the bear, supplies the
 book its otherwise puzzling title.
+
+## From the translation
+
+> In the year 1624, kind Reader, I had come to Italy in the company of the most serene Archduke Charles of Austria [Karl of Austria], of most devout memory, and had been sent by him from Genoa to Rome, to the Supreme Pontiff, to transact certain business. While staying there, I shared with friends a few of the many things I had noted, since the year 1611, in continuous observations of the Sun. They urged me insistently not to go on suppressing labors so useful to Philosophy; and I promised to satisfy them, as far as my occupations should allow, once I had returned to Germany and settled the affairs of the College of Neisse [Nissensis Collegii] entrusted to me. To those who complained of longer delays I offered the plain truth: that the observations, made for the most part in Silesia, had been left behind there, and could not be laid out, given the great distance between the places, the injuries of the times, and the difficulties of travel. In fact, however, over and above this, my mind—drawn off to other business and to travel—shrank from so serious an undertaking in an alien place and time, and aspired to nothing but returning as quickly as possible to its appointed duty and studies.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol.pdf)

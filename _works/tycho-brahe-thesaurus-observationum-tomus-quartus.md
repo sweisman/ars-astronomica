@@ -9,8 +9,12 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-thesaurus-observationum-tomus-quartus/
 description: "Tycho's observation logs for 1596 to 1601, from the last years on Hven through his exile in Germany and Bohemia."
-seo_title: "Thesaurus Observationum, Tomus Quartus (1596–1601) by Tycho Brahe: English Translation"
+seo_title: "Thesaurus Observationum, Tomus Quartus (Treasury of Observations, Volume IV, 1596–1601) by Tycho Brahe: English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf"
+aka: "Treasury of Observations, Volume IV"
+topics:
+  - title: "Tycho Brahe and His Circle"
+    url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus_Footnotes.pdf"
 grade: "reading"
 first_translation: "First English translation"
@@ -41,7 +45,7 @@ more_by_author:
   - title: "Triangulorum Planorum et Sphaericorum Praxis Arithmetica"
     url: "/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/"
     date: "1591"
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/#book\",\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs for 1596 to 1601, from the last years on Hven through his exile in Germany and Bohemia.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf\",\"encodingFormat\":\"application/pdf\"},\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\"},\"isBasedOn\":\"https://goobi.tib.eu/viewer/image/833138502/1/\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/#book\",\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs for 1596 to 1601, from the last years on Hven through his exile in Germany and Bohemia.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"alternateName\":[\"Treasury of Observations, Volume IV\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Treasury of Observations, Volume IV\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\",\"alternateName\":[\"Tyge Ottesen Brahe\"]},\"isBasedOn\":\"https://goobi.tib.eu/viewer/image/833138502/1/\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/\"}]}]}"
 ---
 
 For twenty-one years on the island of Hven, and afterwards in Bohemia, Tycho
@@ -69,3 +73,11 @@ of only two complete and reliable witnesses to them.
 The source is the 1926 Copenhagen volume of Dreyer's *Tychonis Brahe Dani Opera
 Omnia*, from the TIB Hannover. The record begins in
 [*Thesaurus Observationum, Tomus Primus*](/works/tycho-brahe-thesaurus-observationum-tomus-primus/).
+
+## From the translation
+
+> At hour 7 39 the western limb of the ☾ was seen in a straight line with the right, or eastern, shoulder of Orion and Capella. The ☾ was, moreover, set roughly midway between the two fixed stars, since, from the inner edge of the circumference of the halo that surrounded the ☾ this evening, and by which the said fixed stars were enclosed together, Capella was observed with the Radius to be about 2¼° away towards the ☾, and on the other side the shoulder of Orion at a nearly equal distance. The position and mutual arrangement of the ☾, the said halo and the stars was such as is set down here [qualis hic aſcriptus eſt]. Further, the distance from the nearer limb of the ☾ to the circumference of the halo, by the Radius, was 23⅖ g.
+>
+> Afterwards, when the ☾ was approaching the 90th degree of the ecliptic, its distance from ♂ was observed, because no other stars were visible on account of snow clouds [ob nubes niuosas]. It would, moreover, be at about the 90th degree at H. 9½, in 20⅔ ♊. These observations are therefore especially useful for examining its latitude and parallax, since it was not far from the summer tropic.
+
+[Read the whole translation (PDF)](https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf)

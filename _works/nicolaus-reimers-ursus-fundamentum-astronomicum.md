@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/nicolaus-reimers-ursus-fundamentum-astronomicum/
 description: "A new method of sines and triangles, and the world system Tycho Brahe accused its author of stealing."
-seo_title: "Fundamentum Astronomicum (The Foundation of Astronomy, 1588) by Nicolaus Reimers Ursus: English Translation"
+seo_title: "Ursus’s Fundamentum Astronomicum — English Translation"
 pdf: "https://books.arsastronomica.com/Nicolaus_Reimers_Ursus_Fundamentum_Astronomicum.pdf"
 aka: "The Foundation of Astronomy"
 topics:

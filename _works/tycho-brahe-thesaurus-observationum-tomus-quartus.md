@@ -9,7 +9,7 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-thesaurus-observationum-tomus-quartus/
 description: "Tycho's observation logs for 1596 to 1601, from the last years on Hven through his exile in Germany and Bohemia."
-seo_title: "Thesaurus Observationum, Tomus Quartus (Treasury of Observations, Volume IV, 1596–1601) by Tycho Brahe: English Translation"
+seo_title: "Tycho Brahe’s Thesaurus Observationum, Vol. IV (1596–1601) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf"
 aka: "Treasury of Observations, Volume IV"
 topics:

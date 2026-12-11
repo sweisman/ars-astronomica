@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/
 description: "One of the first scientific works written in Hebrew rather than Arabic: the shape of the cosmos, the paths of Sun and Moon, and the inhabited world."
-seo_title: "Sefer Tsurat HaArets (The Form of the Earth, c. 1132) by Avraham bar Ḥiyya ha-Nasi: English Translation"
+seo_title: "Bar Ḥiyya’s Sefer Tsurat HaArets (The Form of the Earth) — English Translation"
 pdf: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets.pdf"
 aka: "The Form of the Earth · Tzurat ha-Aretz"
 topics:

@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/avraham-bar-hiyya-ha-nasi-cheshbon-mahalechot-hakochavim/
 description: "Twenty gates of mathematical astronomy in Hebrew, from arithmetic and chords to the planets' courses and the conversion of Hebrew, Muslim and Roman eras."
-seo_title: "Cheshbon Mahalechot HaKochavim (The Reckoning of the Courses of the Stars, c. 1136) by Avraham bar Ḥiyya ha-Nasi: English Translation"
+seo_title: "Bar Ḥiyya’s Cheshbon Mahalechot HaKochavim — English Translation"
 pdf: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Cheshbon_Mahalechot_HaKochavim.pdf"
 aka: "The Reckoning of the Courses of the Stars · Heshbon Mahalakhot ha-Kokhavim"
 topics:

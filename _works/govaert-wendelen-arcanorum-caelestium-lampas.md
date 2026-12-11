@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/govaert-wendelen-arcanorum-caelestium-lampas/
 description: "Four astronomical claims hidden in Latin hexameters, then revealed by anagram, to stake the author's priority before his tables appeared."
-seo_title: "Arcanorum Caelestium Lampas (The Lamp of Heavenly Secrets, 1643) by Govaert Wendelen: English Translation"
+seo_title: "Wendelen’s Arcanorum Caelestium Lampas — English Translation"
 pdf: "https://books.arsastronomica.com/Govaert_Wendelen_Arcanorum_Caelestium_Lampas.pdf"
 aka: "The Lamp of Heavenly Secrets"
 topics:

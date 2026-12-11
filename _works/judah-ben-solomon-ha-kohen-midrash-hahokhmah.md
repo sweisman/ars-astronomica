@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/
 description: "An encyclopedia of logic, natural science and astronomy, translated by its author from his own Arabic for Hebrew readers."
-seo_title: "Midrash HaḤokhmah (The Exposition of Wisdom, c. 1247) by Judah ben Solomon ha-Kohen: English Translation"
+seo_title: "Judah ha-Kohen’s Midrash HaḤokhmah — English Translation"
 pdf: "https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah.pdf"
 aka: "The Exposition of Wisdom · Midrash ha-Hokhmah"
 topics:

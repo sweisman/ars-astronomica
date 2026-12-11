@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/
 description: "The Jesuit encyclopedia of astronomy: the sphere, Sun, Moon, eclipses, stars and planets, with the map whose crater names astronomers still use."
-seo_title: "Almagestum Novum, Tomus Primus, Pars Prior (The New Almagest, Volume I, Part 1, 1651) by Giovanni Battista Riccioli: English Translation"
+seo_title: "Riccioli’s Almagestum Novum, Part 1 — English Translation"
 pdf: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Almagestum_Novum_Tomus_Primus_Pars_Prior.pdf"
 aka: "The New Almagest, Volume I, Part 1"
 topics:

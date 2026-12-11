@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-astronomiae-instauratae-progymnasmata/
 description: "Solar and lunar theory, the best star catalogue before the telescope, and the new star of 1572, left unfinished and carried to press by Kepler."
-seo_title: "Astronomiae Instauratae Progymnasmata (Introductory Exercises toward a Restored Astronomy, 1602) by Tycho Brahe: English Translation"
+seo_title: "Tycho Brahe’s Astronomiae Instauratae Progymnasmata — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf"
 aka: "Introductory Exercises toward a Restored Astronomy"
 topics:

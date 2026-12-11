@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/eliyahu-mizrahi-kitsur-hamelakhat-hamispar/
 description: "Arithmetic taught step by step by the chief rabbi of the Ottoman Empire: the operations, fractions, proportion and roots, with methods for checking each."
-seo_title: "Kitsur HaMelakhat HaMispar (Compendium of the Art of Number, c. 1500) by Eliyahu Mizrahi: English Translation"
+seo_title: "Eliyahu Mizrahi’s Kitsur HaMelakhat HaMispar — English Translation"
 pdf: "https://books.arsastronomica.com/Eliyahu_Mizrahi_Kitsur_HaMelakhat_HaMispar.pdf"
 aka: "Compendium of the Art of Number · Melekhet ha-Mispar"
 topics:

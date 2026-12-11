@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/pinchas-eliyahu-hurwitz-sefer-habris-hashalem/
 description: "Enlightenment science in one part, Lurianic Kabbalah in the other, including early Jewish writing on life on other worlds."
-seo_title: "Sefer HaBris HaShalem (The Book of the Covenant, 1797) by Pinchas Eliyahu Hurwitz: English Translation"
+seo_title: "Hurwitz’s Sefer HaBris HaShalem (The Book of the Covenant) — English Translation"
 pdf: "https://books.arsastronomica.com/Pinchas_Eliyahu_Hurwitz_Sefer_HaBris_HaShalem.pdf"
 aka: "The Book of the Covenant · Sefer ha-Berit"
 topics:

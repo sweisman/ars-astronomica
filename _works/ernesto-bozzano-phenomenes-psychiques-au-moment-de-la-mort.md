@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/ernesto-bozzano-phenomenes-psychiques-au-moment-de-la-mort/
 description: "Three studies classifying the phenomena reported at deathbeds: apparitions of the dead, objects moving at the moment of death, and music no one played."
-seo_title: "Phénomènes psychiques au moment de la mort (Psychic Phenomena at the Moment of Death, 1923) by Ernesto Bozzano: English Translation"
+seo_title: "Bozzano’s Phénomènes psychiques au moment de la mort — English Translation"
 pdf: "https://books.arsastronomica.com/Ernesto_Bozzano_Phenomenes_psychiques_au_moment_de_la_mort.pdf"
 aka: "Psychic Phenomena at the Moment of Death"
 footnotes: "https://books.arsastronomica.com/Ernesto_Bozzano_Phenomenes_psychiques_au_moment_de_la_mort_Footnotes.pdf"

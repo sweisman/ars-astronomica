@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/david-origanus-ephemerides-brandenburgicae/
 description: "Sixty years of daily positions of the Sun, Moon and planets, computed on both Tychonic and Copernican foundations."
-seo_title: "Ephemerides Brandenburgicae (The Brandenburg Ephemerides, 1609) by David Origanus: English Translation"
+seo_title: "Origanus’s Ephemerides Brandenburgicae — English Translation"
 pdf: "https://books.arsastronomica.com/David_Origanus_Ephemerides_Brandenburgicae.pdf"
 aka: "The Brandenburg Ephemerides"
 topics:

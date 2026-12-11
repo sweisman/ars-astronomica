@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/johannes-hevelius-machina-coelestis-pars-prior/
 description: "The instruments of Europe's largest observatory after Uraniborg, whose defence of naked-eye sights drew Hooke's attack and Halley's visit."
-seo_title: "Machina Coelestis, Pars Prior (The Celestial Machine, Part 1, 1673) by Johannes Hevelius: English Translation"
+seo_title: "Hevelius’s Machina Coelestis, Part 1 — English Translation"
 pdf: "https://books.arsastronomica.com/Johannes_Hevelius_Machina_Coelestis_Pars_Prior.pdf"
 aka: "The Celestial Machine, Part 1"
 topics:

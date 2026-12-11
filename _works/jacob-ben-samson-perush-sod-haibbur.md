@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/jacob-ben-samson-perush-sod-haibbur/
 description: "An early Ashkenazi commentary on computing the Hebrew calendar, from Rashi's circle, preserved in the North French Hebrew Miscellany."
-seo_title: "Perush Sod HaIbbur (Commentary on the Secret of Intercalation, c. 1123) by Jacob ben Samson: English Translation"
+seo_title: "Perush Sod HaIbbur (Commentary on Intercalation) — English Translation"
 pdf: "https://books.arsastronomica.com/Jacob_ben_Samson_attrib_Perush_Sod_HaIbbur.pdf"
 aka: "Commentary on the Secret of Intercalation · Sod ha-Ibbur"
 topics:

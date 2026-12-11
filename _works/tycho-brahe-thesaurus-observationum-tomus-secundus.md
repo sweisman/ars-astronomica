@@ -9,7 +9,7 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-thesaurus-observationum-tomus-secundus/
 description: "Tycho's observation logs for 1586 to 1589, at the height of the Hven observatory, with a catalogue of the zodiacal stars."
-seo_title: "Thesaurus Observationum, Tomus Secundus (Treasury of Observations, Volume II, 1586–1589) by Tycho Brahe: English Translation"
+seo_title: "Tycho Brahe’s Thesaurus Observationum, Vol. II (1586–1589) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf"
 aka: "Treasury of Observations, Volume II"
 topics:

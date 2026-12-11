@@ -9,7 +9,7 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-thesaurus-observationum-tomus-tertius/
 description: "Tycho's observation logs for 1590 to 1595, the last full years of the Hven observatory."
-seo_title: "Thesaurus Observationum, Tomus Tertius (Treasury of Observations, Volume III, 1590–1595) by Tycho Brahe: English Translation"
+seo_title: "Tycho Brahe’s Thesaurus Observationum, Vol. III (1590–1595) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf"
 aka: "Treasury of Observations, Volume III"
 topics:

@@ -9,7 +9,7 @@ seo:
   type: WebPage
 permalink: /works/tycho-brahe-thesaurus-observationum-tomus-primus/
 description: "Tycho's observation logs from 1563 to 1585, from his first recorded observation at sixteen: the raw record behind the best naked-eye astronomy ever made."
-seo_title: "Thesaurus Observationum, Tomus Primus (Treasury of Observations, Volume I, 1563–1585) by Tycho Brahe: English Translation"
+seo_title: "Tycho Brahe’s Thesaurus Observationum, Vol. I (1563–1585) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus.pdf"
 aka: "Treasury of Observations, Volume I"
 topics:

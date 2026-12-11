@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-posterior/
 description: "Comets, new stars and the systems of the world, with 126 arguments for and against the Earth's motion, set out fairly enough that both sides read them."
-seo_title: "Almagestum Novum, Tomus Primus, Pars Posterior (The New Almagest, Volume I, Part 2, 1651) by Giovanni Battista Riccioli: English Translation"
+seo_title: "Riccioli’s Almagestum Novum, Part 2 — English Translation"
 pdf: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Almagestum_Novum_Tomus_Primus_Pars_Posterior.pdf"
 aka: "The New Almagest, Volume I, Part 2"
 topics:

@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/johannes-hevelius-selenographia/
 description: "The first lunar atlas drawn from systematic telescopic observation, the Moon night by night through its phases, engraved by the astronomer himself."
-seo_title: "Selenographia (Selenography, or a Description of the Moon, 1647) by Johannes Hevelius: English Translation"
+seo_title: "Hevelius’s Selenographia (1647 Lunar Atlas) — English Translation"
 pdf: "https://books.arsastronomica.com/Johannes_Hevelius_Selenographia.pdf"
 aka: "Selenography, or a Description of the Moon"
 topics:

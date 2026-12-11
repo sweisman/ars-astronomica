@@ -9,7 +9,7 @@ seo:
   type: WebPage
 permalink: /works/mordecai-comtino-sefer-haheshbon-vehamiddot/
 description: "Arithmetic and practical geometry from fifteenth-century Constantinople, by a Rabbanite scholar who taught Karaites."
-seo_title: "Sefer HaḤeshbon VeHaMiddot (The Book of Arithmetic and Measures, 15th c.) by Mordecai Comtino: English Translation"
+seo_title: "Comtino’s Sefer HaḤeshbon VeHaMiddot — English Translation"
 pdf: "https://books.arsastronomica.com/Mordecai_Comtino_Sefer_HaHeshbon_VeHaMiddot.pdf"
 aka: "The Book of Arithmetic and Measures · Sefer ha-Heshbon ve-ha-Middot"
 topics:

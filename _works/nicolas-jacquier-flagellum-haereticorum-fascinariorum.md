@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/nicolas-jacquier-flagellum-haereticorum-fascinariorum/
 description: "An inquisitor argues, against the Canon Episcopi, that the witches' sabbath is bodily, real and heretical."
-seo_title: "Flagellum Haereticorum Fascinariorum (The Scourge of Heretical Witches, 1458) by Nicolas Jacquier: English Translation"
+seo_title: "Jacquier’s Flagellum Haereticorum Fascinariorum — English Translation"
 pdf: "https://books.arsastronomica.com/Nicolas_Jacquier_Flagellum_Haereticorum_Fascinariorum.pdf"
 aka: "The Scourge of Heretical Witches"
 topics:

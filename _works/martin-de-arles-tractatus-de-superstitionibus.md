@@ -10,7 +10,7 @@ seo:
   type: WebPage
 permalink: /works/martin-de-arles-tractatus-de-superstitionibus/
 description: "A Navarrese archdeacon catalogues the charms, lucky days and divinations he met in his own parishes, and judges each one."
-seo_title: "Tractatus de Superstitionibus (Treatise on Superstitions, c. 1510) by Martín de Arles: English Translation"
+seo_title: "Martín de Arles’s Tractatus de Superstitionibus — English Translation"
 pdf: "https://books.arsastronomica.com/Martin_de_Arles_Tractatus_de_Superstitionibus.pdf"
 aka: "Treatise on Superstitions"
 topics:

@@ -12,13 +12,14 @@ permalink: /works/govaert-wendelen-arcanorum-caelestium-lampas/
 description: "Four astronomical claims hidden in Latin hexameters, then revealed by anagram, to stake the author's priority before his tables appeared."
 seo_title: "Wendelen’s Arcanorum Caelestium Lampas — English Translation"
 pdf: "https://books.arsastronomica.com/Govaert_Wendelen_Arcanorum_Caelestium_Lampas.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "The Lamp of Heavenly Secrets"
 topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Govaert_Wendelen_Arcanorum_Caelestium_Lampas_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10132909 shelfmark Phys.m. 216#Beibd.1, a tract bound into another volume"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10132909"
 more_by_author:

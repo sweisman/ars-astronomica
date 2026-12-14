@@ -22,10 +22,10 @@ that may carry inline Markdown, date_label and source_title, are rendered.
   {%- if page.date_label %} &middot; {{ page.date_label | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}
 </p>
 
-<p><em>{% if page.first_translation %}{{ page.first_translation }}, by{% else %}English translation by{% endif %} Scott Weisman</em></p>
+{% if page.credit %}<p><em>{{ page.credit | escape }}</em></p>{% endif %}
 
 <p>
-  <a href="{{ page.pdf }}">Read the translation (PDF)</a>
+  <a href="{{ page.pdf }}">{{ page.pdf_label | escape }}</a>
   {% if page.footnotes %} &middot; <a href="{{ page.footnotes }}">Editorial footnotes (PDF)</a>{% endif %}
 </p>
 

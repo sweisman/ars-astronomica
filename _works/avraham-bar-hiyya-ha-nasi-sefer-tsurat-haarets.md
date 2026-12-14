@@ -12,6 +12,8 @@ permalink: /works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/
 description: "One of the first scientific works written in Hebrew rather than Arabic: the shape of the cosmos, the paths of Sun and Moon, and the inhabited world."
 seo_title: "Bar Ḥiyya’s Sefer Tsurat HaArets (The Form of the Earth) — English Translation"
 pdf: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Form of the Earth · Tzurat ha-Aretz"
 topics:
   - title: "Medieval Hebrew Astronomy"
@@ -20,7 +22,6 @@ redirect_from:
   - "/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-ha-arets/"
 footnotes: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "NYPL Digital Collections Dorot Jewish Division — item ce668260-c766-0132-045a-58d385a7b928"
 source_url: "https://digitalcollections.nypl.org/items/ce668260-c766-0132-045a-58d385a7b928"
 more_by_author:

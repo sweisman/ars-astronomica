@@ -12,6 +12,8 @@ permalink: /works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arith
 description: "Sixteen rules for solving plane and spherical triangles by arithmetic: the working trigonometry behind the Uraniborg observations."
 seo_title: "Tycho Brahe’s Triangulorum Praxis Arithmetica (1591) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Triangulorum_Planorum_et_Sphaericorum_Praxis_Arithmetica.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Arithmetical Practice of Plane and Spherical Triangles"
 topics:
   - title: "Mathematics, Geometry and Measurement"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Triangulorum_Planorum_et_Sphaericorum_Praxis_Arithmetica_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Bayerische Staatsbibliothek, 4 Math.p. 50 g — bsb11505776"
 source_url: "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11505776-7"
 more_by_author:

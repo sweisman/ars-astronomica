@@ -12,6 +12,8 @@ permalink: /works/david-gans-nechmad-venaim/
 description: "A Hebrew textbook of astronomy by a man who visited Tycho Brahe's observatory, with the author's own preface restored from a single surviving prospectus."
 seo_title: "Nechmad VeNa'im (Pleasant and Delightful, c. 1613) by David Gans: English Translation"
 pdf: "https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "Pleasant and Delightful · Nehmad ve-Naim"
 topics:
   - title: "Hebrew Science in the Early Modern Age"
@@ -21,7 +23,6 @@ redirect_from:
 footnotes: "https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
-first_translation: "First complete English translation"
 source_title: "National Library of Israel — Rosetta IE32709375, shelfmark 35 V 1770 catalog NNL_ALEPH990011964030205171"
 source_url: "https://www.nli.org.il/en/books/NNL_ALEPH990011964030205171/NLI"
 more_by_author:

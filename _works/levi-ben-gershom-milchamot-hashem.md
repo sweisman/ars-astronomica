@@ -12,13 +12,14 @@ permalink: /works/levi-ben-gershom-milchamot-hashem/
 description: "On the soul, prophecy, divine knowledge, providence, the heavens and creation, dissenting from Maimonides wherever reason demands."
 seo_title: "Milchamot HaShem (The Wars of the Lord, c. 1329) by Gersonides: English Translation"
 pdf: "https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Wars of the Lord · Milhamot ha-Shem"
 topics:
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "Internet Archive — sefermilamothash00leviuoft"
 source_url: "https://archive.org/details/sefermilamothash00leviuoft"
 more_by_author:

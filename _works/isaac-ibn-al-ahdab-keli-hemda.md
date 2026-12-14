@@ -11,6 +11,8 @@ permalink: /works/isaac-ibn-al-ahdab-keli-hemda/
 description: "How to make and use the equatorium, an instrument that finds planetary positions geometrically rather than by table."
 seo_title: "Keli Ḥemda (The Precious Instrument, late 14th c.) by Isaac ibn al-Aḥdab: English Translation"
 pdf: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Precious Instrument · Keli Hemdah"
 topics:
   - title: "Astronomical Instruments"
@@ -19,7 +21,6 @@ topics:
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "Gallica / BnF — Hébreu 1031, ff. 208r–215v"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b10539303j"
 more_by_author:

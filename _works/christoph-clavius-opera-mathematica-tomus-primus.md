@@ -12,6 +12,8 @@ permalink: /works/christoph-clavius-opera-mathematica-tomus-primus/
 description: "The standard Renaissance Euclid, a commentary on Theodosius's Spherics, and the trigonometry of sines, tangents and secants."
 seo_title: "Clavius, Opera Mathematica I (1611): Euclid, Theodosius and Trigonometry, in English"
 pdf: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Primus.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "Mathematical Works, Volume I"
 topics:
   - title: "Jesuit Astronomy and Mathematics"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/mathematics-and-geometry/"
 footnotes: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Primus_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10496544"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10496544"
 more_by_author:

@@ -12,13 +12,14 @@ permalink: /works/govaert-wendelen-eclipses-lunares/
 description: "Seventy years of lunar-eclipse observations, 1573 to 1643, laid down as the foundation for a new set of astronomical tables."
 seo_title: "Eclipses Lunares (Lunar Eclipses, 1644) by Govaert Wendelen: English Translation"
 pdf: "https://books.arsastronomica.com/Govaert_Wendelen_Eclipses_Lunares.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Lunar Eclipses"
 topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Govaert_Wendelen_Eclipses_Lunares_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10873761 shelfmark Res/4 Astr.p. 491"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10873761"
 more_by_author:

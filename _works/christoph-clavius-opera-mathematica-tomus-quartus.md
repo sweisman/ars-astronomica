@@ -12,6 +12,8 @@ permalink: /works/christoph-clavius-opera-mathematica-tomus-quartus/
 description: "Eight books on sundials, the most exhaustive Renaissance treatment of their geometry, with an instrument for laying them out."
 seo_title: "Clavius, Opera Mathematica IV (1612): Gnomonics, the Science of Sundials, in English"
 pdf: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quartus.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Mathematical Works, Volume IV · Gnomonices"
 topics:
   - title: "Astronomical Instruments"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/jesuit-science/"
 footnotes: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quartus_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10496547"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10496547"
 more_by_author:

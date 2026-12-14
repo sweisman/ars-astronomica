@@ -11,6 +11,8 @@ permalink: /works/mordecai-comtino-sefer-haheshbon-vehamiddot/
 description: "Arithmetic and practical geometry from fifteenth-century Constantinople, by a Rabbanite scholar who taught Karaites."
 seo_title: "Comtino’s Sefer HaḤeshbon VeHaMiddot — English Translation"
 pdf: "https://books.arsastronomica.com/Mordecai_Comtino_Sefer_HaHeshbon_VeHaMiddot.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Book of Arithmetic and Measures · Sefer ha-Heshbon ve-ha-Middot"
 topics:
   - title: "Mathematics, Geometry and Measurement"
@@ -19,7 +21,6 @@ redirect_from:
   - "/works/mordecai-comtino-sefer-ha-heshbon-ve-ha-middot/"
 footnotes: "https://books.arsastronomica.com/Mordecai_Comtino_Sefer_HaHeshbon_VeHaMiddot_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "Gallica / BnF — Hébreu 1031, ff. 26r–65r"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b10539303j"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/mordecai-comtino-sefer-haheshbon-vehamiddot/#book\",\"name\":\"Sefer HaḤeshbon VeHaMiddot\",\"url\":\"https://arsastronomica.com/works/mordecai-comtino-sefer-haheshbon-vehamiddot/\",\"inLanguage\":\"en\",\"description\":\"Arithmetic and practical geometry from fifteenth-century Constantinople, by a Rabbanite scholar who taught Karaites.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Sefer HaḤeshbon VeHaMiddot\",\"alternateName\":[\"The Book of Arithmetic and Measures\",\"Sefer ha-Heshbon ve-ha-Middot\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/mordecai-comtino/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Mordecai_Comtino_Sefer_HaHeshbon_VeHaMiddot.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Book of Arithmetic and Measures\",\"Sefer ha-Heshbon ve-ha-Middot\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/mordecai-comtino/#person\",\"name\":\"R. Mordecai Comtino\",\"url\":\"https://arsastronomica.com/authors/mordecai-comtino/\",\"alternateName\":[\"Mordecai ben Eliezer Comtino\"]},\"isBasedOn\":\"https://gallica.bnf.fr/ark:/12148/btv1b10539303j\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Mordecai Comtino\",\"item\":\"https://arsastronomica.com/authors/mordecai-comtino/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Sefer HaḤeshbon VeHaMiddot\",\"item\":\"https://arsastronomica.com/works/mordecai-comtino-sefer-haheshbon-vehamiddot/\"}]}]}"

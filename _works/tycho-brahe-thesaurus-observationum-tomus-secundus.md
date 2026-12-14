@@ -11,13 +11,14 @@ permalink: /works/tycho-brahe-thesaurus-observationum-tomus-secundus/
 description: "Tycho's observation logs for 1586 to 1589, at the height of the Hven observatory, with a catalogue of the zodiacal stars."
 seo_title: "Tycho Brahe’s Thesaurus Observationum, Vol. II (1586–1589) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Treasury of Observations, Volume II"
 topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Internet Archive — operaomniaedidit11brahuoft"
 source_url: "https://archive.org/details/operaomniaedidit11brahuoft"
 more_by_author:

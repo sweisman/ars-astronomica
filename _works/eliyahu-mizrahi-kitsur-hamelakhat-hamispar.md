@@ -12,6 +12,8 @@ permalink: /works/eliyahu-mizrahi-kitsur-hamelakhat-hamispar/
 description: "Arithmetic taught step by step by the chief rabbi of the Ottoman Empire: the operations, fractions, proportion and roots, with methods for checking each."
 seo_title: "Eliyahu Mizrahi’s Kitsur HaMelakhat HaMispar — English Translation"
 pdf: "https://books.arsastronomica.com/Eliyahu_Mizrahi_Kitsur_HaMelakhat_HaMispar.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "Compendium of the Art of Number · Melekhet ha-Mispar"
 topics:
   - title: "Mathematics, Geometry and Measurement"
@@ -20,7 +22,6 @@ redirect_from:
   - "/works/eliyahu-mizrahi-kitsur-ha-melakhat-ha-mispar/"
 footnotes: "https://books.arsastronomica.com/Eliyahu_Mizrahi_Kitsur_HaMelakhat_HaMispar_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "NYPL Digital Collections Dorot Jewish Division — item ce668260-c766-0132-045a-58d385a7b928"
 source_url: "https://digitalcollections.nypl.org/items/ce668260-c766-0132-045a-58d385a7b928"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/eliyahu-mizrahi-kitsur-hamelakhat-hamispar/#book\",\"name\":\"Kitsur HaMelakhat HaMispar\",\"url\":\"https://arsastronomica.com/works/eliyahu-mizrahi-kitsur-hamelakhat-hamispar/\",\"inLanguage\":\"en\",\"description\":\"Arithmetic taught step by step by the chief rabbi of the Ottoman Empire: the operations, fractions, proportion and roots, with methods for checking each.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Kitsur HaMelakhat HaMispar\",\"alternateName\":[\"Compendium of the Art of Number\",\"Melekhet ha-Mispar\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/eliyahu-mizrahi/#person\"},\"datePublished\":\"1500\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Eliyahu_Mizrahi_Kitsur_HaMelakhat_HaMispar.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Compendium of the Art of Number\",\"Melekhet ha-Mispar\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/eliyahu-mizrahi/#person\",\"name\":\"R. Eliyahu Mizrahi\",\"url\":\"https://arsastronomica.com/authors/eliyahu-mizrahi/\",\"alternateName\":[\"Elijah Mizrachi\",\"the Re'em\"]},\"isBasedOn\":\"https://digitalcollections.nypl.org/items/ce668260-c766-0132-045a-58d385a7b928\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Eliyahu Mizrahi\",\"item\":\"https://arsastronomica.com/authors/eliyahu-mizrahi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Kitsur HaMelakhat HaMispar\",\"item\":\"https://arsastronomica.com/works/eliyahu-mizrahi-kitsur-hamelakhat-hamispar/\"}]}]}"

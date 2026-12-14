@@ -12,6 +12,8 @@ permalink: /works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/
 description: "An encyclopedia of logic, natural science and astronomy, translated by its author from his own Arabic for Hebrew readers."
 seo_title: "Judah ha-Kohen’s Midrash HaḤokhmah — English Translation"
 pdf: "https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Exposition of Wisdom · Midrash ha-Hokhmah"
 topics:
   - title: "Medieval Hebrew Astronomy"
@@ -20,7 +22,6 @@ redirect_from:
   - "/works/judah-ben-solomon-ha-kohen-midrash-ha-hokhmah/"
 footnotes: "https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "NLI Ktiv Palatina partner collection — DocId PNX_MANUSCRIPTS990000837360205171-1"
 source_url: "https://iiif.nli.org.il/IIIFv21/990000837360205171/manifest"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/#book\",\"name\":\"Midrash HaḤokhmah\",\"url\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/\",\"inLanguage\":\"en\",\"description\":\"An encyclopedia of logic, natural science and astronomy, translated by its author from his own Arabic for Hebrew readers.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Midrash HaḤokhmah\",\"alternateName\":[\"The Exposition of Wisdom\",\"Midrash ha-Hokhmah\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/#person\"},\"datePublished\":\"1247\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Exposition of Wisdom\",\"Midrash ha-Hokhmah\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/#person\",\"name\":\"R. Judah ben Solomon ha-Kohen\",\"url\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/\",\"alternateName\":[\"Ibn Matkah\"]},\"isBasedOn\":\"https://iiif.nli.org.il/IIIFv21/990000837360205171/manifest\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Judah ben Solomon ha-Kohen\",\"item\":\"https://arsastronomica.com/authors/judah-ben-solomon-ha-kohen/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Midrash HaḤokhmah\",\"item\":\"https://arsastronomica.com/works/judah-ben-solomon-ha-kohen-midrash-hahokhmah/\"}]}]}"

@@ -10,6 +10,8 @@ permalink: /works/unknown-mishnat-hamiddot/
 description: "The earliest known Hebrew geometry: terse rules of measurement, each with a figure and a worked example, and an early value for π. Its date is disputed."
 seo_title: "Mishnat HaMiddot (The Mishnah of Measures, c. 150–850 CE): English Translation"
 pdf: "https://books.arsastronomica.com/Unknown_Mishnat_HaMiddot.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "English translation by Scott Weisman"
 aka: "The Mishnah of Measures · Mishnat ha-Middot"
 topics:
   - title: "Mathematics, Geometry and Measurement"

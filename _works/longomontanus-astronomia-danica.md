@@ -12,6 +12,8 @@ permalink: /works/longomontanus-astronomia-danica/
 description: "The fullest account of the Tychonic system, by the assistant who computed at Tycho's side, with tables, trigonometry, new stars and comets."
 seo_title: "Astronomia Danica (Danish Astronomy, 1622) by Longomontanus: English Translation"
 pdf: "https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Danish Astronomy"
 topics:
   - title: "Tycho Brahe and His Circle"
@@ -19,7 +21,6 @@ topics:
 footnotes: "https://books.arsastronomica.com/Longomontanus_Astronomia_Danica_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
-first_translation: "First English translation"
 source_title: "Internet Archive — astronomiadanica00long"
 source_url: "https://archive.org/details/astronomiadanica00long"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/#book\",\"name\":\"Astronomia Danica\",\"url\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/\",\"inLanguage\":\"en\",\"description\":\"The fullest account of the Tychonic system, by the assistant who computed at Tycho's side, with tables, trigonometry, new stars and comets.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomia Danica\",\"alternateName\":[\"Danish Astronomy\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/longomontanus/#person\"},\"datePublished\":\"1622\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Longomontanus_Astronomia_Danica.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Danish Astronomy\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/longomontanus/#person\",\"name\":\"Longomontanus\",\"url\":\"https://arsastronomica.com/authors/longomontanus/\",\"alternateName\":[\"Christen Sørensen Longomontanus\",\"Christian Severin\"]},\"isBasedOn\":\"https://archive.org/details/astronomiadanica00long\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Longomontanus\",\"item\":\"https://arsastronomica.com/authors/longomontanus/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomia Danica\",\"item\":\"https://arsastronomica.com/works/longomontanus-astronomia-danica/\"}]}]}"

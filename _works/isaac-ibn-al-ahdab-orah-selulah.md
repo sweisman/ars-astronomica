@@ -12,13 +12,14 @@ permalink: /works/isaac-ibn-al-ahdab-orah-selulah/
 description: "Tables for the true conjunctions and oppositions of Sun and Moon, among the most widely copied Hebrew table-works, in some twenty-five manuscripts."
 seo_title: "Orah Selulah (The Paved Way, c. 1396) by Isaac ibn al-Aḥdab: English Translation"
 pdf: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Orah_Selulah.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "The Paved Way"
 topics:
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Orah_Selulah_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Gallica / BnF — Hébreu 1086"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b105395090"
 more_by_author:

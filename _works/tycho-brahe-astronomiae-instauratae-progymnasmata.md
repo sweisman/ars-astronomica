@@ -12,6 +12,8 @@ permalink: /works/tycho-brahe-astronomiae-instauratae-progymnasmata/
 description: "Solar and lunar theory, the best star catalogue before the telescope, and the new star of 1572, left unfinished and carried to press by Kepler."
 seo_title: "Tycho Brahe’s Astronomiae Instauratae Progymnasmata — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "Introductory Exercises toward a Restored Astronomy"
 topics:
   - title: "Tycho Brahe and His Circle"
@@ -21,7 +23,6 @@ redirect_from:
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Progymnasmata_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
-first_translation: "First complete English translation"
 source_title: "e-rara ETH-Bibliothek Zürich — Rar 4153 DOI 10.3931/e-rara-315, object ID 84169"
 source_url: "https://www.e-rara.ch/zut/doi/10.3931/e-rara-315"
 more_by_author:

@@ -12,6 +12,8 @@ permalink: /works/christoph-clavius-opera-mathematica-tomus-tertius/
 description: "The most influential Renaissance astronomy textbook, a commentary on Sacrobosco's Sphere, with a full treatise on the astrolabe."
 seo_title: "Clavius, Opera Mathematica III (1611): Sacrobosco's Sphere and the Astrolabe, in English"
 pdf: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Tertius.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Mathematical Works, Volume III · Commentary on Sacrobosco's Sphere"
 topics:
   - title: "Astronomical Instruments"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/jesuit-science/"
 footnotes: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Tertius_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10496546"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10496546"
 more_by_author:

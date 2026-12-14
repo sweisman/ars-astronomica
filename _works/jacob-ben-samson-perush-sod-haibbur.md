@@ -12,6 +12,8 @@ permalink: /works/jacob-ben-samson-perush-sod-haibbur/
 description: "An early Ashkenazi commentary on computing the Hebrew calendar, from Rashi's circle, preserved in the North French Hebrew Miscellany."
 seo_title: "Perush Sod HaIbbur (Commentary on Intercalation) — English Translation"
 pdf: "https://books.arsastronomica.com/Jacob_ben_Samson_attrib_Perush_Sod_HaIbbur.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "Commentary on the Secret of Intercalation · Sod ha-Ibbur"
 topics:
   - title: "Calendars and Chronology"
@@ -20,7 +22,6 @@ redirect_from:
   - "/works/jacob-ben-samson-perush-sod-ha-ibbur/"
 footnotes: "https://books.arsastronomica.com/Jacob_ben_Samson_attrib_Perush_Sod_HaIbbur_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "British Library, Add MS 11639 — ff. 511r–545v; catalogue record"
 source_url: "https://searcharchives.bl.uk/catalog/032-003367249"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/jacob-ben-samson-perush-sod-haibbur/#book\",\"name\":\"Perush Sod HaIbbur\",\"url\":\"https://arsastronomica.com/works/jacob-ben-samson-perush-sod-haibbur/\",\"inLanguage\":\"en\",\"description\":\"An early Ashkenazi commentary on computing the Hebrew calendar, from Rashi's circle, preserved in the North French Hebrew Miscellany.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Perush Sod HaIbbur\",\"alternateName\":[\"Commentary on the Secret of Intercalation\",\"Sod ha-Ibbur\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/jacob-ben-samson/#person\"},\"datePublished\":\"1123\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Jacob_ben_Samson_attrib_Perush_Sod_HaIbbur.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Commentary on the Secret of Intercalation\",\"Sod ha-Ibbur\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/jacob-ben-samson/#person\",\"name\":\"Jacob ben Samson\",\"url\":\"https://arsastronomica.com/authors/jacob-ben-samson/\"},\"isBasedOn\":\"https://searcharchives.bl.uk/catalog/032-003367249\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Jacob ben Samson\",\"item\":\"https://arsastronomica.com/authors/jacob-ben-samson/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Perush Sod HaIbbur\",\"item\":\"https://arsastronomica.com/works/jacob-ben-samson-perush-sod-haibbur/\"}]}]}"

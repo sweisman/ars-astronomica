@@ -12,6 +12,8 @@ permalink: /works/tycho-brahe-de-mundi-aetherei-recentioribus-phaenomenis/
 description: "The comet of 1577 showed no parallax, so it moved where the crystalline spheres were supposed to be. A new system of the world follows."
 seo_title: "Tycho Brahe’s De Mundi Aetherei Recentioribus Phaenomenis — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_De_Mundi_Aetherei_Recentioribus_Phaenomenis.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "On the More Recent Phenomena of the Aethereal World"
 topics:
   - title: "Tycho Brahe and His Circle"
@@ -19,7 +21,6 @@ topics:
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_De_Mundi_Aetherei_Recentioribus_Phaenomenis_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
-first_translation: "First complete English translation"
 source_title: "Internet Archive — bub_gb_2f-EqKxRN34C"
 source_url: "https://archive.org/details/bub_gb_2f-EqKxRN34C"
 more_by_author:

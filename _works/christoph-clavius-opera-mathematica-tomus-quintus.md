@@ -12,6 +12,8 @@ permalink: /works/christoph-clavius-opera-mathematica-tomus-quintus/
 description: "The architect of the Gregorian calendar explains it in full, then defends it against Maestlin, Scaliger and Viète."
 seo_title: "Clavius, Opera Mathematica V (1612): The Gregorian Calendar Reform, in English"
 pdf: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quintus.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Mathematical Works, Volume V"
 topics:
   - title: "Calendars and Chronology"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/jesuit-science/"
 footnotes: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Quintus_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10496548"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10496548"
 more_by_author:

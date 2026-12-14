@@ -12,6 +12,8 @@ permalink: /works/yitzchak-yisraeli-yesod-olam/
 description: "A complete system of mathematical astronomy, built from geometry upward to the rules of the Hebrew calendar."
 seo_title: "Yesod Olam (The Foundation of the World, c. 1310) by Yitzchak Yisraeli: English Translation"
 pdf: "https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "The Foundation of the World"
 topics:
   - title: "Calendars and Chronology"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Digital Bodleian — MS. Huntington 299"
 source_url: "https://digital.bodleian.ox.ac.uk/objects/aa14af19-443e-4f76-99da-7f3a4cd067a0/"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/#book\",\"name\":\"Yesod Olam\",\"url\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/\",\"inLanguage\":\"en\",\"description\":\"A complete system of mathematical astronomy, built from geometry upward to the rules of the Hebrew calendar.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Yesod Olam\",\"alternateName\":[\"The Foundation of the World\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/#person\"},\"datePublished\":\"1310\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Foundation of the World\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/#person\",\"name\":\"R. Yitzchak Yisraeli\",\"url\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/\",\"alternateName\":[\"Isaac Israeli ben Joseph\",\"Isaac Israeli the Younger\"]},\"isBasedOn\":\"https://digital.bodleian.ox.ac.uk/objects/aa14af19-443e-4f76-99da-7f3a4cd067a0/\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Yitzchak Yisraeli\",\"item\":\"https://arsastronomica.com/authors/yitzchak-yisraeli/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Yesod Olam\",\"item\":\"https://arsastronomica.com/works/yitzchak-yisraeli-yesod-olam/\"}]}]}"

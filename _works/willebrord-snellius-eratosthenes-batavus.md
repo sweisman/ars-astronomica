@@ -12,19 +12,23 @@ permalink: /works/willebrord-snellius-eratosthenes-batavus/
 description: "Willebrord Snell measures the Earth by chaining triangles across Holland: the 1617 survey that founded modern geodesy."
 seo_title: "Eratosthenes Batavus (1617): Willebrord Snell Measures the Earth, in English"
 pdf: "https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "The Dutch Eratosthenes"
 topics:
   - title: "Mathematics, Geometry and Measurement"
     url: "/topics/mathematics-and-geometry/"
 footnotes: "https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "e-rara / ETH-Bibliothek Zürich, Rar 4426"
 source_url: "https://www.e-rara.ch/zut/doi/10.3931/e-rara-2205"
 more_by_author:
   - title: "Observationes Hassiacae"
     url: "/works/willebrord-snellius-observationes-hassiacae/"
     date: "1618"
+  - title: "Tiphys Batavus"
+    url: "/works/willebrord-snellius-tiphys-batavus/"
+    date: "1624"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/#book\",\"name\":\"Eratosthenes Batavus\",\"url\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/\",\"inLanguage\":\"en\",\"description\":\"Willebrord Snell measures the Earth by chaining triangles across Holland: the 1617 survey that founded modern geodesy.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Eratosthenes Batavus\",\"alternateName\":[\"The Dutch Eratosthenes\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\"},\"datePublished\":\"1617\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Dutch Eratosthenes\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\",\"name\":\"Willebrord Snellius\",\"url\":\"https://arsastronomica.com/authors/willebrord-snellius/\",\"alternateName\":[\"Willebrord Snel van Royen\",\"Snell\"]},\"isBasedOn\":\"https://www.e-rara.ch/zut/doi/10.3931/e-rara-2205\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Willebrord Snellius\",\"item\":\"https://arsastronomica.com/authors/willebrord-snellius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Eratosthenes Batavus\",\"item\":\"https://arsastronomica.com/works/willebrord-snellius-eratosthenes-batavus/\"}]}]}"
 ---
 

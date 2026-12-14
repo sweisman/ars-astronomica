@@ -12,6 +12,8 @@ permalink: /works/giovanni-battista-riccioli-astronomia-reformata/
 description: "Telescopic observations of Saturn, Jupiter and the fixed stars, reduced to tables and marshalled against a moving Earth."
 seo_title: "Astronomia Reformata (Astronomy Reformed, 1665) by Giovanni Battista Riccioli: English Translation"
 pdf: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "Astronomy Reformed"
 topics:
   - title: "Jesuit Astronomy and Mathematics"
@@ -21,7 +23,6 @@ topics:
 footnotes: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
-first_translation: "First complete English translation"
 source_title: "e-rara ETH-Bibliothek Zürich — title-info 141744"
 source_url: "https://www.e-rara.ch/zut/content/titleinfo/141744"
 more_by_author:

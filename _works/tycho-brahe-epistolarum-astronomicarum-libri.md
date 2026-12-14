@@ -12,13 +12,14 @@ permalink: /works/tycho-brahe-epistolarum-astronomicarum-libri/
 description: "Before journals, astronomers argued by letter: two observatories, Hven and Kassel, testing each other's work in real time."
 seo_title: "Epistolarum Astronomicarum Libri (Astronomical Letters, 1596) by Tycho Brahe: English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Epistolarum_Astronomicarum_Libri.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "Astronomical Letters"
 topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Epistolarum_Astronomicarum_Libri_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "Internet Archive — tychonisbrahedan00brah"
 source_url: "https://archive.org/details/tychonisbrahedan00brah"
 more_by_author:

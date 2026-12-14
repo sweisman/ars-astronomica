@@ -12,6 +12,8 @@ permalink: /works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-
 description: "Comets, new stars and the systems of the world, with 126 arguments for and against the Earth's motion, set out fairly enough that both sides read them."
 seo_title: "Riccioli’s Almagestum Novum, Part 2 — English Translation"
 pdf: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Almagestum_Novum_Tomus_Primus_Pars_Posterior.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The New Almagest, Volume I, Part 2"
 topics:
   - title: "Jesuit Astronomy and Mathematics"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Almagestum_Novum_Tomus_Primus_Pars_Posterior_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "e-rara ETH-Bibliothek Zürich, shelfmark Rar 9471:1/2 — title-info 140180 the multivolume anchor, child record 141030"
 source_url: "https://www.e-rara.ch/zut/content/titleinfo/140180"
 more_by_author:

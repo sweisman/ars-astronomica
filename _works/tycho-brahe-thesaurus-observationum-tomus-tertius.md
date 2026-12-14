@@ -11,13 +11,14 @@ permalink: /works/tycho-brahe-thesaurus-observationum-tomus-tertius/
 description: "Tycho's observation logs for 1590 to 1595, the last full years of the Hven observatory."
 seo_title: "Tycho Brahe’s Thesaurus Observationum, Vol. III (1590–1595) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Treasury of Observations, Volume III"
 topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Tertius_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Internet Archive — operaomniaedidit12brahuoft"
 source_url: "https://archive.org/details/operaomniaedidit12brahuoft"
 more_by_author:

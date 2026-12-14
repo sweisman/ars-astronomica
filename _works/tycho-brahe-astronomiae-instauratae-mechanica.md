@@ -12,6 +12,8 @@ permalink: /works/tycho-brahe-astronomiae-instauratae-mechanica/
 description: "The most accurate instruments built before the telescope, each engraved and described, with a tour of Uraniborg and Stjerneborg."
 seo_title: "Tycho Brahe’s Astronomiae Instauratae Mechanica — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "English translation by Scott Weisman"
 aka: "Instruments for the Restoration of Astronomy"
 topics:
   - title: "Astronomical Instruments"

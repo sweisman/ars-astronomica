@@ -12,13 +12,14 @@ permalink: /works/levi-ben-gershom-sefer-hatechunah/
 description: "Astronomy built on the author's own instruments and observations, ready to overturn Ptolemy where measurement demands. Never printed."
 seo_title: "Sefer HaTechunah (The Astronomy of Gersonides, c. 1328) by Levi ben Gershom: English Translation"
 pdf: "https://books.arsastronomica.com/Levi_ben_Gershom_Sefer_HaTechunah.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Astronomy of Gersonides · Sefer ha-Tekhunah"
 topics:
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Levi_ben_Gershom_Sefer_HaTechunah_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "Gallica / BnF — MS Hébreu 724, ff. 1r–257v"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b10544205n"
 more_by_author:

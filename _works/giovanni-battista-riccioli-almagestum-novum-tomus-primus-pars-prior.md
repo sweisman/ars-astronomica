@@ -12,6 +12,8 @@ permalink: /works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-
 description: "The Jesuit encyclopedia of astronomy: the sphere, Sun, Moon, eclipses, stars and planets, with the map whose crater names astronomers still use."
 seo_title: "Riccioli’s Almagestum Novum, Part 1 — English Translation"
 pdf: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Almagestum_Novum_Tomus_Primus_Pars_Prior.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The New Almagest, Volume I, Part 1"
 topics:
   - title: "Jesuit Astronomy and Mathematics"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Almagestum_Novum_Tomus_Primus_Pars_Prior_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "e-rara ETH-Bibliothek Zürich, shelfmark Rar 9471:1/1 — title-info 140180 the multivolume anchor, child record 140182"
 source_url: "https://www.e-rara.ch/zut/content/titleinfo/140180"
 more_by_author:

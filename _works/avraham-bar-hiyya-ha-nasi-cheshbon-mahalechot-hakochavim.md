@@ -12,6 +12,8 @@ permalink: /works/avraham-bar-hiyya-ha-nasi-cheshbon-mahalechot-hakochavim/
 description: "Twenty gates of mathematical astronomy in Hebrew, from arithmetic and chords to the planets' courses and the conversion of Hebrew, Muslim and Roman eras."
 seo_title: "Bar Ḥiyya’s Cheshbon Mahalechot HaKochavim — English Translation"
 pdf: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Cheshbon_Mahalechot_HaKochavim.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Reckoning of the Courses of the Stars · Heshbon Mahalakhot ha-Kokhavim"
 topics:
   - title: "Calendars and Chronology"
@@ -22,7 +24,6 @@ redirect_from:
   - "/works/avraham-bar-hiyya-ha-nasi-cheshbon-mahalechot-ha-kochavim/"
 footnotes: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Cheshbon_Mahalechot_HaKochavim_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "HebrewBooks.org — ID 22072"
 source_url: "https://hebrewbooks.org/22072"
 more_by_author:

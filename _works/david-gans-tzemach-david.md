@@ -12,6 +12,8 @@ permalink: /works/david-gans-tzemach-david/
 description: "The first history book printed in Hebrew: Jewish history in one part, world history in the other, and a preface defending the study of the gentile past."
 seo_title: "Tzemach David (The Offshoot of David, 1592) by David Gans: English Translation"
 pdf: "https://books.arsastronomica.com/David_Gans_Tzemach_David.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Offshoot of David · Zemah David · Tsemah David"
 topics:
   - title: "Calendars and Chronology"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/early-modern-hebrew-science/"
 footnotes: "https://books.arsastronomica.com/David_Gans_Tzemach_David_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "National Library of Israel — Rosetta IE90688593 record labeled \"Vol.1-3\"; catalog NNL_ALEPH990013239260205171"
 source_url: "https://www.nli.org.il/en/books/NNL_ALEPH990013239260205171/NLI"
 more_by_author:

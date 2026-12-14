@@ -12,13 +12,14 @@ permalink: /works/avraham-bar-hiyya-ha-nasi-sefer-haibbur/
 description: "The earliest systematic Hebrew treatise on the science of the calendar, and the model later calendar scholars followed for centuries."
 seo_title: "Sefer HaIbbur (The Book of Intercalation, c. 1122) by Avraham bar Ḥiyya ha-Nasi: English Translation"
 pdf: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_HaIbbur.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Book of Intercalation · Sefer ha-Ibbur"
 topics:
   - title: "Calendars and Chronology"
     url: "/topics/calendars-and-chronology/"
 footnotes: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_HaIbbur_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "HebrewBooks.org — ID 21292"
 source_url: "https://hebrewbooks.org/21292"
 more_by_author:

@@ -11,13 +11,14 @@ permalink: /works/tycho-brahe-thesaurus-observationum-tomus-quartus/
 description: "Tycho's observation logs for 1596 to 1601, from the last years on Hven through his exile in Germany and Bohemia."
 seo_title: "Tycho Brahe’s Thesaurus Observationum, Vol. IV (1596–1601) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Treasury of Observations, Volume IV"
 topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "TIB Hannover Technische Informationsbibliothek, record 833138502, shelfmark Astr. 109513"
 source_url: "https://goobi.tib.eu/viewer/image/833138502/1/"
 more_by_author:

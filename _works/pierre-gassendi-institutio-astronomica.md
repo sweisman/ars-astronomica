@@ -12,13 +12,14 @@ permalink: /works/pierre-gassendi-institutio-astronomica/
 description: "The standard astronomy textbook of its generation, setting the Ptolemaic, Copernican and Tychonic systems side by side."
 seo_title: "Institutio Astronomica (Astronomical Instruction, 1647) by Pierre Gassendi: English Translation"
 pdf: "https://books.arsastronomica.com/Pierre_Gassendi_Institutio_Astronomica.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Astronomical Instruction"
 topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Pierre_Gassendi_Institutio_Astronomica_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10049361 shelfmark 4 Astr.u. 64"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10049361"
 more_by_author:

@@ -11,13 +11,14 @@ permalink: /works/tycho-brahe-thesaurus-observationum-tomus-primus/
 description: "Tycho's observation logs from 1563 to 1585, from his first recorded observation at sixteen: the raw record behind the best naked-eye astronomy ever made."
 seo_title: "Tycho Brahe’s Thesaurus Observationum, Vol. I (1563–1585) — English Translation"
 pdf: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Treasury of Observations, Volume I"
 topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Primus_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Internet Archive — operaomniaedidit10brahuoft"
 source_url: "https://archive.org/details/operaomniaedidit10brahuoft"
 more_by_author:

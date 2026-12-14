@@ -2,16 +2,16 @@
 layout: default
 title: "Authors"
 seo_title: "Authors in English Translation | Ars Astronomica"
-description: "The 35 authors in the Ars Astronomica corpus, each with a short life and their works in English translation."
+description: "The 36 authors in the Ars Astronomica corpus, each with a short life and their works in English translation."
 seo:
   type: WebPage
 permalink: /authors/
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/\",\"name\":\"Authors\",\"description\":\"The 35 authors in the Ars Astronomica corpus, each with a short life and their works in English translation.\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/\",\"name\":\"Authors\",\"description\":\"The 36 authors in the Ars Astronomica corpus, each with a short life and their works in English translation.\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"}]}]}"
 ---
 
 # Authors
 
-The 35 authors whose works are in the corpus. [Browse by work instead](/works/).
+The 36 authors whose works are in the corpus. [Browse by work instead](/works/).
 
 - **[Athanasius Kircher](/authors/athanasius-kircher/)** (1602–1680). German Jesuit polymath in Rome whose illustrated folios ranged from magnetism and music to Egypt, China and the interior of the Earth. 1 work.
 - **[R. Avraham bar Ḥiyya ha-Nasi](/authors/avraham-bar-hiyya-ha-nasi/)** (c. 1070–c. 1136). Mathematician and astronomer of Barcelona, among the first to write science in Hebrew rather than Arabic. 3 works.
@@ -31,7 +31,7 @@ The 35 authors whose works are in the corpus. [Browse by work instead](/works/).
 - **[R. Isaac ibn al-Aḥdab](/authors/isaac-ibn-al-ahdab/)** (c. 1350–c. 1430). Castilian-born astronomer, mathematician and poet who settled in Sicily, where he compiled tables for the Sun and Moon. 2 works.
 - **[R. Jacob ben Machir ibn Tibbon](/authors/jacob-ben-machir-ibn-tibbon/)** (c. 1236–c. 1305). Astronomer and translator of Montpellier, known in Latin as Profatius, who invented the new quadrant. 1 work.
 - **[Jacob ben Samson](/authors/jacob-ben-samson/)**. A pupil of Rashi in northern France, to whom an early Ashkenazi commentary on the Hebrew calendar is attributed. 1 work.
-- **[Johannes Hevelius](/authors/johannes-hevelius/)** (1611–1687). Danzig brewer and councillor who built Europe's largest observatory on his rooftops and mapped the Moon. 3 works.
+- **[Johannes Hevelius](/authors/johannes-hevelius/)** (1611–1687). Danzig brewer and councillor who built Europe's largest observatory on his rooftops and mapped the Moon. 4 works.
 - **[Joseph Solomon Delmedigo](/authors/joseph-solomon-delmedigo/)** (1591–1655). Physician from Crete who studied under Galileo at Padua and wrote one of the most ambitious Hebrew scientific books of his age. 1 work.
 - **[R. Judah ben Solomon ha-Kohen](/authors/judah-ben-solomon-ha-kohen/)** (c. 1215–c. 1274). Toledan scholar who corresponded with the court of Frederick II and wrote one of the first scientific encyclopedias in Hebrew. 1 work.
 - **[R. Judah Loew ben Bezalel (Maharal)](/authors/judah-loew-ben-bezalel/)** (d. 1609). Rabbi of Prague, known as the Maharal, and one of the most original Jewish thinkers of the sixteenth century. 1 work.
@@ -44,7 +44,8 @@ The 35 authors whose works are in the corpus. [Browse by work instead](/works/).
 - **[Pedro Nunes](/authors/pedro-nunes/)** (1502–1578). Royal cosmographer of Portugal and the leading mathematician of the age of discoveries, who founded the mathematics of navigation. 1 work.
 - **[Pierre Gassendi](/authors/pierre-gassendi/)** (1592–1655). French priest, philosopher and astronomer who revived the atomism of Epicurus and was the first to observe a transit of Mercury. 2 works.
 - **[R. Pinchas Eliyahu Hurwitz](/authors/pinchas-eliyahu-hurwitz/)** (1765–1821). Kabbalist from Vilna whose Sefer HaBris brought Enlightenment science to traditional Hebrew readers across Europe. 1 work.
+- **[Robert Main](/authors/robert-main/)** (1808–1878). Greenwich astronomer, First Assistant to George Airy and later Radcliffe Observer at Oxford. 1 work.
 - **[Thomas Erastus](/authors/thomas-erastus/)** (1524–1583). Swiss physician and theologian, professor of medicine at Heidelberg, opponent of Paracelsus, and the source of the word Erastianism. 1 work.
 - **[Tycho Brahe](/authors/tycho-brahe/)** (1546–1601). Danish nobleman whose island observatory produced the most accurate observations made before the telescope. 9 works.
-- **[Willebrord Snellius](/authors/willebrord-snellius/)** (1580–1626). Leiden professor of mathematics who measured the Earth by triangulation and found the law of refraction. 2 works.
+- **[Willebrord Snellius](/authors/willebrord-snellius/)** (1580–1626). Leiden professor of mathematics who measured the Earth by triangulation and found the law of refraction. 3 works.
 - **[R. Yitzchak Yisraeli](/authors/yitzchak-yisraeli/)** (fl. c. 1310). Astronomer of Toledo and student of the Rosh, whose Yesod Olam grounds the Hebrew calendar in mathematical astronomy. 1 work.

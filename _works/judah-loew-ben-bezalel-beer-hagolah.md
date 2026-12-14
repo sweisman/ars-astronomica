@@ -12,6 +12,8 @@ permalink: /works/judah-loew-ben-bezalel-beer-hagolah/
 description: "A defence of the Aggadah against critics who read its stories as absurd and its science as discredited, in seven 'wells' sunk toward one spring."
 seo_title: "Be'er HaGolah (The Well of the Exile, 1598) by the Maharal of Prague: English Translation"
 pdf: "https://books.arsastronomica.com/Judah_Loew_ben_Bezalel_Beer_HaGolah.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Well of the Exile · Beer ha-Golah"
 topics:
   - title: "Hebrew Science in the Early Modern Age"
@@ -19,7 +21,6 @@ topics:
 footnotes: "https://books.arsastronomica.com/Judah_Loew_ben_Bezalel_Beer_HaGolah_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
-first_translation: "First complete English translation"
 source_title: "Sefaria — Be'er HaGolah"
 source_url: "https://www.sefaria.org/Be%27er_HaGolah"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/judah-loew-ben-bezalel-beer-hagolah/#book\",\"name\":\"Be'er HaGolah\",\"url\":\"https://arsastronomica.com/works/judah-loew-ben-bezalel-beer-hagolah/\",\"inLanguage\":\"en\",\"description\":\"A defence of the Aggadah against critics who read its stories as absurd and its science as discredited, in seven 'wells' sunk toward one spring.\",\"translator\":{\"@type\":\"Person\",\"name\":\"Scott Weisman\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Be'er HaGolah\",\"alternateName\":[\"The Well of the Exile\",\"Beer ha-Golah\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/judah-loew-ben-bezalel/#person\"},\"datePublished\":\"1598\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Judah_Loew_ben_Bezalel_Beer_HaGolah.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Well of the Exile\",\"Beer ha-Golah\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/judah-loew-ben-bezalel/#person\",\"name\":\"R. Judah Loew ben Bezalel (Maharal)\",\"url\":\"https://arsastronomica.com/authors/judah-loew-ben-bezalel/\",\"alternateName\":[\"Maharal of Prague\",\"Judah Loew\"]},\"isBasedOn\":\"https://www.sefaria.org/Be%27er_HaGolah\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Judah Loew ben Bezalel (Maharal)\",\"item\":\"https://arsastronomica.com/authors/judah-loew-ben-bezalel/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Be'er HaGolah\",\"item\":\"https://arsastronomica.com/works/judah-loew-ben-bezalel-beer-hagolah/\"}]}]}"

@@ -12,13 +12,14 @@ permalink: /works/govaert-wendelen-loxias/
 description: "Every measurement of the tilt of the ecliptic from Eratosthenes to Tycho, reviewed, and a rule for how that angle changes over time."
 seo_title: "Loxias (On the Obliquity of the Sun, 1626) by Govaert Wendelen: English Translation"
 pdf: "https://books.arsastronomica.com/Govaert_Wendelen_Loxias.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "On the Obliquity of the Sun"
 topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Govaert_Wendelen_Loxias_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Google Books D0Jgtk0h1HEC — copy of the Hendrik Conscience Heritage Library, Antwerp; digitized 2022-12-12; full view"
 source_url: "https://www.google.com/books/edition/Loxias_seu_De_obliquitate_solis_diatriba/D0Jgtk0h1HEC"
 more_by_author:

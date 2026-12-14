@@ -12,6 +12,8 @@ permalink: /works/christoph-clavius-opera-mathematica-tomus-secundus/
 description: "The applied mathematics of the Jesuit colleges: surveying and measurement, a full course in computation, and cossist algebra."
 seo_title: "Clavius, Opera Mathematica II (1611): Practical Geometry, Arithmetic and Algebra, in English"
 pdf: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Secundus.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "Mathematical Works, Volume II"
 topics:
   - title: "Jesuit Astronomy and Mathematics"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/mathematics-and-geometry/"
 footnotes: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Secundus_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10496545"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10496545"
 more_by_author:

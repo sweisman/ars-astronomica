@@ -12,13 +12,14 @@ permalink: /works/pierre-gassendi-tychonis-brahei-vita/
 description: "Tycho Brahe's life, from Hven and its instruments to the final Prague years, with shorter lives of Copernicus, Peurbach and Regiomontanus."
 seo_title: "Tychonis Brahei Vita (The Life of Tycho Brahe, 1654) by Pierre Gassendi: English Translation"
 pdf: "https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "The Life of Tycho Brahe"
 topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Internet Archive — den-kbd-pil-130018157889-001"
 source_url: "https://archive.org/details/den-kbd-pil-130018157889-001"
 more_by_author:

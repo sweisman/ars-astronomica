@@ -12,6 +12,8 @@ permalink: /works/johannes-hevelius-machina-coelestis-pars-prior/
 description: "The instruments of Europe's largest observatory after Uraniborg, whose defence of naked-eye sights drew Hooke's attack and Halley's visit."
 seo_title: "Hevelius’s Machina Coelestis, Part 1 — English Translation"
 pdf: "https://books.arsastronomica.com/Johannes_Hevelius_Machina_Coelestis_Pars_Prior.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First complete English translation, by Scott Weisman"
 aka: "The Celestial Machine, Part 1"
 topics:
   - title: "Astronomical Instruments"
@@ -20,13 +22,15 @@ topics:
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Johannes_Hevelius_Machina_Coelestis_Pars_Prior_Footnotes.pdf"
 grade: "reading"
-first_translation: "First complete English translation"
 source_title: "Internet Archive — Machinacoelesti1Heve Smithsonian Libraries, Dibner Library; call no. 39088002601383"
 source_url: "https://archive.org/details/Machinacoelesti1Heve"
 more_by_author:
   - title: "Cometographia"
     url: "/works/johannes-hevelius-cometographia/"
     date: "1668"
+  - title: "Machina Coelestis, Pars Posterior"
+    url: "/works/johannes-hevelius-machina-coelestis-pars-posterior/"
+    date: "1679"
   - title: "Selenographia"
     url: "/works/johannes-hevelius-selenographia/"
     date: "1647"
@@ -57,8 +61,8 @@ other great illustrated catalogue of pre-telescopic instruments.
 
 The source is the Smithsonian Libraries copy of the 1673 Danzig printing. The
 *Machina Coelestis* was issued in two parts; this volume is the *Pars Prior*.
-The *Pars Posterior* (1679), with the observations themselves, is a separate
-work. Only three chapters have previously appeared in English (Forshall, 1882).
+The [*Pars Posterior*](/works/johannes-hevelius-machina-coelestis-pars-posterior/)
+(1679), with the observations themselves, is a separate work. Only three chapters have previously appeared in English (Forshall, 1882).
 
 ## From the translation
 

@@ -12,6 +12,8 @@ permalink: /works/christoph-scheiner-refractiones-coelestes/
 description: "Why the setting Sun looks flattened: a geometrical account of refraction near the horizon, and the corrections it forces on solar measurements."
 seo_title: "Refractiones Coelestes (Celestial Refractions, 1617) by Christoph Scheiner: English Translation"
 pdf: "https://books.arsastronomica.com/Christoph_Scheiner_Refractiones_Coelestes.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "Celestial Refractions"
 topics:
   - title: "Jesuit Astronomy and Mathematics"
@@ -20,7 +22,6 @@ topics:
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Christoph_Scheiner_Refractiones_Coelestes_Footnotes.pdf"
 grade: "reading"
-first_translation: "First English translation"
 source_title: "Universitätsbibliothek Freiburg — diglit scheiner1617"
 source_url: "https://dl.ub.uni-freiburg.de/diglit/scheiner1617"
 more_by_author:

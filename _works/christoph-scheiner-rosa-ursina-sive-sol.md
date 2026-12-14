@@ -12,6 +12,8 @@ permalink: /works/christoph-scheiner-rosa-ursina-sive-sol/
 description: "The first comprehensive treatise on sunspots: proof that the Sun rotates, the tilt of its axis, and a quarrel with Galileo over who saw the spots first."
 seo_title: "Rosa Ursina sive Sol (The Bear's Rose, or The Sun, 1630) by Christoph Scheiner: English Translation"
 pdf: "https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol.pdf"
+pdf_label: "Read the translation (PDF)"
+credit: "First English translation, by Scott Weisman"
 aka: "The Bear's Rose, or The Sun"
 topics:
   - title: "Jesuit Astronomy and Mathematics"
@@ -21,7 +23,6 @@ topics:
 footnotes: "https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
-first_translation: "First English translation"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb11348805"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb11348805"
 more_by_author:

@@ -9,6 +9,12 @@ permalink: /updates/
 
 # Updates
 
+**2026-12-17**
+
+- Added the *De Scientia Stellarum* of al-Battānī (d. 929), the astronomical handbook that corrected Ptolemy from new observations and, in Latin as "Albategnius", was cited from Regiomontanus to Copernicus.
+- Added the *Megillat HaMegalleh* (Abraham bar Ḥiyya, 1120s), which asks when the redemption of Israel will come and reads its history twice, through Scripture and through the planetary conjunctions.
+- Added the Greenwich *Observations* for 1859 (George Biddell Airy, 1861), the Transit Circle and Reflex Zenith Tube sections, as a transcription of the English original.
+
 **2026-12-14**
 
 - Added the second part of Johannes Hevelius's *Machina Coelestis* (1679), the observations themselves, in a book a fire made one of the rarest in the history of astronomy.
@@ -19,15 +25,15 @@ permalink: /updates/
 
 - Added *De Opere Dei Creationis* (Helisaeus Roeslin, 1597): a complete account of the created world in numbered theses, closing with the systems of Ptolemy, Copernicus, Ursus and Tycho set beside the author's own.
 
+<!-- The most recent entries live in the README and are spliced in above
+     this archive by publish.py. Age an entry out by moving it here. -->
+
 **2026-11-20**
 
 - Added three works by Johannes Hevelius: the *Selenographia* (1647), the first lunar atlas drawn from systematic telescopic observation; the *Cometographia* (1668), the major survey of comets before Newton; and the first part of the *Machina Coelestis* (1673), his illustrated account of the instruments of the largest observatory in Europe after Uraniborg.
 - Added the *Institutio Astronomica* (Pierre Gassendi, 1647), the standard astronomy textbook of its generation, which sets the Ptolemaic, Copernican and Tychonic systems side by side.
 - Added the second part of Riccioli's *Almagestum Novum* (1651), Books VIII–X, with its 126 arguments for and against the Earth's motion.
 - Each work's page now says when this is the first English translation, or the first complete one.
-
-<!-- The most recent entries live in the README and are spliced in above
-     this archive by publish.py. Age an entry out by moving it here. -->
 
 **2026-11-03**
 

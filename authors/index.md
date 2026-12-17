@@ -2,19 +2,20 @@
 layout: default
 title: "Authors"
 seo_title: "Authors in English Translation | Ars Astronomica"
-description: "The 36 authors in the Ars Astronomica corpus, each with a short life and their works in English translation."
+description: "The 38 authors in the Ars Astronomica corpus, each with a short life and their works in English translation."
 seo:
   type: WebPage
 permalink: /authors/
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/\",\"name\":\"Authors\",\"description\":\"The 36 authors in the Ars Astronomica corpus, each with a short life and their works in English translation.\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/\",\"name\":\"Authors\",\"description\":\"The 38 authors in the Ars Astronomica corpus, each with a short life and their works in English translation.\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"}]}]}"
 ---
 
 # Authors
 
-The 36 authors whose works are in the corpus. [Browse by work instead](/works/).
+The 38 authors whose works are in the corpus. [Browse by work instead](/works/).
 
+- **[al-Battānī](/authors/al-battani/)** (d. 929). Harran-born astronomer at al-Raqqa whose zīj corrected Ptolemy and, as Albategnius, became a standard authority of Latin astronomy. 1 work.
 - **[Athanasius Kircher](/authors/athanasius-kircher/)** (1602–1680). German Jesuit polymath in Rome whose illustrated folios ranged from magnetism and music to Egypt, China and the interior of the Earth. 1 work.
-- **[R. Avraham bar Ḥiyya ha-Nasi](/authors/avraham-bar-hiyya-ha-nasi/)** (c. 1070–c. 1136). Mathematician and astronomer of Barcelona, among the first to write science in Hebrew rather than Arabic. 3 works.
+- **[R. Avraham bar Ḥiyya ha-Nasi](/authors/avraham-bar-hiyya-ha-nasi/)** (c. 1070–c. 1136). Mathematician and astronomer of Barcelona, among the first to write science in Hebrew rather than Arabic. 4 works.
 - **[R. Avraham ibn Ezra](/authors/avraham-ibn-ezra/)** (c. 1089–c. 1167). Poet, biblical commentator and astronomer from Tudela, who carried the science of Muslim Spain to the Jews of Italy, France and England. 1 work.
 - **[Bartolomeo Spina](/authors/bartolomeo-spina/)** (c. 1474–1546). Dominican theologian from Pisa, later Master of the Sacred Palace, who argued that the witches' flight was real. 1 work.
 - **[Chaim Vital](/authors/chaim-vital/)** (1542–1620). Kabbalist of Safed and Damascus, foremost disciple of Isaac Luria, who also wrote a treatise on the astronomy of the spheres. 1 work.
@@ -24,6 +25,7 @@ The 36 authors whose works are in the corpus. [Browse by work instead](/works/).
 - **[David Origanus](/authors/david-origanus/)** (1558–1628). Professor of Greek and mathematics at Frankfurt an der Oder whose ephemerides were computed on both Tychonic and Copernican foundations. 1 work.
 - **[R. Eliyahu Mizrahi](/authors/eliyahu-mizrahi/)** (c. 1455–1526). Chief rabbi of the Ottoman Empire, author of the standard supercommentary on Rashi, and one of the leading Jewish mathematicians of his age. 1 work.
 - **[Ernesto Bozzano](/authors/ernesto-bozzano/)** (1862–1943). Italian psychical researcher of Genoa who spent fifty years collecting and classifying reported cases. 1 work.
+- **[George Biddell Airy](/authors/george-biddell-airy/)** (1801–1892). Astronomer Royal from 1835 to 1881, who reorganised the Royal Observatory, Greenwich, and its published annual observations. 1 work.
 - **[Giovanni Battista Riccioli](/authors/giovanni-battista-riccioli/)** (1598–1671). Jesuit astronomer of Bologna whose New Almagest weighed every argument about the Earth's motion and named the craters of the Moon. 3 works.
 - **[Govaert Wendelen](/authors/govaert-wendelen/)** (1580–1667). Flemish priest and astronomer, a careful observer who corresponded with Riccioli, Gassendi and Mersenne. 3 works.
 - **[Helisaeus Roeslin](/authors/helisaeus-roeslin/)** (1545–1616). Physician and astrologer in Alsace who set the rival systems of the world side by side in 1597 and added a geo-heliocentric one of his own. 1 work.

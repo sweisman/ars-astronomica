@@ -4,7 +4,7 @@ A scholarly imprint producing first English translations of historical Hebrew an
 
 These texts span centuries, and most have never appeared in English. One -- Gersonides' 136-chapter mathematical astronomy -- was never printed and survives only in manuscript. They cite and answer one another, addressing the same cosmological questions, yet until now no one could read them side by side in a single language.
 
-**[Browse all 65 works](https://arsastronomica.com/works/)** · **[Browse the 36 authors](https://arsastronomica.com/authors/)** · **[Browse by subject](https://arsastronomica.com/topics/)**
+**[Browse all 68 works](https://arsastronomica.com/works/)** · **[Browse the 38 authors](https://arsastronomica.com/authors/)** · **[Browse by subject](https://arsastronomica.com/topics/)**
 
 ## Highlights
 
@@ -27,6 +27,12 @@ These are **reading-grade** editions: complete and accurate in substance, good e
 
 ## Updates
 
+**2026-12-17**
+
+- Added the *De Scientia Stellarum* of al-Battānī (d. 929), the astronomical handbook that corrected Ptolemy from new observations and, in Latin as "Albategnius", was cited from Regiomontanus to Copernicus.
+- Added the *Megillat HaMegalleh* (Abraham bar Ḥiyya, 1120s), which asks when the redemption of Israel will come and reads its history twice, through Scripture and through the planetary conjunctions.
+- Added the Greenwich *Observations* for 1859 (George Biddell Airy, 1861), the Transit Circle and Reflex Zenith Tube sections, as a transcription of the English original.
+
 **2026-12-14**
 
 - Added the second part of Johannes Hevelius's *Machina Coelestis* (1679), the observations themselves, in a book a fire made one of the rarest in the history of astronomy.
@@ -36,13 +42,6 @@ These are **reading-grade** editions: complete and accurate in substance, good e
 **2026-11-27**
 
 - Added *De Opere Dei Creationis* (Helisaeus Roeslin, 1597): a complete account of the created world in numbered theses, closing with the systems of Ptolemy, Copernicus, Ursus and Tycho set beside the author's own.
-
-**2026-11-20**
-
-- Added three works by Johannes Hevelius: the *Selenographia* (1647), the first lunar atlas drawn from systematic telescopic observation; the *Cometographia* (1668), the major survey of comets before Newton; and the first part of the *Machina Coelestis* (1673), his illustrated account of the instruments of the largest observatory in Europe after Uraniborg.
-- Added the *Institutio Astronomica* (Pierre Gassendi, 1647), the standard astronomy textbook of its generation, which sets the Ptolemaic, Copernican and Tychonic systems side by side.
-- Added the second part of Riccioli's *Almagestum Novum* (1651), Books VIII–X, with its 126 arguments for and against the Earth's motion.
-- Each work's page now says when this is the first English translation, or the first complete one.
 
 [Earlier updates](https://arsastronomica.com/updates/)
 
@@ -71,4 +70,4 @@ The translations are made available under the [Creative Commons Attribution-NonC
 
 ## Acknowledgements
 
-Translated with the assistance of Claude. The translator thanks the [Anthropic](https://www.anthropic.com) team for making this work possible.
+Translated with the assistance of Claude and ChatGPT. The translator thanks the [Anthropic](https://www.anthropic.com) and [OpenAI](https://openai.com) teams for making this work possible.

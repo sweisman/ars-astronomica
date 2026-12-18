@@ -115,3 +115,11 @@ Geometric figures, instrument schematics, concentric-sphere charts, and other di
 Tycho's _De Mundi Aetherei_, for example, contains 93 such figures, ranging from constructions in spherical astronomy to diagrams of the comet's proposed eccentric orbit within the solar sphere.
 
 For inquiries about producing a high-quality illustrated print edition of any of these works, please get in touch using the contact details on the front page.
+
+## The translator
+
+Ars Astronomica is the work of Scott Weisman, a senior backend engineer whose career has been in distributed systems, data pipelines, cloud infrastructure and applied AI. It grew out of his interest in the history of astronomy and cosmology. The first book translated was David Gans's [*Nechmad VeNa'im*](/works/david-gans-nechmad-venaim/), a Hebrew astronomy by a man who had worked beside Tycho Brahe and Kepler. Wanting to read it in full, and finding no English translation, he built a translation pipeline to make one.
+
+That pipeline now carries a book from the page scans to a finished English edition: transcription, translation in batches checked against one another for consistency, and the measured quality review described above. The translations are made with the assistance of Claude and ChatGPT. [Tychonides](https://tychonides.com), a database of historical astronomical observations, is a direct offshoot of this project.
+
+[GitHub](https://github.com/sweisman)

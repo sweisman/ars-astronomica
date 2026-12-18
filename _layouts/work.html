@@ -22,7 +22,7 @@ that may carry inline Markdown, date_label and source_title, are rendered.
   {%- if page.date_label %} &middot; {{ page.date_label | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}
 </p>
 
-{% if page.credit %}<p><em>{{ page.credit | escape }}</em></p>{% endif %}
+{% if page.credit %}<p><em>{% if page.credit_url %}<a href="{{ page.credit_url }}">{{ page.credit | escape }}</a>{% else %}{{ page.credit | escape }}{% endif %}</em></p>{% endif %}
 
 <p>
   <a href="{{ page.pdf }}">{{ page.pdf_label | escape }}</a>

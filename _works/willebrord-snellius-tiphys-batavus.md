@@ -19,6 +19,8 @@ aka: "The Dutch Tiphys · Histiodromice"
 topics:
   - title: "Mathematics, Geometry and Measurement"
     url: "/topics/mathematics-and-geometry/"
+  - title: "Navigation and Geography"
+    url: "/topics/navigation-and-geography/"
 footnotes: "https://books.arsastronomica.com/Willebrord_Snellius_Tiphys_Batavus_Footnotes.pdf"
 grade: "reading"
 source_title: "Internet Archive A115061 — Biblioteca de la Universidad de Sevilla, Fondo Antiguo, shelfmark A 115/061"

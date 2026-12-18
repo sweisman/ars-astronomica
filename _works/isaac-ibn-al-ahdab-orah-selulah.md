@@ -19,6 +19,8 @@ aka: "The Paved Way · אורח סלולה"
 topics:
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
+  - title: "The Moon and Eclipses"
+    url: "/topics/the-moon-and-eclipses/"
 footnotes: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Orah_Selulah_Footnotes.pdf"
 grade: "reading"
 source_title: "Gallica / BnF — Hébreu 1086"

@@ -19,6 +19,8 @@ aka: "The Form of the Earth · Tzurat ha-Aretz · Sefer Tzurat ha-Aretz · ספ�
 topics:
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
+  - title: "Navigation and Geography"
+    url: "/topics/navigation-and-geography/"
 redirect_from:
   - "/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-ha-arets/"
 footnotes: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets_Footnotes.pdf"

@@ -19,6 +19,8 @@ aka: "Pleasant and Delightful · Nehmad ve-Naim · נחמד ונעים"
 topics:
   - title: "Hebrew Science in the Early Modern Age"
     url: "/topics/early-modern-hebrew-science/"
+  - title: "Navigation and Geography"
+    url: "/topics/navigation-and-geography/"
 redirect_from:
   - "/works/david-gans-nechmad-ve-naim/"
 footnotes: "https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim_Footnotes.pdf"

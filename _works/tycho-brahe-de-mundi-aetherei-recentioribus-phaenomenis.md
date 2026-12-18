@@ -17,6 +17,8 @@ credit: "First complete English translation, by Scott Weisman"
 credit_url: "/about/#the-translator"
 aka: "On the More Recent Phenomena of the Aethereal World"
 topics:
+  - title: "Comets"
+    url: "/topics/comets/"
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_De_Mundi_Aetherei_Recentioribus_Phaenomenis_Footnotes.pdf"

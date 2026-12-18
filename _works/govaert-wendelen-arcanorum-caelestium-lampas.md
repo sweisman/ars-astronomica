@@ -19,6 +19,8 @@ aka: "The Lamp of Heavenly Secrets"
 topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
+  - title: "The Sun and Sunspots"
+    url: "/topics/the-sun-and-sunspots/"
 footnotes: "https://books.arsastronomica.com/Govaert_Wendelen_Arcanorum_Caelestium_Lampas_Footnotes.pdf"
 grade: "reading"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10132909 shelfmark Phys.m. 216#Beibd.1, a tract bound into another volume"

@@ -17,6 +17,8 @@ credit: "First complete English translation, by Scott Weisman"
 credit_url: "/about/#the-translator"
 aka: "The New Almagest, Volume I, Part 2"
 topics:
+  - title: "Comets"
+    url: "/topics/comets/"
   - title: "Jesuit Astronomy and Mathematics"
     url: "/topics/jesuit-science/"
   - title: "Astronomy After the Telescope"

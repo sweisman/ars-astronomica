@@ -16,6 +16,8 @@ credit: "First English translation, by Scott Weisman"
 credit_url: "/about/#the-translator"
 aka: "Treasury of Observations, Volume IV"
 topics:
+  - title: "Comets"
+    url: "/topics/comets/"
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus_Footnotes.pdf"

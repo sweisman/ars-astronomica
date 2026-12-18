@@ -19,6 +19,8 @@ aka: "Six Wings · שש כנפים"
 topics:
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
+  - title: "The Moon and Eclipses"
+    url: "/topics/the-moon-and-eclipses/"
 footnotes: "https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim_Footnotes.pdf"
 grade: "reading"
 source_title: "University of Pennsylvania — Kislak Center, LJS 204 Digital Scriptorium DS129"

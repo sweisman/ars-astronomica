@@ -21,6 +21,8 @@ topics:
     url: "/topics/jesuit-science/"
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
+  - title: "The Sun and Sunspots"
+    url: "/topics/the-sun-and-sunspots/"
 footnotes: "https://books.arsastronomica.com/Christoph_Scheiner_Refractiones_Coelestes_Footnotes.pdf"
 grade: "reading"
 source_title: "Universitätsbibliothek Freiburg — diglit scheiner1617"

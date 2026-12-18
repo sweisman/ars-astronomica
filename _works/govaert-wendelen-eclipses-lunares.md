@@ -19,6 +19,8 @@ aka: "Lunar Eclipses"
 topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
+  - title: "The Moon and Eclipses"
+    url: "/topics/the-moon-and-eclipses/"
 footnotes: "https://books.arsastronomica.com/Govaert_Wendelen_Eclipses_Lunares_Footnotes.pdf"
 grade: "reading"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10873761 shelfmark Res/4 Astr.p. 491"

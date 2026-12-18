@@ -17,6 +17,8 @@ credit: "First English translation, by Scott Weisman"
 credit_url: "/about/#the-translator"
 aka: "On God's Work of Creation · De Mundo Hypotheses"
 topics:
+  - title: "Comets"
+    url: "/topics/comets/"
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Helisaeus_Roeslin_De_Opere_Dei_Creationis_Footnotes.pdf"

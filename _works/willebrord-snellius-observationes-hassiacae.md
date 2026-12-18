@@ -17,6 +17,8 @@ credit: "First English translation, by Scott Weisman"
 credit_url: "/about/#the-translator"
 aka: "The Hessian Observations"
 topics:
+  - title: "Comets"
+    url: "/topics/comets/"
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Willebrord_Snellius_Observationes_Hassiacae_Footnotes.pdf"

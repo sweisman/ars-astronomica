@@ -21,6 +21,8 @@ topics:
     url: "/topics/calendars-and-chronology/"
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
+  - title: "The Moon and Eclipses"
+    url: "/topics/the-moon-and-eclipses/"
 redirect_from:
   - "/works/avraham-bar-hiyya-ha-nasi-cheshbon-mahalechot-ha-kochavim/"
 footnotes: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Cheshbon_Mahalechot_HaKochavim_Footnotes.pdf"

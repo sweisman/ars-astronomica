@@ -19,6 +19,8 @@ aka: "Collected Works · Petri Nonii Salaciensis Opera"
 topics:
   - title: "Mathematics, Geometry and Measurement"
     url: "/topics/mathematics-and-geometry/"
+  - title: "Navigation and Geography"
+    url: "/topics/navigation-and-geography/"
 footnotes: "https://books.arsastronomica.com/Pedro_Nunes_Opera_Footnotes.pdf"
 grade: "reading"
 source_title: "Internet Archive — bub_gb_N7WJTq-MwDQC"

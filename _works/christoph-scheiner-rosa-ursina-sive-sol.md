@@ -21,6 +21,8 @@ topics:
     url: "/topics/jesuit-science/"
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
+  - title: "The Sun and Sunspots"
+    url: "/topics/the-sun-and-sunspots/"
 footnotes: "https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol_Footnotes.pdf"
 grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"

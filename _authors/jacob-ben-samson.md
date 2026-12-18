@@ -6,6 +6,7 @@ description: "A pupil of Rashi in northern France, to whom an early Ashkenazi co
 seo:
   type: WebPage
 permalink: /authors/jacob-ben-samson/
+image: "/assets/cards/authors/jacob-ben-samson.png"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/jacob-ben-samson/#person\",\"name\":\"Jacob ben Samson\",\"url\":\"https://arsastronomica.com/authors/jacob-ben-samson/\",\"description\":\"A pupil of Rashi in northern France, to whom an early Ashkenazi commentary on the Hebrew calendar is attributed.\"},{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/jacob-ben-samson/\",\"name\":\"Jacob ben Samson in English Translation\",\"about\":{\"@id\":\"https://arsastronomica.com/authors/jacob-ben-samson/#person\"},\"mainEntity\":{\"@type\":\"ItemList\",\"numberOfItems\":1,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"url\":\"https://arsastronomica.com/works/jacob-ben-samson-perush-sod-haibbur/\",\"name\":\"Perush Sod HaIbbur\"}]}},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Jacob ben Samson\",\"item\":\"https://arsastronomica.com/authors/jacob-ben-samson/\"}]}]}"
 ---
 

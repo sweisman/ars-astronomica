@@ -19,6 +19,8 @@ aka: "The Dutch Eratosthenes"
 topics:
   - title: "Mathematics, Geometry and Measurement"
     url: "/topics/mathematics-and-geometry/"
+  - title: "Navigation and Geography"
+    url: "/topics/navigation-and-geography/"
 footnotes: "https://books.arsastronomica.com/Willebrord_Snellius_Eratosthenes_Batavus_Footnotes.pdf"
 grade: "reading"
 source_title: "e-rara / ETH-Bibliothek Zürich, Rar 4426"

@@ -19,6 +19,8 @@ aka: "On the Obliquity of the Sun"
 topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
+  - title: "The Sun and Sunspots"
+    url: "/topics/the-sun-and-sunspots/"
 footnotes: "https://books.arsastronomica.com/Govaert_Wendelen_Loxias_Footnotes.pdf"
 grade: "reading"
 source_title: "Google Books D0Jgtk0h1HEC — copy of the Hendrik Conscience Heritage Library, Antwerp; digitized 2022-12-12; full view"

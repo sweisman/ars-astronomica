@@ -17,6 +17,8 @@ credit: "First English translation, by Scott Weisman"
 credit_url: "/about/#the-translator"
 aka: "Cometography"
 topics:
+  - title: "Comets"
+    url: "/topics/comets/"
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Johannes_Hevelius_Cometographia_Footnotes.pdf"

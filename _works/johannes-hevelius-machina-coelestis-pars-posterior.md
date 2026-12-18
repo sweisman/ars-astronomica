@@ -19,6 +19,8 @@ aka: "The Celestial Machine, Part 2"
 topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
+  - title: "The Moon and Eclipses"
+    url: "/topics/the-moon-and-eclipses/"
 footnotes: "https://books.arsastronomica.com/Johannes_Hevelius_Machina_Coelestis_Pars_Posterior_Footnotes.pdf"
 grade: "reading"
 source_title: "Bayerische Staatsbibliothek, Munich — bsb10861030 MDZ"

@@ -8,10 +8,13 @@
 {%- comment -%}
   `seo_title` (set by publish.py) tunes only the search-result title. Without
   it, jekyll-seo-tag builds the title from the page and site titles.
+  Where publish.py supplies structured data, the plugin's own JSON-LD block
+  (the last thing it prints) is cut off, so each page carries one graph.
 {%- endcomment -%}
-{% if page.seo_title %}{% seo title=false %}
+{% if page.seo_title %}{% capture seo_head %}{% seo title=false %}{% endcapture %}
     <title>{{ page.seo_title | escape }}</title>
-{% else %}{% seo %}{% endif %}
+{% else %}{% capture seo_head %}{% seo %}{% endcapture %}{% endif %}
+{% if page.jsonld %}{{ seo_head | split: '<script type="application/ld+json">' | first }}<!-- End Jekyll SEO tag -->{% else %}{{ seo_head }}{% endif %}
     <link rel="icon" type="image/x-icon" href="{{ "/favicon.ico" | relative_url }}">
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}

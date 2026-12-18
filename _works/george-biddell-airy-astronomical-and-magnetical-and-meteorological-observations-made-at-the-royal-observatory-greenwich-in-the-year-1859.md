@@ -18,6 +18,19 @@ footnotes: "https://books.arsastronomica.com/George_Biddell_Airy_Greenwich_Obser
 grade: "reading"
 source_title: "NASA Astrophysics Data System ADS, Greenwich Observations vol. 21 1859, nine sections from 1861GOAMM..21....1A"
 source_url: "https://ui.adsabs.harvard.edu/abs/1861GOAMM..21....1A"
+citation_meta:
+  - name: "citation_title"
+    content: "Astronomical and Magnetical and Meteorological Observations made at the Royal Observatory, Greenwich, in the Year 1859"
+  - name: "citation_author"
+    content: "George Biddell Airy"
+  - name: "citation_publication_date"
+    content: "1861"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/George_Biddell_Airy_Greenwich_Observations_1859.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/george-biddell-airy-astronomical-and-magnetical-and-meteorological-observations-made-at-the-royal-observatory-greenwich-in-the-year-1859/#book\",\"name\":\"Astronomical and Magnetical and Meteorological Observations made at the Royal Observatory, Greenwich, in the Year 1859\",\"url\":\"https://arsastronomica.com/works/george-biddell-airy-astronomical-and-magnetical-and-meteorological-observations-made-at-the-royal-observatory-greenwich-in-the-year-1859/\",\"inLanguage\":\"en\",\"description\":\"The Royal Observatory's 1859 volume: the Transit Circle and Reflex Zenith Tube, their instruments, reductions and tables of observations.\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/George_Biddell_Airy_Greenwich_Observations_1859.pdf\",\"encodingFormat\":\"application/pdf\"},\"datePublished\":\"1861\",\"alternateName\":[\"Greenwich Observations 1859\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/george-biddell-airy/#person\",\"name\":\"George Biddell Airy\",\"url\":\"https://arsastronomica.com/authors/george-biddell-airy/\",\"alternateName\":[\"G. B. Airy\"]},\"isBasedOn\":\"https://ui.adsabs.harvard.edu/abs/1861GOAMM..21....1A\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"George Biddell Airy\",\"item\":\"https://arsastronomica.com/authors/george-biddell-airy/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomical and Magnetical and Meteorological Observations made at the Royal Observatory, Greenwich, in the Year 1859\",\"item\":\"https://arsastronomica.com/works/george-biddell-airy-astronomical-and-magnetical-and-meteorological-observations-made-at-the-royal-observatory-greenwich-in-the-year-1859/\"}]}]}"
 ---
 

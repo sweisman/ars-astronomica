@@ -47,6 +47,17 @@ more_by_author:
   - title: "Triangulorum Planorum et Sphaericorum Praxis Arithmetica"
     url: "/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/"
     date: "1591"
+citation_meta:
+  - name: "citation_title"
+    content: "Thesaurus Observationum, Tomus Quartus"
+  - name: "citation_author"
+    content: "Tycho Brahe"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/#book\",\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/\",\"inLanguage\":\"en\",\"description\":\"Tycho's observation logs for 1596 to 1601, from the last years on Hven through his exile in Germany and Bohemia.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"alternateName\":[\"Treasury of Observations, Volume IV\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Quartus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Treasury of Observations, Volume IV\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\",\"alternateName\":[\"Tyge Ottesen Brahe\"]},\"isBasedOn\":\"https://goobi.tib.eu/viewer/image/833138502/1/\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Thesaurus Observationum, Tomus Quartus\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-thesaurus-observationum-tomus-quartus/\"}]}]}"
 ---
 

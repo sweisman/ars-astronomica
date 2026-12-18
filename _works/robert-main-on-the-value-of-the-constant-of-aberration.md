@@ -18,6 +18,19 @@ footnotes: "https://books.arsastronomica.com/Robert_Main_Constant_of_Aberration_
 grade: "reading"
 source_title: "NASA Astrophysics Data System ADS, bibcode 1861MmRAS..29..169M"
 source_url: "https://ui.adsabs.harvard.edu/abs/1861MmRAS..29..169M"
+citation_meta:
+  - name: "citation_title"
+    content: "On the Value of the Constant of Aberration"
+  - name: "citation_author"
+    content: "Robert Main"
+  - name: "citation_publication_date"
+    content: "1861"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Robert_Main_Constant_of_Aberration.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/robert-main-on-the-value-of-the-constant-of-aberration/#book\",\"name\":\"On the Value of the Constant of Aberration\",\"url\":\"https://arsastronomica.com/works/robert-main-on-the-value-of-the-constant-of-aberration/\",\"inLanguage\":\"en\",\"description\":\"Eight years of γ Draconis observed with the Greenwich Reflex Zenith Tube, reduced to a value for the constant of aberration.\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Robert_Main_Constant_of_Aberration.pdf\",\"encodingFormat\":\"application/pdf\"},\"datePublished\":\"1861\",\"alternateName\":[\"On the Value of the Constant of Aberration as deduced from Eight Years' Observations of γ Draconis\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/robert-main/#person\",\"name\":\"Robert Main\",\"url\":\"https://arsastronomica.com/authors/robert-main/\"},\"isBasedOn\":\"https://ui.adsabs.harvard.edu/abs/1861MmRAS..29..169M\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Robert Main\",\"item\":\"https://arsastronomica.com/authors/robert-main/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"On the Value of the Constant of Aberration\",\"item\":\"https://arsastronomica.com/works/robert-main-on-the-value-of-the-constant-of-aberration/\"}]}]}"
 ---
 

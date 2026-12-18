@@ -30,6 +30,19 @@ more_by_author:
   - title: "Observationes Hassiacae"
     url: "/works/willebrord-snellius-observationes-hassiacae/"
     date: "1618"
+citation_meta:
+  - name: "citation_title"
+    content: "Tiphys Batavus"
+  - name: "citation_author"
+    content: "Willebrord Snellius"
+  - name: "citation_publication_date"
+    content: "1624"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Willebrord_Snellius_Tiphys_Batavus.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/willebrord-snellius-tiphys-batavus/#book\",\"name\":\"Tiphys Batavus\",\"url\":\"https://arsastronomica.com/works/willebrord-snellius-tiphys-batavus/\",\"inLanguage\":\"en\",\"description\":\"Snellius names the rhumb line, loxodromia, and works out the mathematics of sailing on a constant compass bearing.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Tiphys Batavus\",\"alternateName\":[\"The Dutch Tiphys\",\"Histiodromice\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\"},\"datePublished\":\"1624\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Willebrord_Snellius_Tiphys_Batavus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Dutch Tiphys\",\"Histiodromice\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\",\"name\":\"Willebrord Snellius\",\"url\":\"https://arsastronomica.com/authors/willebrord-snellius/\",\"alternateName\":[\"Willebrord Snel van Royen\",\"Snell\"]},\"isBasedOn\":\"https://archive.org/details/A115061\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Willebrord Snellius\",\"item\":\"https://arsastronomica.com/authors/willebrord-snellius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tiphys Batavus\",\"item\":\"https://arsastronomica.com/works/willebrord-snellius-tiphys-batavus/\"}]}]}"
 ---
 

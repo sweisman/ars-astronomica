@@ -27,6 +27,19 @@ more_by_author:
   - title: "Institutio Astronomica"
     url: "/works/pierre-gassendi-institutio-astronomica/"
     date: "1647"
+citation_meta:
+  - name: "citation_title"
+    content: "Tychonis Brahei Vita"
+  - name: "citation_author"
+    content: "Pierre Gassendi"
+  - name: "citation_publication_date"
+    content: "1654"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/#book\",\"name\":\"Tychonis Brahei Vita\",\"url\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/\",\"inLanguage\":\"en\",\"description\":\"Tycho Brahe's life, from Hven and its instruments to the final Prague years, with shorter lives of Copernicus, Peurbach and Regiomontanus.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Tychonis Brahei Vita\",\"alternateName\":[\"The Life of Tycho Brahe\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/pierre-gassendi/#person\"},\"datePublished\":\"1654\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Life of Tycho Brahe\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/pierre-gassendi/#person\",\"name\":\"Pierre Gassendi\",\"url\":\"https://arsastronomica.com/authors/pierre-gassendi/\"},\"isBasedOn\":\"https://archive.org/details/den-kbd-pil-130018157889-001\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Pierre Gassendi\",\"item\":\"https://arsastronomica.com/authors/pierre-gassendi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tychonis Brahei Vita\",\"item\":\"https://arsastronomica.com/works/pierre-gassendi-tychonis-brahei-vita/\"}]}]}"
 ---
 

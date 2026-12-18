@@ -50,6 +50,19 @@ more_by_author:
   - title: "Triangulorum Planorum et Sphaericorum Praxis Arithmetica"
     url: "/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/"
     date: "1591"
+citation_meta:
+  - name: "citation_title"
+    content: "Astronomiae Instauratae Mechanica"
+  - name: "citation_author"
+    content: "Tycho Brahe"
+  - name: "citation_publication_date"
+    content: "1598"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/#book\",\"name\":\"Astronomiae Instauratae Mechanica\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/\",\"inLanguage\":\"en\",\"description\":\"The most accurate instruments built before the telescope, each engraved and described, with a tour of Uraniborg and Stjerneborg.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomiae Instauratae Mechanica\",\"alternateName\":[\"Instruments for the Restoration of Astronomy\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"},\"datePublished\":\"1598\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Instruments for the Restoration of Astronomy\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\",\"alternateName\":[\"Tyge Ottesen Brahe\"]},\"isBasedOn\":\"https://archive.org/details/gri_tychonisbrah00brah\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomiae Instauratae Mechanica\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-astronomiae-instauratae-mechanica/\"}]}]}"
 ---
 

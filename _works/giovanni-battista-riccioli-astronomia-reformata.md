@@ -33,6 +33,19 @@ more_by_author:
   - title: "Almagestum Novum, Tomus Primus, Pars Prior"
     url: "/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/"
     date: "1651"
+citation_meta:
+  - name: "citation_title"
+    content: "Astronomia Reformata"
+  - name: "citation_author"
+    content: "Giovanni Battista Riccioli"
+  - name: "citation_publication_date"
+    content: "1665"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/#book\",\"name\":\"Astronomia Reformata\",\"url\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/\",\"inLanguage\":\"en\",\"description\":\"Telescopic observations of Saturn, Jupiter and the fixed stars, reduced to tables and marshalled against a moving Earth.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Astronomia Reformata\",\"alternateName\":[\"Astronomy Reformed\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/#person\"},\"datePublished\":\"1665\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Astronomy Reformed\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/#person\",\"name\":\"Giovanni Battista Riccioli\",\"url\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/\"},\"isBasedOn\":\"https://www.e-rara.ch/zut/content/titleinfo/141744\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Giovanni Battista Riccioli\",\"item\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Astronomia Reformata\",\"item\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-astronomia-reformata/\"}]}]}"
 ---
 

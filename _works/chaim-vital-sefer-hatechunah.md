@@ -25,6 +25,17 @@ grade: "citation"
 grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
 source_title: "Chester Beatty Library"
 source_url: "https://viewer.cbl.ie/viewer/image/Heb_762/5/LOG_0000/"
+citation_meta:
+  - name: "citation_title"
+    content: "Sefer HaTechunah"
+  - name: "citation_author"
+    content: "Chaim Vital"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Chaim_Vital_Sefer_HaTechunah.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/chaim-vital-sefer-hatechunah/#book\",\"name\":\"Sefer HaTechunah\",\"url\":\"https://arsastronomica.com/works/chaim-vital-sefer-hatechunah/\",\"inLanguage\":\"en\",\"description\":\"The astronomy of the Ari's foremost disciple, edited from the earliest known manuscript, with the printed tradition collated beside it.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Sefer HaTechunah\",\"alternateName\":[\"The Book of Astronomy\",\"Sefer ha-Tekhunah\",\"ספר התכונה\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/chaim-vital/#person\"}},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Chaim_Vital_Sefer_HaTechunah.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Book of Astronomy\",\"Sefer ha-Tekhunah\",\"ספר התכונה\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/chaim-vital/#person\",\"name\":\"Chaim Vital\",\"url\":\"https://arsastronomica.com/authors/chaim-vital/\",\"alternateName\":[\"Hayyim Vital\",\"Hayyim ben Joseph Vital\"]},\"isBasedOn\":\"https://viewer.cbl.ie/viewer/image/Heb_762/5/LOG_0000/\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Chaim Vital\",\"item\":\"https://arsastronomica.com/authors/chaim-vital/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Sefer HaTechunah\",\"item\":\"https://arsastronomica.com/works/chaim-vital-sefer-hatechunah/\"}]}]}"
 ---
 

@@ -33,6 +33,19 @@ more_by_author:
   - title: "Sefer Tsurat HaArets"
     url: "/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/"
     date: "c. 1132"
+citation_meta:
+  - name: "citation_title"
+    content: "Megillat HaMegalleh"
+  - name: "citation_author"
+    content: "R. Avraham bar Ḥiyya ha-Nasi"
+  - name: "citation_publication_date"
+    content: "1125"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Megillat_HaMegalleh.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-megillat-hamegalleh/#book\",\"name\":\"Megillat HaMegalleh\",\"url\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-megillat-hamegalleh/\",\"inLanguage\":\"en\",\"description\":\"When will the redemption come? Bar Ḥiyya reads Israel's history twice, through Scripture and through the planetary conjunctions.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Megillat HaMegalleh\",\"alternateName\":[\"The Scroll of the Revealer\",\"Megillat ha-Megalleh\",\"מגלת המגלה\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/#person\"},\"datePublished\":\"1125\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Megillat_HaMegalleh.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Scroll of the Revealer\",\"Megillat ha-Megalleh\",\"מגלת המגלה\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/#person\",\"name\":\"R. Avraham bar Ḥiyya ha-Nasi\",\"url\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/\",\"alternateName\":[\"Abraham bar Hiyya\",\"Savasorda\"]},\"isBasedOn\":\"https://hebrewbooks.org/6263\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Avraham bar Ḥiyya ha-Nasi\",\"item\":\"https://arsastronomica.com/authors/avraham-bar-hiyya-ha-nasi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Megillat HaMegalleh\",\"item\":\"https://arsastronomica.com/works/avraham-bar-hiyya-ha-nasi-megillat-hamegalleh/\"}]}]}"
 ---
 

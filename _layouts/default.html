@@ -22,6 +22,8 @@
       Structured data is assembled by publish.py, where it can be tested, and
       arrives as finished JSON in the page's front matter.
     {%- endcomment -%}
+    {% for m in page.citation_meta %}<meta name="{{ m.name }}" content="{{ m.content | escape }}">
+    {% endfor %}
     {% if page.jsonld %}<script type="application/ld+json">{{ page.jsonld }}</script>{% endif %}
   </head>
   <body>

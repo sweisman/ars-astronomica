@@ -23,6 +23,19 @@ footnotes: "https://books.arsastronomica.com/Martin_de_Arles_Tractatus_de_Supers
 grade: "reading"
 source_title: "Gallica / Bibliothèque nationale de France — ark:/12148/bpt6k1093221 BnF, dép. Philosophie, histoire, sciences de l'homme, D-39257"
 source_url: "https://gallica.bnf.fr/ark:/12148/bpt6k1093221"
+citation_meta:
+  - name: "citation_title"
+    content: "Tractatus de Superstitionibus"
+  - name: "citation_author"
+    content: "Martín de Arles"
+  - name: "citation_publication_date"
+    content: "1510"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Martin_de_Arles_Tractatus_de_Superstitionibus.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/martin-de-arles-tractatus-de-superstitionibus/#book\",\"name\":\"Tractatus de Superstitionibus\",\"url\":\"https://arsastronomica.com/works/martin-de-arles-tractatus-de-superstitionibus/\",\"inLanguage\":\"en\",\"description\":\"A Navarrese archdeacon catalogues the charms, lucky days and divinations he met in his own parishes, and judges each one.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Tractatus de Superstitionibus\",\"alternateName\":[\"Treatise on Superstitions\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/martin-de-arles/#person\"},\"datePublished\":\"1510\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Martin_de_Arles_Tractatus_de_Superstitionibus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Treatise on Superstitions\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/martin-de-arles/#person\",\"name\":\"Martín de Arles\",\"url\":\"https://arsastronomica.com/authors/martin-de-arles/\",\"alternateName\":[\"Martín de Arles y Andosilla\",\"Martin of Arles\"]},\"isBasedOn\":\"https://gallica.bnf.fr/ark:/12148/bpt6k1093221\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Martín de Arles\",\"item\":\"https://arsastronomica.com/authors/martin-de-arles/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tractatus de Superstitionibus\",\"item\":\"https://arsastronomica.com/works/martin-de-arles-tractatus-de-superstitionibus/\"}]}]}"
 ---
 

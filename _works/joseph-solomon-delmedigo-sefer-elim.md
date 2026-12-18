@@ -23,6 +23,19 @@ footnotes: "https://books.arsastronomica.com/Joseph_Solomon_Delmedigo_Sefer_Elim
 grade: "reading"
 source_title: "Internet Archive — seferelim00delmuoft"
 source_url: "https://archive.org/details/seferelim00delmuoft"
+citation_meta:
+  - name: "citation_title"
+    content: "Sefer Elim"
+  - name: "citation_author"
+    content: "Joseph Solomon Delmedigo"
+  - name: "citation_publication_date"
+    content: "1629"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Joseph_Solomon_Delmedigo_Sefer_Elim.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/joseph-solomon-delmedigo-sefer-elim/#book\",\"name\":\"Sefer Elim\",\"url\":\"https://arsastronomica.com/works/joseph-solomon-delmedigo-sefer-elim/\",\"inLanguage\":\"en\",\"description\":\"Seventy questions on mathematics, astronomy and physics from a student of Galileo: an early Hebrew witness to logarithms and post-Copernican astronomy.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Sefer Elim\",\"alternateName\":[\"The Book of Elim\",\"ספר אלים\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/joseph-solomon-delmedigo/#person\"},\"datePublished\":\"1629\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Joseph_Solomon_Delmedigo_Sefer_Elim.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Book of Elim\",\"ספר אלים\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/joseph-solomon-delmedigo/#person\",\"name\":\"Joseph Solomon Delmedigo\",\"url\":\"https://arsastronomica.com/authors/joseph-solomon-delmedigo/\",\"alternateName\":[\"Yashar of Candia\"]},\"isBasedOn\":\"https://archive.org/details/seferelim00delmuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Joseph Solomon Delmedigo\",\"item\":\"https://arsastronomica.com/authors/joseph-solomon-delmedigo/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Sefer Elim\",\"item\":\"https://arsastronomica.com/works/joseph-solomon-delmedigo-sefer-elim/\"}]}]}"
 ---
 

@@ -33,6 +33,19 @@ more_by_author:
   - title: "Selenographia"
     url: "/works/johannes-hevelius-selenographia/"
     date: "1647"
+citation_meta:
+  - name: "citation_title"
+    content: "Machina Coelestis, Pars Posterior"
+  - name: "citation_author"
+    content: "Johannes Hevelius"
+  - name: "citation_publication_date"
+    content: "1679"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Johannes_Hevelius_Machina_Coelestis_Pars_Posterior.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/johannes-hevelius-machina-coelestis-pars-posterior/#book\",\"name\":\"Machina Coelestis, Pars Posterior\",\"url\":\"https://arsastronomica.com/works/johannes-hevelius-machina-coelestis-pars-posterior/\",\"inLanguage\":\"en\",\"description\":\"Hevelius's own observations from Danzig: eclipses, occultations and solstices, in a book a fire made one of astronomy's rarest.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Machina Coelestis, Pars Posterior\",\"alternateName\":[\"The Celestial Machine, Part 2\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/johannes-hevelius/#person\"},\"datePublished\":\"1679\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Johannes_Hevelius_Machina_Coelestis_Pars_Posterior.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Celestial Machine, Part 2\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/johannes-hevelius/#person\",\"name\":\"Johannes Hevelius\",\"url\":\"https://arsastronomica.com/authors/johannes-hevelius/\",\"alternateName\":[\"Jan Heweliusz\"]},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10861030\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Johannes Hevelius\",\"item\":\"https://arsastronomica.com/authors/johannes-hevelius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Machina Coelestis, Pars Posterior\",\"item\":\"https://arsastronomica.com/works/johannes-hevelius-machina-coelestis-pars-posterior/\"}]}]}"
 ---
 

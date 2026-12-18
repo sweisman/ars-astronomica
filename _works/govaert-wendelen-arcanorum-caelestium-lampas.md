@@ -30,6 +30,19 @@ more_by_author:
   - title: "Loxias"
     url: "/works/govaert-wendelen-loxias/"
     date: "1626"
+citation_meta:
+  - name: "citation_title"
+    content: "Arcanorum Caelestium Lampas"
+  - name: "citation_author"
+    content: "Govaert Wendelen"
+  - name: "citation_publication_date"
+    content: "1643"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Govaert_Wendelen_Arcanorum_Caelestium_Lampas.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/govaert-wendelen-arcanorum-caelestium-lampas/#book\",\"name\":\"Arcanorum Caelestium Lampas\",\"url\":\"https://arsastronomica.com/works/govaert-wendelen-arcanorum-caelestium-lampas/\",\"inLanguage\":\"en\",\"description\":\"Four astronomical claims hidden in Latin hexameters, then revealed by anagram, to stake the author's priority before his tables appeared.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Arcanorum Caelestium Lampas\",\"alternateName\":[\"The Lamp of Heavenly Secrets\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/govaert-wendelen/#person\"},\"datePublished\":\"1643\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Govaert_Wendelen_Arcanorum_Caelestium_Lampas.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Lamp of Heavenly Secrets\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/govaert-wendelen/#person\",\"name\":\"Govaert Wendelen\",\"url\":\"https://arsastronomica.com/authors/govaert-wendelen/\",\"alternateName\":[\"Godefridus Wendelinus\",\"Godefroy Wendelin\",\"Vendelinus\"]},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10132909\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Govaert Wendelen\",\"item\":\"https://arsastronomica.com/authors/govaert-wendelen/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Arcanorum Caelestium Lampas\",\"item\":\"https://arsastronomica.com/works/govaert-wendelen-arcanorum-caelestium-lampas/\"}]}]}"
 ---
 

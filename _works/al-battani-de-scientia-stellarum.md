@@ -20,6 +20,19 @@ footnotes: "https://books.arsastronomica.com/al-Battani_De_Scientia_Stellarum_Fo
 grade: "reading"
 source_title: "Bayerische Staatsbibliothek / MDZ, 4 Astr.u. 3 — bsb10049288"
 source_url: "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10049288-7"
+citation_meta:
+  - name: "citation_title"
+    content: "De Scientia Stellarum"
+  - name: "citation_author"
+    content: "al-Battānī"
+  - name: "citation_publication_date"
+    content: "1537"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/al-Battani_De_Scientia_Stellarum.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/al-battani-de-scientia-stellarum/#book\",\"name\":\"De Scientia Stellarum\",\"url\":\"https://arsastronomica.com/works/al-battani-de-scientia-stellarum/\",\"inLanguage\":\"en\",\"description\":\"Al-Battānī's zīj, which corrected Ptolemy from new observations, in the Latin that made Albategnius an authority for Copernicus.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"De Scientia Stellarum\",\"alternateName\":[\"On the Science of the Stars\",\"De motu stellarum\",\"Zīj al-Ṣābiʾ\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/al-battani/#person\"},\"datePublished\":\"1537\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/al-Battani_De_Scientia_Stellarum.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"On the Science of the Stars\",\"De motu stellarum\",\"Zīj al-Ṣābiʾ\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/al-battani/#person\",\"name\":\"al-Battānī\",\"url\":\"https://arsastronomica.com/authors/al-battani/\",\"alternateName\":[\"Albategnius\",\"Albatenius\",\"Muḥammad ibn Jābir al-Battānī\"]},\"isBasedOn\":\"https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10049288-7\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"al-Battānī\",\"item\":\"https://arsastronomica.com/authors/al-battani/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"De Scientia Stellarum\",\"item\":\"https://arsastronomica.com/works/al-battani-de-scientia-stellarum/\"}]}]}"
 ---
 

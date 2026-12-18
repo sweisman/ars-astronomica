@@ -25,6 +25,19 @@ footnotes: "https://books.arsastronomica.com/David_Origanus_Ephemerides_Brandenb
 grade: "reading"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb11218440"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb11218440"
+citation_meta:
+  - name: "citation_title"
+    content: "Ephemerides Brandenburgicae"
+  - name: "citation_author"
+    content: "David Origanus"
+  - name: "citation_publication_date"
+    content: "1609"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/David_Origanus_Ephemerides_Brandenburgicae.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/david-origanus-ephemerides-brandenburgicae/#book\",\"name\":\"Ephemerides Brandenburgicae\",\"url\":\"https://arsastronomica.com/works/david-origanus-ephemerides-brandenburgicae/\",\"inLanguage\":\"en\",\"description\":\"Sixty years of daily positions of the Sun, Moon and planets, computed on both Tychonic and Copernican foundations.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Ephemerides Brandenburgicae\",\"alternateName\":[\"The Brandenburg Ephemerides\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/david-origanus/#person\"},\"datePublished\":\"1609\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/David_Origanus_Ephemerides_Brandenburgicae.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Brandenburg Ephemerides\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/david-origanus/#person\",\"name\":\"David Origanus\",\"url\":\"https://arsastronomica.com/authors/david-origanus/\",\"alternateName\":[\"David Tost\"]},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb11218440\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"David Origanus\",\"item\":\"https://arsastronomica.com/authors/david-origanus/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Ephemerides Brandenburgicae\",\"item\":\"https://arsastronomica.com/works/david-origanus-ephemerides-brandenburgicae/\"}]}]}"
 ---
 

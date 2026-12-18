@@ -23,6 +23,19 @@ footnotes: "https://books.arsastronomica.com/Pinchas_Eliyahu_Hurwitz_Sefer_HaBri
 grade: "reading"
 source_title: "HebrewBooks.org — ID 43670"
 source_url: "https://hebrewbooks.org/43670"
+citation_meta:
+  - name: "citation_title"
+    content: "Sefer HaBris HaShalem"
+  - name: "citation_author"
+    content: "R. Pinchas Eliyahu Hurwitz"
+  - name: "citation_publication_date"
+    content: "1797"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Pinchas_Eliyahu_Hurwitz_Sefer_HaBris_HaShalem.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/pinchas-eliyahu-hurwitz-sefer-habris-hashalem/#book\",\"name\":\"Sefer HaBris HaShalem\",\"url\":\"https://arsastronomica.com/works/pinchas-eliyahu-hurwitz-sefer-habris-hashalem/\",\"inLanguage\":\"en\",\"description\":\"Enlightenment science in one part, Lurianic Kabbalah in the other, including early Jewish writing on life on other worlds.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Sefer HaBris HaShalem\",\"alternateName\":[\"The Book of the Covenant\",\"Sefer ha-Berit\",\"Sefer ha-Berit ha-Shalem\",\"ספר הברית השלם\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/pinchas-eliyahu-hurwitz/#person\"},\"datePublished\":\"1797\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Pinchas_Eliyahu_Hurwitz_Sefer_HaBris_HaShalem.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Book of the Covenant\",\"Sefer ha-Berit\",\"Sefer ha-Berit ha-Shalem\",\"ספר הברית השלם\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/pinchas-eliyahu-hurwitz/#person\",\"name\":\"R. Pinchas Eliyahu Hurwitz\",\"url\":\"https://arsastronomica.com/authors/pinchas-eliyahu-hurwitz/\",\"alternateName\":[\"Pinhas Elijah Hurwitz\",\"Phinehas Elijah Hurwitz\"]},\"isBasedOn\":\"https://hebrewbooks.org/43670\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Pinchas Eliyahu Hurwitz\",\"item\":\"https://arsastronomica.com/authors/pinchas-eliyahu-hurwitz/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Sefer HaBris HaShalem\",\"item\":\"https://arsastronomica.com/works/pinchas-eliyahu-hurwitz-sefer-habris-hashalem/\"}]}]}"
 ---
 

@@ -30,6 +30,19 @@ more_by_author:
   - title: "Tiphys Batavus"
     url: "/works/willebrord-snellius-tiphys-batavus/"
     date: "1624"
+citation_meta:
+  - name: "citation_title"
+    content: "Observationes Hassiacae"
+  - name: "citation_author"
+    content: "Willebrord Snellius"
+  - name: "citation_publication_date"
+    content: "1618"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Willebrord_Snellius_Observationes_Hassiacae.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/willebrord-snellius-observationes-hassiacae/#book\",\"name\":\"Observationes Hassiacae\",\"url\":\"https://arsastronomica.com/works/willebrord-snellius-observationes-hassiacae/\",\"inLanguage\":\"en\",\"description\":\"The Kassel observations of Landgrave Wilhelm IV, the other great body of pre-telescopic precision, with Regiomontanus's Nuremberg observations.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Observationes Hassiacae\",\"alternateName\":[\"The Hessian Observations\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\"},\"datePublished\":\"1618\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Willebrord_Snellius_Observationes_Hassiacae.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Hessian Observations\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/willebrord-snellius/#person\",\"name\":\"Willebrord Snellius\",\"url\":\"https://arsastronomica.com/authors/willebrord-snellius/\",\"alternateName\":[\"Willebrord Snel van Royen\",\"Snell\"]},\"isBasedOn\":\"https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb10501735-6\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Willebrord Snellius\",\"item\":\"https://arsastronomica.com/authors/willebrord-snellius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Observationes Hassiacae\",\"item\":\"https://arsastronomica.com/works/willebrord-snellius-observationes-hassiacae/\"}]}]}"
 ---
 

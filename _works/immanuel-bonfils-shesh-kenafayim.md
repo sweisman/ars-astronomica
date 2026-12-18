@@ -23,6 +23,19 @@ footnotes: "https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim_Fo
 grade: "reading"
 source_title: "University of Pennsylvania — Kislak Center, LJS 204 Digital Scriptorium DS129"
 source_url: "https://search.digital-scriptorium.org/catalog/DS129"
+citation_meta:
+  - name: "citation_title"
+    content: "Shesh Kenafayim"
+  - name: "citation_author"
+    content: "R. Immanuel Bonfils"
+  - name: "citation_publication_date"
+    content: "1365"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/#book\",\"name\":\"Shesh Kenafayim\",\"url\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/\",\"inLanguage\":\"en\",\"description\":\"Six sets of tables for the Sun and Moon, eclipses and calendars, using decimal fractions long before Europe adopted them.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Shesh Kenafayim\",\"alternateName\":[\"Six Wings\",\"שש כנפים\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/immanuel-bonfils/#person\"},\"datePublished\":\"1365\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Immanuel_Bonfils_Shesh_Kenafayim.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Six Wings\",\"שש כנפים\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/immanuel-bonfils/#person\",\"name\":\"R. Immanuel Bonfils\",\"url\":\"https://arsastronomica.com/authors/immanuel-bonfils/\",\"alternateName\":[\"Immanuel ben Jacob Bonfils\"]},\"isBasedOn\":\"https://search.digital-scriptorium.org/catalog/DS129\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Immanuel Bonfils\",\"item\":\"https://arsastronomica.com/authors/immanuel-bonfils/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Shesh Kenafayim\",\"item\":\"https://arsastronomica.com/works/immanuel-bonfils-shesh-kenafayim/\"}]}]}"
 ---
 

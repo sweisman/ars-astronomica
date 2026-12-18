@@ -50,6 +50,19 @@ more_by_author:
   - title: "Thesaurus Observationum, Tomus Quartus"
     url: "/works/tycho-brahe-thesaurus-observationum-tomus-quartus/"
     date: "1596–1601"
+citation_meta:
+  - name: "citation_title"
+    content: "Triangulorum Planorum et Sphaericorum Praxis Arithmetica"
+  - name: "citation_author"
+    content: "Tycho Brahe"
+  - name: "citation_publication_date"
+    content: "1591"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Tycho_Brahe_Triangulorum_Planorum_et_Sphaericorum_Praxis_Arithmetica.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/#book\",\"name\":\"Triangulorum Planorum et Sphaericorum Praxis Arithmetica\",\"url\":\"https://arsastronomica.com/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/\",\"inLanguage\":\"en\",\"description\":\"Sixteen rules for solving plane and spherical triangles by arithmetic: the working trigonometry behind the Uraniborg observations.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Triangulorum Planorum et Sphaericorum Praxis Arithmetica\",\"alternateName\":[\"Arithmetical Practice of Plane and Spherical Triangles\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\"},\"datePublished\":\"1591\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Tycho_Brahe_Triangulorum_Planorum_et_Sphaericorum_Praxis_Arithmetica.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Arithmetical Practice of Plane and Spherical Triangles\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/tycho-brahe/#person\",\"name\":\"Tycho Brahe\",\"url\":\"https://arsastronomica.com/authors/tycho-brahe/\",\"alternateName\":[\"Tyge Ottesen Brahe\"]},\"isBasedOn\":\"https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11505776-7\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tycho Brahe\",\"item\":\"https://arsastronomica.com/authors/tycho-brahe/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Triangulorum Planorum et Sphaericorum Praxis Arithmetica\",\"item\":\"https://arsastronomica.com/works/tycho-brahe-triangulorum-planorum-et-sphaericorum-praxis-arithmetica/\"}]}]}"
 ---
 

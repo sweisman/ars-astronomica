@@ -23,6 +23,19 @@ footnotes: "https://books.arsastronomica.com/Bartolomeo_Spina_Quaestio_de_Strigi
 grade: "reading"
 source_title: "Bayerische Staatsbibliothek, Munich — shelfmark 4 Phys.m. 85 m, digital object bsb10166744 URN urn:nbn:de:bvb:12-bsb10166744-2"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10166744"
+citation_meta:
+  - name: "citation_title"
+    content: "Quaestio de Strigibus"
+  - name: "citation_author"
+    content: "Bartolomeo Spina"
+  - name: "citation_publication_date"
+    content: "1523"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Bartolomeo_Spina_Quaestio_de_Strigibus.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/bartolomeo-spina-quaestio-de-strigibus/#book\",\"name\":\"Quaestio de Strigibus\",\"url\":\"https://arsastronomica.com/works/bartolomeo-spina-quaestio-de-strigibus/\",\"inLanguage\":\"en\",\"description\":\"The Dominican case that witches fly bodily to their gatherings and must be burned as heretics, with four replies to a jurist who doubted it.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Quaestio de Strigibus\",\"alternateName\":[\"Question on Witches\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/bartolomeo-spina/#person\"},\"datePublished\":\"1523\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Bartolomeo_Spina_Quaestio_de_Strigibus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Question on Witches\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/bartolomeo-spina/#person\",\"name\":\"Bartolomeo Spina\",\"url\":\"https://arsastronomica.com/authors/bartolomeo-spina/\"},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10166744\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Bartolomeo Spina\",\"item\":\"https://arsastronomica.com/authors/bartolomeo-spina/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Quaestio de Strigibus\",\"item\":\"https://arsastronomica.com/works/bartolomeo-spina-quaestio-de-strigibus/\"}]}]}"
 ---
 

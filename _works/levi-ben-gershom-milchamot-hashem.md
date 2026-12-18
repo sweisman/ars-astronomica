@@ -27,6 +27,19 @@ more_by_author:
   - title: "Sefer HaTechunah"
     url: "/works/levi-ben-gershom-sefer-hatechunah/"
     date: "c. 1328"
+citation_meta:
+  - name: "citation_title"
+    content: "Milchamot HaShem"
+  - name: "citation_author"
+    content: "R. Levi ben Gershom (Gersonides)"
+  - name: "citation_publication_date"
+    content: "1329"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/#book\",\"name\":\"Milchamot HaShem\",\"url\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/\",\"inLanguage\":\"en\",\"description\":\"On the soul, prophecy, divine knowledge, providence, the heavens and creation, dissenting from Maimonides wherever reason demands.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Milchamot HaShem\",\"alternateName\":[\"The Wars of the Lord\",\"Milhamot ha-Shem\",\"מלחמות השם\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/levi-ben-gershom/#person\"},\"datePublished\":\"1329\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Levi_ben_Gershom_Milchamot_HaShem.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The Wars of the Lord\",\"Milhamot ha-Shem\",\"מלחמות השם\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/levi-ben-gershom/#person\",\"name\":\"R. Levi ben Gershom (Gersonides)\",\"url\":\"https://arsastronomica.com/authors/levi-ben-gershom/\",\"alternateName\":[\"Gersonides\",\"Ralbag\",\"Leo de Balneolis\"]},\"isBasedOn\":\"https://archive.org/details/sefermilamothash00leviuoft\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"R. Levi ben Gershom (Gersonides)\",\"item\":\"https://arsastronomica.com/authors/levi-ben-gershom/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Milchamot HaShem\",\"item\":\"https://arsastronomica.com/works/levi-ben-gershom-milchamot-hashem/\"}]}]}"
 ---
 

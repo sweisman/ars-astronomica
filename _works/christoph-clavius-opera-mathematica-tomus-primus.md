@@ -38,6 +38,19 @@ more_by_author:
   - title: "Opera Mathematica, Tomus Quintus (Gregorian calendar reform)"
     url: "/works/christoph-clavius-opera-mathematica-tomus-quintus/"
     date: "1612"
+citation_meta:
+  - name: "citation_title"
+    content: "Opera Mathematica, Tomus Primus (Euclid, Theodosius, trigonometry)"
+  - name: "citation_author"
+    content: "Christoph Clavius"
+  - name: "citation_publication_date"
+    content: "1611"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Primus.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-primus/#book\",\"name\":\"Opera Mathematica, Tomus Primus (Euclid, Theodosius, trigonometry)\",\"url\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-primus/\",\"inLanguage\":\"en\",\"description\":\"The standard Renaissance Euclid, a commentary on Theodosius's Spherics, and the trigonometry of sines, tangents and secants.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Opera Mathematica, Tomus Primus (Euclid, Theodosius, trigonometry)\",\"alternateName\":[\"Mathematical Works, Volume I\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\"},\"datePublished\":\"1611\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Christoph_Clavius_Opera_Mathematica_Tomus_Primus.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Mathematical Works, Volume I\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/christoph-clavius/#person\",\"name\":\"Christoph Clavius\",\"url\":\"https://arsastronomica.com/authors/christoph-clavius/\",\"alternateName\":[\"Christopher Clavius\"]},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10496544\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Christoph Clavius\",\"item\":\"https://arsastronomica.com/authors/christoph-clavius/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Opera Mathematica, Tomus Primus (Euclid, Theodosius, trigonometry)\",\"item\":\"https://arsastronomica.com/works/christoph-clavius-opera-mathematica-tomus-primus/\"}]}]}"
 ---
 

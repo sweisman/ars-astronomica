@@ -32,6 +32,19 @@ more_by_author:
   - title: "Astronomia Reformata"
     url: "/works/giovanni-battista-riccioli-astronomia-reformata/"
     date: "1665"
+citation_meta:
+  - name: "citation_title"
+    content: "Almagestum Novum, Tomus Primus, Pars Prior"
+  - name: "citation_author"
+    content: "Giovanni Battista Riccioli"
+  - name: "citation_publication_date"
+    content: "1651"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Almagestum_Novum_Tomus_Primus_Pars_Prior.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/#book\",\"name\":\"Almagestum Novum, Tomus Primus, Pars Prior\",\"url\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/\",\"inLanguage\":\"en\",\"description\":\"The Jesuit encyclopedia of astronomy: the sphere, Sun, Moon, eclipses, stars and planets, with the map whose crater names astronomers still use.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Almagestum Novum, Tomus Primus, Pars Prior\",\"alternateName\":[\"The New Almagest, Volume I, Part 1\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/#person\"},\"datePublished\":\"1651\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Almagestum_Novum_Tomus_Primus_Pars_Prior.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"The New Almagest, Volume I, Part 1\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/#person\",\"name\":\"Giovanni Battista Riccioli\",\"url\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/\"},\"isBasedOn\":\"https://www.e-rara.ch/zut/content/titleinfo/140180\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Giovanni Battista Riccioli\",\"item\":\"https://arsastronomica.com/authors/giovanni-battista-riccioli/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Almagestum Novum, Tomus Primus, Pars Prior\",\"item\":\"https://arsastronomica.com/works/giovanni-battista-riccioli-almagestum-novum-tomus-primus-pars-prior/\"}]}]}"
 ---
 

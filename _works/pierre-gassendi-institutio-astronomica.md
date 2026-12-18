@@ -27,6 +27,19 @@ more_by_author:
   - title: "Tychonis Brahei Vita"
     url: "/works/pierre-gassendi-tychonis-brahei-vita/"
     date: "1654"
+citation_meta:
+  - name: "citation_title"
+    content: "Institutio Astronomica"
+  - name: "citation_author"
+    content: "Pierre Gassendi"
+  - name: "citation_publication_date"
+    content: "1647"
+  - name: "citation_publisher"
+    content: "Ars Astronomica"
+  - name: "citation_language"
+    content: "en"
+  - name: "citation_pdf_url"
+    content: "https://books.arsastronomica.com/Pierre_Gassendi_Institutio_Astronomica.pdf"
 jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"@id\":\"https://arsastronomica.com/works/pierre-gassendi-institutio-astronomica/#book\",\"name\":\"Institutio Astronomica\",\"url\":\"https://arsastronomica.com/works/pierre-gassendi-institutio-astronomica/\",\"inLanguage\":\"en\",\"description\":\"The standard astronomy textbook of its generation, setting the Ptolemaic, Copernican and Tychonic systems side by side.\",\"translator\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/about/#translator\",\"name\":\"Scott Weisman\",\"url\":\"https://arsastronomica.com/about/#the-translator\",\"sameAs\":[\"https://github.com/sweisman\"]},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Ars Astronomica\",\"url\":\"https://arsastronomica.com/\"},\"isAccessibleForFree\":true,\"license\":\"https://creativecommons.org/licenses/by-nc-nd/4.0/\",\"translationOfWork\":{\"@type\":\"Book\",\"name\":\"Institutio Astronomica\",\"alternateName\":[\"Astronomical Instruction\"],\"author\":{\"@id\":\"https://arsastronomica.com/authors/pierre-gassendi/#person\"},\"datePublished\":\"1647\"},\"encoding\":{\"@type\":\"MediaObject\",\"contentUrl\":\"https://books.arsastronomica.com/Pierre_Gassendi_Institutio_Astronomica.pdf\",\"encodingFormat\":\"application/pdf\"},\"alternateName\":[\"Astronomical Instruction\"],\"author\":{\"@type\":\"Person\",\"@id\":\"https://arsastronomica.com/authors/pierre-gassendi/#person\",\"name\":\"Pierre Gassendi\",\"url\":\"https://arsastronomica.com/authors/pierre-gassendi/\"},\"isBasedOn\":\"https://www.digitale-sammlungen.de/en/view/bsb10049361\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Pierre Gassendi\",\"item\":\"https://arsastronomica.com/authors/pierre-gassendi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Institutio Astronomica\",\"item\":\"https://arsastronomica.com/works/pierre-gassendi-institutio-astronomica/\"}]}]}"
 ---
 

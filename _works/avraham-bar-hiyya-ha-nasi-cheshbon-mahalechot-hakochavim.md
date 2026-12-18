@@ -65,6 +65,28 @@ Arabs, converts between Anno Mundi and Hijra years in both directions, finds the
 weekday on which a Hijra year begins, computes planetary motions from Hijra
 years, and gives the root of the reckoning of the Greeks and Romans by the Sun.
 
+## Contents
+
+After a short preface, bar Ḥiyya lists all twenty gates. The third finds the
+declination of every degree of the zodiac; the fourth and fifth give the
+ascensions of the signs at the equator and through the first to the seventh
+climate, with the arcs of day and night; the sixth derives a place's latitude
+from the length of its longest day. The seventh treats the shadows of the
+upright and the reclining gnomon and finds the hour from the Sun's altitude. The
+ninth converts between the variable days of the world and the equal days of
+astronomy. The tenth computes the courses of the Sun, the Moon, the planets and
+the Dragon's head and tail, and the eleventh the latitudes of the Moon and the
+five planets. The twelfth through fourteenth treat the lunar eclipse, the Moon's
+parallax and the solar eclipse; the fifteenth, the first sighting of the new
+moon on the western horizon; the sixteenth, the planets' emergence from and
+disappearance into the Sun's light. The seventeenth gives the motion of the
+fixed stars and of the planets' apogees and nodes, naming the fixed stars of the
+first and second magnitude; the eighteenth, the rising sign and mid-heaven from
+the hour, and the division of the sky into twelve houses; the nineteenth, the
+Sun's return to its place at the head of the year, the *tekufah*; and the
+twentieth, the rays the planets cast at a third, a sixth or a quarter of the
+circle.
+
 ## Why it matters
 
 Bar Ḥiyya stands at the head of the Hebrew tradition of computational astronomy

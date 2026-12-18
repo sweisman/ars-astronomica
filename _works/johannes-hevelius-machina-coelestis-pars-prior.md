@@ -49,6 +49,26 @@ instrument he used: sextants, quadrants, octants and the great azimuthal
 quadrant, with their construction, division and use. He printed it at his own
 press, with engravings after his own drawings and those of Andreas Stech.
 
+## Contents
+
+After the preface to the reader, the *Organographia* runs to twenty-four
+chapters. The first surveys astronomical instruments of the ancients and the
+moderns. Chapters II to XIII take Hevelius's instruments one by one: the brass
+quadrant, the brass and steel sextants, the wooden horizontal quadrant, the
+great wooden sextant and octant, the smaller brass quadrants, the great
+azimuthal quadrant, the great revolving horizontal bronze quadrant, the great
+brass sextant, the very large brass octant and the portable sextant. Chapters
+XIV and XV treat the sights, or pinnules, and the division of the scales, the
+heart of the case for open sights. Chapter XVI describes instruments for finding
+the meridian line and the declination of the magnet, and XVII clocks, with the
+pendulum timing he used from the 1640s and Galileo's observation that its swings
+keep equal time. Chapter XVIII is a helioscope for eclipses and sunspots.
+Chapters XIX to XXIII turn to telescopes: their mounting and pointing, a
+sixty-foot tube and his largest, of about 150 feet, a special
+observatory for such long telescopes, and the grinding of conic lenses. Chapter
+XXIV describes the Stellaeburgum, his rooftop observatory, and other
+observatories. An index of subjects closes the volume.
+
 ## Why it matters
 
 Its defence of open, naked-eye sights over telescopic ones led directly to

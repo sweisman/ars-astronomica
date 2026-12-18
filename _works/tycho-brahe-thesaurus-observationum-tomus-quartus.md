@@ -62,6 +62,24 @@ him from Hven into exile: among it are the observations made at Wandsbek, near
 Hamburg, and the observations of seven comets. Each year is set out as the
 logbooks kept it, with the Sun, Moon and planets in turn.
 
+## Contents
+
+The year 1596, the last full year on Hven, has an appendix giving the catalogue
+of fixed stars for the completed year 1595. In 1597 the record moves to
+Wandsbek. The year 1598 holds the great solar eclipse of February, observed at
+Uraniborg, a lunar eclipse of the same month observed at Alkmaar in Holland
+and the lunar eclipse of 6 August seen at Wandsbek. The observations of 1599
+were made at Wittenberg, where the pole stands at 51° 52½′, and afterwards at
+Prague, with an examination of the latitude of Benátky; those of 1600 include
+the solar eclipse of 30 June (10 July, New Style) seen from the castle at
+Benátky, and 1601 was observed at Prague. Each year from 1597 carries an
+appendix of observations of the planets, chiefly the three superior ones, made
+by David Fabricius, and the appendices to 1600 add the observations Kepler sent
+from Styria at the beginning of August 1600. The last part gathers the
+observations of seven comets: those of 1577, first seen on Hven on 13 November,
+1580, 1582, 1585, 1590, 1593 and 1596, with methods for obtaining a comet's
+parallax and notes on the comet of 1580.
+
 ## Why it matters
 
 The published books of Tycho Brahe give his conclusions. The logbooks give the

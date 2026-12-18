@@ -55,6 +55,32 @@ horizon, with the distances between them worked out and methods given for
 constructing them. What follows is the working apparatus of positional
 astronomy, presented in Hebrew for readers who had no access to it in Latin.
 
+## Contents
+
+The first gate sets out the four elements and the nine spheres, and records
+Gans putting a difficulty about the spheres' motions to Johannes Kepler and
+citing Tycho Brahe's view that the star moves rather than its sphere. The second
+builds the globe and an observing instrument, with Gans's own method for
+finding the height of the pole in any place. The third measures the earth in
+parasangs and describes the seven climates, the three parts of the old world,
+the discovery of the New World under Christopher Columbus, Magellan's voyage of
+1519, and the longitudes and latitudes of cities, with Prague as the worked
+example. The fourth explains the units of time: why the day has twenty-four
+hours and the week seven days, and equal and seasonal hours. The fifth treats
+the zodiac's breadth and the ascensions of the signs; the sixth, the Sun's
+declination, its 182 circles, the length of the day in every place, and
+the question of where the day begins; the seventh, the solar year and the Sun's
+four motions; the eighth, the Moon's spheres, its epicycle and the molad, with
+Copernicus's figures for the Moon's distance; the ninth, eclipses, and why a
+solar eclipse is total in one place and partial in another; the tenth, the five
+planets, their periods and their hiding beneath the Sun's rays. The eleventh
+teaches the quadrant, which Gans names *anach* after the plumb-line of Amos
+7:7, for the altitudes of pole, Sun and stars, the Sun's place, sunrise and
+sunset, and surveying. The twelfth, a supplementary gate, gathers comets and
+their tails, the portents of eclipses, whether the astrologers' predictions are
+true, the dominion of the signs over nations and whether Israel stands under
+it, and the Moon's twenty-eight "camps," the lunar mansions.
+
 ## Why it matters
 
 Gans is the point of contact between two worlds that are usually described as

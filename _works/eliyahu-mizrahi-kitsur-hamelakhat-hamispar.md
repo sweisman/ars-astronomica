@@ -49,6 +49,21 @@ whether the computation is right. That instinct runs through the Hebrew
 mathematical tradition in this corpus, from bar Ḥiyya's gate on testing a molad
 onward.
 
+## Contents
+
+The book has three parts. The first opens by placing arithmetic among the four
+mathematical sciences, before geometry, and teaches the figures 1 to 9 and the
+zero, the numerals "of all peoples" in the West and most of the East, beside
+their Hebrew letters. It then takes whole numbers through addition,
+multiplication, subtraction and division, addition checked by casting out
+nines, and ordinary fractions through their kinds, their reduction and the same four
+operations. The second part repeats the operations for the sexagesimal
+fractions of the astronomers, the firsts, seconds, thirds and fourths in which
+the tables are written, with chapters on their subtraction and division. The
+third part extracts roots: square roots of whole numbers, of numbers without an
+exact root, of fractions and mixed numbers, then cube roots of whole and
+fractional numbers.
+
 ## Why it matters
 
 Mizrahi wrote from Constantinople at the head of Ottoman Jewry, and this book

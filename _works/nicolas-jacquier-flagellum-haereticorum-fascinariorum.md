@@ -42,6 +42,29 @@ canon law: how demons delude the senses and assume bodies, what offerings they
 demand of their devotees, how far their power over men and the elements extends,
 and why God permits it. He draws too on depositions he had heard himself.
 
+## Contents
+
+A preface sets out the objections of those who would excuse the *fascinarii*:
+that they are deluded in sleep like the women who rode with Diana and
+Herodias, that demons have no such power, that a good God would not permit it,
+and that demons could counterfeit the faithful at the gatherings. Twenty-eight
+chapters answer them. The first six define illusion and show how demons deceive
+sleepers by inner phantasms and appear to the outer senses in assumed bodies
+that are not alive. The seventh and ninth distinguish the modern sect from the
+illusion described in the *Canon Episcopi* and warn against reading that canon
+carelessly; between them the eighth names the three offerings demons demand,
+beginning with the profanation of sacred things. Chapters ten to seventeen
+measure the demons' power: tempting to sin, causing sickness, wasting and death
+from within and from without, working with or without their *malefici*, and
+acting on the elements, with a chapter on how providence protects people from
+them. Chapters eighteen to twenty-five explain why God permits it, for testing,
+correction, the saving of souls, punishment and the instruction of the
+faithful, and never without his special leave for each act. The last three are
+procedural: an accused man is not to be believed when he says a demon
+counterfeited him, convicted *fascinarii* are not to be readmitted like other
+penitent heretics, and even if their gatherings were dreams they would not be
+excused from heresy.
+
 ## Why it matters
 
 First printed in 1581, more than a century after it was written, the *Flagellum*

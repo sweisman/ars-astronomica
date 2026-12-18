@@ -36,7 +36,7 @@ tell time, determine latitude, locate the stars, and cast astrological judgments
 
 ## What is in this book
 
-The work runs to some thirty-four gates, and reads as a graded course in what
+The work runs to thirty-six gates, and reads as a graded course in what
 one instrument can be made to do. The first names the parts of the astrolabe and
 the markings upon it. The next gates take the altitude of the sun by day and the
 stars by night, find the sun's true place from the rete, and locate the point
@@ -55,6 +55,25 @@ of the great fixed stars supplies the coordinates and Arabic-derived names neede
 to set the instrument, followed by gates on where a star will rise and set. The
 book ends on a practical note that has nothing to do with the heavens: measuring
 the height of a tower or tree, and the depth of a thing below you.
+
+## Contents
+
+The introduction lists thirty-six gates. After the parts of the astrolabe, the
+altitudes of Sun and stars, the Sun's true place and the six gates on hours,
+the instrument is turned to the altitude and declination of any degree or star,
+whether a degree rises by day or by night, the rising, setting and mid-heaven
+degrees, and the ascensions of the signs at the equator and in the reader's own
+land. Gates nineteen to twenty-two find the two twilights, the shadows and the
+altitude from a shadow, and the latitude of any city. Gates twenty-three to
+twenty-eight find the places of the Moon and the five planets, whether a planet
+is retrograde or direct, the Moon's disappearance and first visibility, the lunar
+mansion, the twelve astrological houses and the aspects of the seven planets;
+gates twenty-nine to thirty-two give the great stars of the zodiac and where
+each rises and sets. The measuring gates also find the depth of a well and the
+width of a river, and the last two adapt every operation to a plate made for
+another latitude and to an incomplete instrument that lacks an altitude circle
+for every degree, interpolating between those it has. The
+volume closes with two horoscope figures, one of them with the planets entered.
 
 ## Why it matters
 

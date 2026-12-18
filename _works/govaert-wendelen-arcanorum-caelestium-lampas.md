@@ -47,6 +47,25 @@ apsides; and that the Moon triples the year's turns at the apsis of the Sun.
 Each light is followed by a brief explanation. The tract is dedicated to the
 humanist Erycius Puteanus and carries a letter from Puteanus to the reader.
 
+## Contents
+
+The dedicatory letter, dated at Brussels on 1 May 1643, tells how the first
+claim was framed in a hexameter thirty years earlier and confirmed from 1628
+against every eclipse Wendelen had, quotes Kepler's despair over the equation of
+days in the *Rudolphine Tables*, names Gassendi, Mersenne, Kircher and
+Phocylides Holwarda among the learned it is meant for, and explains the name
+*Luminarcanus* from his two homelands, Luminium and Herca. Puteanus's preface
+sets out the four veiled lines and the four revealed, letter counts and all.
+The first light rejects the equation of natural days, resting on more than 45
+eclipses observed since 1600; the second makes the Moon's prosthaphaereses
+equal at equal distances from apogee and perigee, 3° 32′ at 45° and at 135° of
+anomaly alike; the third sets the speeds of the apsides in the ratio of the
+sixth roots of their eccentricities, giving the years each planet's aphelion
+takes to advance a degree; the fourth compares the apsides of the Sun and Moon
+by the cube of the year's lunar months, putting the advance of the solar
+apsis at 20,864 years. An approbation from Leuven, dated 27 April 1643, closes
+the tract.
+
 ## Why it matters
 
 The *Lampas* records the priority claims Wendelen staked out while preparing his

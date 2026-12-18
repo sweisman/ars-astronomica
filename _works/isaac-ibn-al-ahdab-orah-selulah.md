@@ -50,6 +50,23 @@ many; a well-made table paves the way, so that the same result is reached by
 lookup and interpolation. What the book offers is not new astronomy but a
 smoothed road through it.
 
+## Contents
+
+In the preface, ibn al-Aḥdab says he made the tables at a friend's request,
+relying on the tables of al-Battānī and fitting his own to the tables used in
+Toledo. Nine gates of canons follow. The first names what
+every user must know: the ranks of the sexagesimal numbers, how to add and
+subtract them, and how to read the tables. The second sets the tables on the
+meridian of the West, with each day running from noon to noon. The third to
+sixth find the mean and the true conjunctions and oppositions of Sun and Moon,
+their days and hours, and whether they fall by day or by night; the seventh
+gives the lunar eclipse, how much of the Moon's diameter is darkened and how
+long the half-eclipse lasts; the eighth the solar eclipse, with a table for the
+parallax; and the ninth the Moon's latitude. The tables that follow include the
+table of cycles, the arguments of the Sun and Moon and of their latitudes, the
+parallax table, a table of the solar eclipse and a planetary-hours table, with a
+canon on choosing actions by the Moon's position copied among them.
+
 ## Why it matters
 
 Conjunctions and oppositions are what the Hebrew calendar turns on — the molad

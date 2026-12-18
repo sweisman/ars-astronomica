@@ -46,6 +46,22 @@ derived from those tables. What the manuscript delivers is a complete first
 part, not a complete book — the later parts were to be tabular and drawn from an
 earlier astronomer rather than computed afresh.
 
+## Contents
+
+The first part, the gate of premises, runs to eighteen chapters, each opened by
+a rubric in gold. The first shows that the earth is round like a ball, "not
+flat, nor square," and the second counts the spheres that surround it. The next
+chapters describe the ninth sphere, the starless diurnal sphere, the equinoctial
+line and the latitudes of cities, and the length of days and nights in the seven
+climates. The sixth to eighth take up the sphere of the signs, the twelve signs
+and the Sun's circuit through them in 365¼ days. The ninth introduces the seven
+planetary spheres, *Shatzam Chanakal*, and the tenth the small spheres, the
+epicycle set in the wall of the eccentric. Later chapters give the motion of
+each sphere and its measure, the mean and true courses, the correction of the
+true motion of the Sun and planets, and the mean and true molad. The seventeenth
+chapter explains the eclipse of the Moon at the Dragon's head and tail, and the
+eighteenth the eclipse of the Sun.
+
 ## Why it matters
 
 The division between kabbalist and astronomer is one the period did not

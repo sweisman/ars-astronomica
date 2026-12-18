@@ -44,6 +44,26 @@ The book brings together three of Bozzano's monographs:
 Each monograph sets its cases out in categories of increasing complexity. Bozzano
 comments on each case and draws his conclusions at the end.
 
+## Contents
+
+The study of deathbed apparitions arranges its cases in six categories:
+phantoms seen by the dying alone of people they knew to be dead; phantoms seen
+by the dying alone of people whose death they did not know of; the same phantom
+seen by the dying and those around them together; apparitions matched by
+announcements or confirmations obtained through mediums; phantoms seen only by
+the people at the bedside; and apparitions seen in the house where the body
+lies shortly after a death. Among them is the deathbed of the poet Horace
+Traubel, Walt Whitman's friend and biographer, from the *Journal of the
+American S. P. R.* The monograph on telekinesis opens with an undertaker's
+letter to *Light* on clocks that stop and portraits that fall at a death, and
+gives its cases, the first from the memoirs of Alexandre Dumas, with
+others acting on a clock's pendulum, a bell and a piano, the last two from
+Camille Flammarion's *Autour de la mort* and *L'Inconnu*. *Transcendental Music* has
+six categories: music through mediums, music produced telepathically, music in
+hauntings, music heard apart from any death, music at the deathbed, and music
+heard after a death, the last case being the letter of a German writer about
+his house after the death of his son in 1831.
+
 ## Why it matters
 
 Bozzano states his method plainly. He grants that many of these experiences can

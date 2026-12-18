@@ -46,6 +46,30 @@ Book II turns to practice, with a specimen ship's journal and the correction of 
 reckoned course by observed latitude. Two sets of tables for working these problems
 close the volume. A long learned preface surveys seafaring from antiquity.
 
+## Contents
+
+The book is dedicated to the States of Holland and West Friesland, and an
+address to the reader precedes the text. Book I defines histiodromice as the study of the line a ship traces by the magnetic
+needle; takes the meridian as the needle's true position and corrects its
+deviation; divides courses into circular ones, due north and south along a
+great circle or due east and west along the equator or a parallel, and
+loxodromic ones; gives fifteen sea miles to a degree of longitude on the
+equator and more in the parallels, with the rules by secants for converting
+miles into minutes of longitude; and then defines the loxodrome as a spiral
+that cuts every meridian at the same angle and never reaches the pole. It
+treats the loxodrome as the base of a small right-angled triangle whose legs
+are the change of latitude and the "mecodynamic" leg that carries the change of
+longitude, and solves every combination of length, inclination, change of
+latitude and change of longitude, with a worked voyage from the island of Saint
+Thomas on the equator toward the Río de la Plata. Book II, in fifteen
+propositions, sets the seven principal rhumbs in each quadrant between meridian
+and parallel, shows how to use the ready-reckoning tables, lays out a specimen
+nautical journal of a summer voyage to Faial in the Azores and on to Cape
+Finisterre, distinguishes simple from compound courses, and corrects a reckoned
+course by the observed latitude for each case. The *Canonical Tables of the
+Parallels* and the *Loxodromic Canons* follow, and the volume closes with
+Claudian's poem on the magnet.
+
 ## About this edition
 
 Snellius's

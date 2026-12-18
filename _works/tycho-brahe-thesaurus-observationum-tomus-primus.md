@@ -68,6 +68,27 @@ distances and meridian altitudes of the fixed stars, and right ascensions worked
 out by triangulation from the planets. The instruments used are often named
 alongside the readings.
 
+## Contents
+
+The observations are arranged by year. The years 1563 to 1565 were made at
+Leipzig, opening on 17 and 18 August 1563 with Mars in Taurus and the close
+approach of Jupiter and Saturn; 1568 is observed on the horizon of Rostock, and
+1570 at Augsburg, where Tycho and Paul Hainzel built a great quadrant of
+fourteen cubits at Göggingen, with Saturn's opposition of 31 March. Shorter
+records follow for 1573, with the lunar eclipse of 8 December, and for 1574 and
+1576, and fuller ones for 1577 to 1580, with the lunar eclipse of 15 September
+1578 and the solar eclipse of 25 February 1579. From 1581, observed "in the new
+house of Urania", the volume grows heavy: meridian altitudes of the Sun, the
+planets against the fixed stars, the lunar eclipses of 19 January and 15 July
+1581, and stellar distances and meridian altitudes taken with sextants, the
+radius and the armillary instruments. The year 1582 carries two
+appendices, on the opposition of Mars in 1582 and an investigation of the right
+ascensions of certain stars from the distances of Venus from the Sun; 1583 an
+appendix on the distance of Mars from the Earth according to Copernicus; and
+1584, with the solar eclipse of 30 April and the lunar eclipse of 7–8 November,
+the observations Elias Olai made in Germany, at Frauenburg, where Copernicus
+had observed. The year 1585 closes the volume.
+
 ## Why it matters
 
 The published books of Tycho Brahe give his conclusions. The logbooks give the

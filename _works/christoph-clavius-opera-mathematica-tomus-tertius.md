@@ -67,6 +67,37 @@ The second part, the *Astrolabium*, is a comprehensive treatise on the
 construction and use of the astrolabe, with its projection geometry and tables.
 Both parts are richly illustrated with woodcut diagrams.
 
+## Contents
+
+The commentary follows Sacrobosco's four chapters. Chapter I holds the definitions and division of the sphere, the elements, the
+number, order and motions of the heavens, with trepidation and the fourfold
+motion of the eighth sphere, the heaven's spherical shape, whether earth and
+water make a single globe, and the Earth as centre of the world; then a
+catalogue of the fixed stars by constellation, 1022 in all, the size of the
+stars, the Earth's immobility, the various estimates of its circumference, the
+distances and thicknesses of the heavens, and a digression on Archimedes'
+number of the sand. Chapter II takes the circles of the sphere: the equinoctial,
+the zodiac, the colures with a table of the ecliptic's declinations, the
+meridian with the distance between two cities, the horizon, the four lesser
+circles, the Milky Way and the five zones. Chapter III covers the rising and
+setting of the signs, right and oblique ascensions with their tables, natural
+and artificial days, a geometric digression on twilight citing Pedro Nunes, the
+length of day and night across the Earth, and the climes of the ancients and of
+the moderns. Chapter IV treats the planets' circles, stations and
+retrogradations and the eclipses of the Moon and Sun, with diagrams of the
+theorics of the orbs and a glossary of terms, followed by a long subject index.
+
+The *Astrolabium* opens with a survey of the circles of the primum mobile.
+Its Book I gathers fifty-three lemmas, geometrical, spherical and conic, among
+them two propositions of Apollonius of Perga, together with the calculus of
+right and oblique spherical and plane triangles. Book II projects every circle
+of the primum mobile onto the plane of the astrolabe and divides each into its
+degrees. Book III gives canons for using the astrolabe by compass and ruler
+alone, with the analemma and sines, and ends with nine questions worked again
+by spherical triangles, beginning with the declination of a point of the
+ecliptic or of a star. Indexes of the lemmas, propositions and canons close the
+volume.
+
 ## Why it matters
 
 Sacrobosco's *Sphere* was the book through which most of educated Europe first

@@ -47,6 +47,23 @@ in red and gold, diagonal panel sub-headers repeated across each panel,
 header-letter rows in gold and red. These tables were made to be consulted
 quickly, and the colour is navigational rather than decorative.
 
+## Contents
+
+The canon opens on the difference between the mean conjunction (*molad*) and
+the true syzygy, then announces each wing in red: the first for the
+conjunctions and syzygies by years and months; the second for finding the
+moment of the true conjunction and the opposition; the third for the true
+places and the visibility of the new moon; the fourth for the eclipse of the
+Moon, its magnitude and its times, from the Moon's entry into the shadow to the
+middle of the eclipse; the fifth for the visible conjunction, the moment of the
+middle of an eclipse of the Sun before or after noon; and the sixth for the
+solar eclipse's magnitude and the time of its half. A rhymed colophon closes the
+canon, "that no month of the Moon pass." The tables follow: the first wing's
+mean motions for the conjunction and for Sun, Moon and node, the long run of
+lunar *ḥeq* tables of the second wing, marked "completed" where it ends, then
+the corrected lunar tables of the later wings, and a closing canon on the last
+leaves, its opening lines abraded.
+
 ## Why it matters
 
 *Shesh Kenafayim* was a working tool, and its diffusion shows it: it survives in

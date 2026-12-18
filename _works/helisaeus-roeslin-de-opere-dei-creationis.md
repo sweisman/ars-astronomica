@@ -49,6 +49,28 @@ the Earth, and the other five planets circle the Sun. He says he had already set
 down when Tycho's book on the comet of 1577 reached him. In the original each system
 is shown in a full-page diagram.
 
+## Contents
+
+The book is dedicated to Ernest of Bavaria, Archbishop of Cologne, and carries
+verses to the author by the jurist Pandulphus Lemius among others. Its 124
+theses begin with what the world is and how it divides into simple and
+composite bodies; the elements and the principles (mercury, sulphur and salt,
+answering to spirit, soul and body); fire as the heaven; and the Pythagorean
+seal of the world. Theses 24 to 56, the ones the appendix explains, are the
+astronomy: comets and the stars of the second rank, the universal spheres and
+why there are no more of them, the *primum mobile*, the motions of the planets
+and the accidental motions of the fixed stars, and trepidation. The next take
+up the particular orbs, where Tycho is set against Michael Mästlin, the new star
+and the motion of comets, and the uppermost air, then turn to chemistry: native
+and accidental heat, tincture, phlegm and the *caput mortuum*, the fourth
+essence, and a "Mosaic philosophy" of the trinity of the elements. The last
+third is man as microcosm: the vegetative, vital and rational faculties, the
+three spirits, blood, humours and seed; diseases elemental, ethereal and
+astrological after Hippocrates, Galen, Fernel and Paracelsus, with the doctrine
+of directions and the critical days; the five kinds of being, the demonic among
+them; and the grades of the knowledge of God, the immortality of the soul and
+the resurrection of the body.
+
 ## Why it matters
 
 The book appeared in 1597, at the height of the quarrel between Tycho and Ursus over

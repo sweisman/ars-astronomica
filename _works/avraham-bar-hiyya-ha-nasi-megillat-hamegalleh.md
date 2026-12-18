@@ -46,6 +46,24 @@ resurrection. It then reads Israel's history twice: once through the biblical
 text, and once through the cycles of the planetary conjunctions, which it calls
 astrological history.
 
+## Contents
+
+Guttmann's introduction covers the book's names and date, its sources, the
+Jewish and Christian writers who cite it, the manuscripts, and the Latin
+translation of its fifth part. Bar Ḥiyya then divides the scroll into five
+*sha'arim* (gates). The first argues from philosophy, through matter, form and
+privation and the definition of time, that the world which had a beginning will
+have an end. The second measures the days of the world and the number of the End
+from the Torah, and the third gives proofs of the resurrection of the dead from
+reason and Scripture, with its time. The fourth derives the End and the
+resurrection from the Book of Daniel and the rest of the Holy Writings. The fifth
+turns to "those who gaze at the stars": the conjunctions of Saturn and Jupiter,
+which recur every twenty years and move through the four triplicities of the
+signs; the great conjunction of the year 2365 of the creation, which testifies to
+the kingdom of Israel; the kingdoms of Persia, Ishmael (the Umayyads and the
+Abbasids) and Edom; and the passage of the conjunctions into the triplicity of
+air in the year 4986.
+
 ## About this edition
 
 This translation follows the first critical edition, prepared from the

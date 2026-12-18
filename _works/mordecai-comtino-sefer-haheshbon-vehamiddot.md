@@ -46,6 +46,24 @@ altitude and the segments of the base, then the measurement of quadrilaterals
 and onward. The text is accompanied by labeled construction diagrams, and the
 prose is written to be followed with the figure in view.
 
+## Contents
+
+Comtino's preface explains why he wrote: dealings between people should rest on
+equality, and partners who cannot divide a price by their shares, or surveyors
+who cannot measure land, do one another wrong without meaning to. He puts
+arithmetic first because, as Nicomachus says, it is prior by nature to the
+other sciences. The first book's parts treat addition and subtraction,
+multiplication, division, and the comparison of numbers, with a part on
+fractions after them; among the worked examples are sums of the numbers up to a
+given number found by adding a square to its root and halving. The second book
+measures plane figures (triangles, the square and the rhombus, the circle, whose
+circumference stands to its diameter as 22 to 7, and many-angled figures such as
+the pentagon and hexagon), then divides them, beginning with cutting a triangle
+into two equal parts. Its part on solids defines the pointed bodies and the
+*kadur*, the sphere, after Euclid's eleventh book, and gives rules with worked
+figures for the volume of the sphere, of the cylinder (*kalindro*, from the
+Greek) and of the pointed column, the cone.
+
 ## Why it matters
 
 Comtino taught Karaite as well as Rabbanite students, which is unusual enough to

@@ -40,7 +40,7 @@ planetary positions geometrically.
 The treatise divides cleanly in two, and the division is the point. The first part
 concerns the craft of making the instrument, proceeding by gates through the
 work of construction. The second is a separate treatise on its use, opening with
-definitions of the instrument's parts and continuing through seven gates of
+definitions of the instrument's parts and continuing through sixteen gates of
 operation. A standalone ruled astronomical table follows at the end of the
 witness, its argument column headed *mispar kelali*.
 
@@ -50,6 +50,26 @@ and every step invites error. An equatorium replaces that chain with a physical
 model: set the instrument for the date, and read the position off directly. It trades
 arithmetical labour for geometrical construction, which is why the treatise has to
 teach both making and using.
+
+## Contents
+
+After a short verse on the instrument's name, ibn al-Aḥdab explains why he
+built it: the tables for correcting the seven planets are laborious and
+inexact, and earlier instruments, the astrolabe among them, were cumbersome.
+The first treatise has four gates: the oblong plate called the mother of the
+instrument, with its line of length and the circles of the epicyclic sphere;
+the revolving rete, pierced with the centres of Venus, Jupiter, Mars, Mercury
+and the other planets at distances following Ptolemy; the large bar and the
+small bar called the line of straightness; and the tables of mean motion,
+twelve for years and twelve for days, written on the instrument's empty faces.
+The treatise on use names the parts, sets the radices at noon before the first
+of March in the year 5156 of Creation (1396), and shows how to find a planet's
+mean motion and anomaly, count the days of the year, and adjust for a place's
+longitude. Its later gates find the true places of Saturn, Jupiter, Mars and
+Venus, then of Mercury, the Moon and the Sun, compare the result with the
+astrolabe, and tell whether a planet is direct, retrograde or stationary and how
+many days remain until it turns. The witness ends with tables of the planets'
+motions over days.
 
 ## Why it matters
 

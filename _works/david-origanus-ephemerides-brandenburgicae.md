@@ -48,6 +48,28 @@ earth. The second part, *On Motions*, treats the stars, the orbs and the aspects
 the motion of the heavens, and how to compute a planet's true position for any
 time and place. The ephemerides themselves follow, with their supporting tables.
 
+## Contents
+
+Part One, *On Time*, has six chapters: epochs; years, months and days; the
+common notes of the old and new year; the feasts and the lesser and greater
+intervals; the length of days and the reduction of common time to astronomical;
+and the equation of time with the reduction of the ephemerides to other places.
+Part Two, *On Motions*, has fifteen: the stars, orbs, circles and aspects; the
+motion of the heaven; the true motion of the planets in longitude and in
+latitude; the longitudes, latitudes, declinations and right ascensions of the
+fixed stars; rising amplitudes and oblique ascensions, tabulated for the
+latitude of 52° 20′; the rising and setting of stars; syzygies, apogees and
+perigees; and eclipses; then, for the astrologer, erecting a figure of the
+heavens, the balance of Hermes, the animodar, the rectification of a nativity
+and directions. Part Three, *On the Effects of the Stars*, is a full manual of
+astrology in four members: the powers of the planets, fixed stars, signs and
+houses; general prediction of kingdoms and cities, eclipses, lunations, the
+weather and winds, harvests, plague, wars, fires, earthquakes, floods, comets
+and elections; the nativity in twenty-five chapters, from the hyleg and
+alcocoden through temperament, twins, character, riches, kin, marriage,
+religion, dreams, profession and honours to violent and natural death; and
+special judgement by directions, annual profections, revolutions and transits.
+
 ## Why it matters
 
 Ephemerides were the working tools of early modern astronomy, used by

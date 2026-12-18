@@ -51,6 +51,38 @@ This is Aristotelian biology carried into Hebrew — the questions a thirteenth-
 century natural philosopher thought a complete account of living things had to
 answer.
 
+## Contents
+
+The Parma copy holds the scientific half of the encyclopedia. After the treatises
+on the parts and generation of animals come the *Book of the Soul*, on the
+nutritive, sensitive, imaginative, rational and motive faculties and on sight and
+colour; the *Book of the Sensed and the Sensing*, after Aristotle's short works on
+sense, memory and recollection, sleep and dreams, and the length of life; and
+the *Book of Divine Wisdom*, on Aristotle's *Metaphysics*, with
+a glossary of philosophical terms, a treatise on the One and the eleventh treatise
+on Book Lambda, closing with chapters that read "and behold, it was very good"
+and verses of Psalms and Proverbs in the light of the sciences. The second part,
+headed with Proverbs 1:2, epitomizes Euclid's *Elements*: the plane geometry of
+Books I to VI and the solid geometry of Books XI to XIII, followed by the
+author's reply, written at eighteen, to the philosopher of the Emperor Frederick
+II on how to inscribe the five regular solids in a sphere and a sphere in each.
+
+The astronomy paraphrases Ptolemy's *Almagest* treatise by treatise: that the
+earth is at the centre, is as a point against the fixed stars and does not move;
+the measure of the parts of the degree; the inhabited earth and the rising-times
+of the signs; the length of the year and the motion of the Sun; the Moon, the
+ringed instrument (the armillary) and the lunar parallax; conjunctions and
+eclipses; the fixed stars and the solid globe; and the planets with their
+stations and retrogradations. Then comes al-Biṭrūjī's homocentric rival, the
+*Miklal Yofi*, with a treatise on the sphere of each of Saturn, Jupiter, Mars,
+Venus, the Sun, Mercury and the Moon. The last part is Ptolemy's *Tetrabiblos*,
+the "judgments of the stars": premises on divine decree, free will and astral
+influence, the natures of the signs and planets and the Egyptian and Ptolemaic
+tables of terms, the astrology of nations, regions and eclipses, and the
+nativity, from parents and siblings, the *hyleg* and length of life through
+profession, marriage, children, friends and enemies and journeys to the ages of
+man. A short gate on the meaning of the Hebrew letters ends the volume.
+
 ## Why it matters
 
 Judah ha-Kohen belongs to the moment when Hebrew was becoming a language

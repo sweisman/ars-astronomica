@@ -42,6 +42,33 @@ constellations, divination by *pythones* and necromancers, herbs gathered with
 formulas, and saints' days observed for the wrong reasons. Each practice is
 stated as a question and answered from Aquinas, Gerson and the *Decretum*.
 
+## Contents
+
+The treatise runs as a chain of headed propositions. It first defines
+superstition as the vice opposed to religion and lays down a general rule:
+any observance whose effect is expected from something other than natural
+reason, a divine miracle or the divine will is to be condemned and suspected
+of a pact with demons, as the Paris theologians determined. It then takes up
+the practices of Saint John the Baptist's day and of Saints Peter and Paul,
+holds that the women commonly called *broxae* are carried to their night
+meetings only in mind and fantasy, and explains that the bells rung on Saint
+Agatha's night are not meant to ward them off. Against the "Egyptian days",
+the days of Saint Vincent and of the conversion of Saint Paul, and other days
+held unlucky, it argues from astrology and theology that the stars impose no
+necessity on free will, that every day is good, and that barren harvests, the
+death of livestock and victory in battle come from God and not from the date.
+The middle propositions treat mirrors and scraps of leather fastened on
+children against the evil eye, slips of virgin parchment worn against fevers, holy
+words hung at the neck, the lawful driving off of wolves, serpents and locusts
+by divine words, and a conjuring-book found in some churches that should be
+burned. The later ones turn to *pythones*, necromancers and diviners: how
+demons come to know the future, why consulting them is apostasy, how
+*malefici* can truly harm and hinder the marriage act through the demon while
+their herbs and stones have no power of their own, and why the plunging of
+images and relics is sacrilege and a tempting of God. The book closes by
+asking why women are found more superstitious than men, and why lost or stolen
+goods are sometimes recovered through necromancers.
+
 ## Why it matters
 
 Written around 1510, it is one of the earliest attempts to distinguish licit

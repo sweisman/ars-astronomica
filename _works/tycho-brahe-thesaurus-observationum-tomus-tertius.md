@@ -62,6 +62,24 @@ it: observations of the Sun and Moon, of Saturn, Jupiter, Mars, Venus and
 Mercury, and of the fixed stars in the zodiac and in the northern and southern
 constellations.
 
+## Contents
+
+The year 1590 opens with the solar eclipse of 21 July, with Tycho's later
+examination of it for his restoration of the Moon and a short observation of
+the same eclipse made at Rostock by Pegel and sent to Uraniborg by Heinrich
+Brucaeus; it also holds the lunar eclipse of 30 December, a collection of the
+motions of Saturn, work on the longitude and latitude of Jupiter, and
+Aurifaber's measurements of the apparent diameters of stars such as the right
+shoulder of Orion. The year 1591 includes a calculation of the opposition of
+Mars. The appendix to 1592 is the star catalogue completed for 1588: right
+ascensions, declinations, longitudes and latitudes of selected stars, sign by
+sign from Aries. The year 1593 carries the solar eclipse of 20 May as seen from
+Rostock, with the times predicted from the Alphonsine Tables and Peurbach's
+tables of eclipses, and an appendix on disentangling the latitude of Mars near
+its acronychal opposition of that year. Both 1594 and 1595, the longest year
+in the volume, end with observations of fixed stars missing from the
+catalogue.
+
 ## Why it matters
 
 The published books of Tycho Brahe give his conclusions. The logbooks give the

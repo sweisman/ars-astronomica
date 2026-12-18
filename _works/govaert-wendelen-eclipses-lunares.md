@@ -50,6 +50,26 @@ the eclipses themselves, Tycho's and those observed chiefly throughout Europe in
 Wendelen's own lifetime, each set out in turn, with a few solar eclipses
 among them.
 
+## Contents
+
+The testimonies come from Petavius, Malapert, Jan Ciermans, Francis Line, Willem
+van Hees, Gassendi and Paolo Sfondrati, and the preface takes up the paradoxes
+of Wendelen's [*Lamp*](/works/govaert-wendelen-arcanorum-caelestium-lampas/).
+The section on places connects the first meridian with the others; a theory of
+the Sun follows, in which 33 tropical years make 12,053 days, with the solar
+epoch fixed in 1600, the ecliptic, the lunar month, and short tables of the
+solar equations. The record begins with twenty-one Tychonic eclipses observed at
+Hven from 1573 to 1599, then runs through forty-three numbered lunar eclipses
+from the turn of the century to 27 September 1643, each counted also by the
+year of Wendelen's own life. They were seen by Kepler at Prague and Linz,
+Lansbergen at Goes, Scheiner at Ingolstadt, David Fabricius at Emden, Gassendi
+at Digne, Aix, Paris and Lyon, Boulliau at Paris, and van Langren at Brussels
+and Madrid, and by Wendelen himself at Forcalquier, Liège and Mechelen. Among
+them stand solar eclipses, such as that of 1614 observed at Antwerp by Michiel
+Coignet; eclipses observed abroad, as at Goa in 1616 against Origanus's
+computation for Frankfurt an der Oder; and a spurious one, promised by the
+ephemerides for 7 August 1626, which Kepler watched for at Linz and did not see. A censor's approval closes the book.
+
 ## Why it matters
 
 The book belongs to the mid-seventeenth-century effort to rebuild astronomical

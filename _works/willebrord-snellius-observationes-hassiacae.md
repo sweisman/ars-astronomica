@@ -47,6 +47,32 @@ Walther's refraction, and Regiomontanus's sixteen problems on the size and
 distance of comets. Snellius addresses the reader directly, comparing the
 results.
 
+## Contents
+
+After a preface to Maurice, the Kassel part opens with observations of the Sun
+at noon taken by Landgrave Wilhelm himself and his mathematicians, year by year
+from 1561 to 1582. The observations of the planets follow, made with the
+sextant at Kassel by the instrument-maker Jost Bürgi from 1590 to 1597, ending
+with Jupiter and Mars by the sextant and the Moon on 17 October 1597. The
+gleaning from Tycho Brahe covers 1599 and 1600, much of it at Benátky Castle,
+with notes on its longitude, on refraction and on the positions of Mercury and
+Venus. In his address to the reader Snellius explains that he copied the solar
+observations at Kassel himself, notes that Tycho used the Hessian Sun of 7 March
+1572 and 4 March 1573 in his *Progymnasmata*, and draws up tables of the
+greatest obliquity of the ecliptic at various epochs, the time the Sun takes
+over the northern quadrants, the eccentricity of the solar orbit and the place
+of the Sun's apogee, the last from Bürgi's meridian observations of 1588 to
+1596. The Nuremberg part gives the solar observations of Regiomontanus and
+Walther from 1462 to 1504; Schöner's notes on the astronomical staff, with
+Walther's Mars and Saturn of 17 October 1475 as the worked example; the
+observations of Peuerbach and Regiomontanus, beginning with the total lunar
+eclipse of 3 September 1457 at Melk in Austria, and the comet seen at Nuremberg
+in January 1472; Walther's Nuremberg observations from 1475 to 1504; Schöner on
+building and using Ptolemy's great ruler after Regiomontanus's brass one at
+Nuremberg, with tables for finding the Sun's place from its meridian altitude
+and from the chord of its zenith distance; and Regiomontanus's problems on the
+distance, size and true place of a comet.
+
 ## Why it matters
 
 Together with Tycho's own records, the Kassel series is the chief body of

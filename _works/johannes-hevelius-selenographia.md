@@ -48,6 +48,29 @@ brings parts of the far side into view. Hevelius engraved the plates himself.
 The book also treats the appearance of the planets and sunspots, and closes
 with a method for grinding lenses and building telescopes.
 
+## Contents
+
+Five chapters of prolegomena come first: on lenses and how to make good ones;
+on telescopes, their construction and use; on observations of the fixed stars
+with the telescope; on the planets and Jupiter's moons, with Saturn's changing
+shapes in 1642 to 1645, Venus by day in 1644, and a demonstration that the five
+"Urban-Octavian" satellites Rheita claimed for Jupiter were mostly unknown fixed
+stars; and on the Sun, its spots and faculae, with a new way of observing them
+and the solar eclipse of 21 August 1645. Chapter VI discusses the Moon's spots,
+light and illumination, and what ancient and modern philosophers held of them;
+Chapter VII its motion, parallax, refraction, distance and size, with the
+systems of the world; Chapter VIII the observation of its phases, the naming of
+its spots, and its libration of disc and centre. Chapters IX to XLIII then take
+each phase in turn, from the first sliver after conjunction through the
+quadratures and full Moons to the last before the next conjunction, each dated
+from Danzig between 1643 and 1645. Chapters XLIV to LIV give whole lunations,
+waxing and waning, and show how to find libration from them; LV finds the
+Moon's place and age from its phase and the true size of the stars; and LVI
+treats lunar eclipses and occultations, the size of the Earth's shadow, finding
+longitude, and making a lunar globe. The appendix records twenty-six periods of
+sunspots observed from November 1642 to the summer of 1644, and the moons of Jupiter observed at Danzig
+in 1642, 1643 and 1644.
+
 ## Why it matters
 
 The *Selenographia* is the first lunar atlas drawn from systematic telescopic

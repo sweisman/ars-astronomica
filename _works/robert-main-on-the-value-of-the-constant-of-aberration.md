@@ -31,6 +31,22 @@ Main offers it as a supplement to his earlier discussion, in volume 24 of the
 Society's *Memoirs*, of the same star observed with the twenty-five-foot zenith
 tube dismounted in 1848.
 
+## Contents
+
+The introduction recalls the unsatisfactory result of that earlier memoir, an
+aberration of 20″·058 and a negative parallax, and describes the reflex zenith
+tube: an object-glass and double micrometer above a mercury trough, with the
+star's reflected image viewed through a prism. It tells how tremors near the
+porter's gate spoiled the observations until the tube was moved in 1856 and the
+trough hung on a caoutchouc suspension in 1857, and how far south of the old
+25-foot tube each position stood. Four tables follow: the observed zenith
+distances of γ Draconis night by night; their means in groups; the longitudes
+of the Sun, the Moon and the Moon's node for each group; and the equations of
+condition. Rejecting one faulty equation, Main solves the remaining 105 by least
+squares, finds the parallax again negative, solves a second time with the
+parallax set to zero, and concludes with a constant of aberration of
+20″·335 ± 0″·023 and the mean zenith distance of the star for 1 January 1859.
+
 ## About this edition
 
 The paper was written in English. This is a transcription of it, not a

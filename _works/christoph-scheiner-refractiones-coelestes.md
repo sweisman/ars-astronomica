@@ -56,6 +56,29 @@ apparent altitude exceeds its true altitude, and the Sun's disc is contracted. T
 theory is checked against experiments conformable to it, and the book closes with
 chapters on lenses in general and in particular.
 
+## Contents
+
+The fifty-seven chapters run in sequence. Chapters II to XII settle the planes of
+refraction and the dimension in which the Sun is refracted; XIII shows that the
+refraction bends toward the perpendicular, and XIV to XXIII take its quantity,
+through lemmas on rays falling on a circle, to the raised and contracted Sun.
+After the lenses (plane, plano-convex, plano-concave, and convex or concave on
+both sides) Chapter XXVI turns to crystal, clouds, mists and water enclosed in
+glass. Corollaries follow on the apparent hemisphere and its circles, the
+appearances of the stars, times and daylight with the shadows on sundials, and
+the earth's inhabitants. Chapters XXXI to XXXIII give Scheiner's observations of
+1614 and of the solar ellipses he saw at Ingolstadt in November 1616, with a
+digression on a strange phantom of the Sun and on the winds; XXXV, on clear and
+turbid air, weighs the opinions of Tycho and Kepler, and XXXVI answers
+objections. Chapters XXXVII to XLIV describe a tube on a stand for observing the
+ellipse, how to measure the excess or defect of the solar diameters, and when
+and how to catch the phenomenon. Chapters XLV to LII find the amount of
+refraction: from a central horizontal eclipse of the Moon, from the hour of
+true rising or setting with a clock and a meridian line, and from a single
+ellipse of known refraction. A summary diagram, nine practical corollaries
+relating refraction, amplitude and the time of rising, and three porisms close the book, the last extending
+everything said of the Sun to the Moon and the stars.
+
 ## Why it matters
 
 Every positional observation near the horizon is wrong until refraction is

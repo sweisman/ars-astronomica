@@ -50,6 +50,28 @@ The codex also preserves the traces of use. Marginalia appear in a second hand i
 the inner margins, and notes run down the outer margins of the early folios —
 evidence that this was a text people worked through rather than merely owned.
 
+## Contents
+
+The first chapter argues that the inquiry must be run with the least possible
+error, since a small error at the outset becomes a large one at the end. The
+second describes Gersonides' instruments and how he observed with them, and why
+a large graduated circle makes for precise positions. The third takes up the
+fixed stars: the 1,022 catalogued by his predecessors in six grades of
+brightness, and the smaller, nebulous and dim stars they did not count. The
+fourth chapter, in five discourses, and the chapters after it lay the
+mathematical ground: the division of the degree into minutes and seconds,
+solving triangles from their sides and angles, and finding arcs from chords. The
+long tenth chapter works out the eccentric and the equation that turns uniform
+motion into true position, and later chapters test the eccentricities against
+observation, Mars showing the error most plainly because its eccentricity is
+the greatest. The central folios are tables: mean-motion radices and motions by months,
+days, hours and parts of an hour, the Moon's motion, the conjunctions of Sun and
+Moon across the nineteen-year cycle, and corrections for eclipses. The closing
+chapters, from the 122nd, treat parallax and the line of sight, show that the
+displacement of the fixed stars is too small for any instrument to catch and so
+that they lie beyond all the planets, and compute the corrections of a planet in
+longitude and latitude, before the scribe's colophon.
+
 ## Why it matters
 
 Gersonides did not take Ptolemy on authority. He built his own instruments — the

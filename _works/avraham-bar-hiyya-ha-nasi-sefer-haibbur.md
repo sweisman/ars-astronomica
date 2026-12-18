@@ -58,6 +58,26 @@ double cycles, and — characteristically — devote a part to checking a molad,
 determine whether an error has crept into the reckoning. Bar Ḥiyya is as
 concerned with verifying a result as with obtaining it.
 
+## Contents
+
+Bar Ḥiyya divides the book into three discourses. The first, in ten gates,
+opens with the roundness of the earth and the waters of the Great Sea, passes
+from the differences between places north and south to those east and west and
+to what is meant by the earth's length and breadth, then to the heavens and the
+Moon's motion, and closes on the senses of the word "day" and the Rabbis'
+sayings on the inequality of day and night. The second discourse treats the
+lunar month and year: how the nations reckon their months, the nineteen-year
+cycle and the order of its intercalations, the reckoning of the molad with
+quick checks such as casting out sevens, the *molad zaken* and the rule of
+eighteen hours, the gates of common and intercalated years, and in its tenth
+gate the heads of the months, the festivals and the order of the Sabbath Torah
+readings, the four special readings among them. The third discourse treats the
+solar year: the meaning of *tekufah*, Shmuel's year of 365¼ days, the four
+*tekufot* of R. Adda bar Ahava and which of the two reckonings the lunar cycle
+was built on, the sabbatical and jubilee cycles, the Seleucid era and the
+kingdom of Alexander of Macedon, and the solar calendars of the Greeks, the
+Egyptians and Copts, the era of Diocletian, and the Medes and Persians.
+
 ## Why it matters
 
 This is where the Hebrew science of the calendar becomes a systematic discipline

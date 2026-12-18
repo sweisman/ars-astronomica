@@ -64,6 +64,29 @@ Sixteen numbered rules, seven for plane triangles and nine for spherical, each
 showing how to find a triangle's unknown sides and angles by arithmetic, with
 worked examples and figures.
 
+## Contents
+
+Studnička's preface of 1 December 1885 describes the codex, catalogued at
+Prague as XIV C 20, twenty leaves bound into Rheticus's *Canon doctrinae
+triangulorum* of 1551, with the note "From the Tychonic library" dated 1642.
+The manual itself is dated 1 January 1591 and headed by a couplet on the
+triangle. The compendium on plane triangles gives seven dogmata: the
+right-angled triangle given its two legs, given a leg and the hypotenuse, and
+given an acute angle and a side; then the oblique triangle given two sides and
+the included angle, with a shorter solution by the canon of tangents that needs
+no perpendicular; given two sides with an opposite angle or two angles with a
+side; given all three sides, treating the equilateral, isosceles and scalene
+cases in turn; and given the three angles. The compendium on spherical
+triangles gives nine: five for the right spherical triangle, finding the
+hypotenuse from two sides, an angle from two sides, the remaining angle from an
+angle and its adjacent side, the rest from an angle and any side, and a side
+from the two oblique angles; and four for the oblique spherical triangle, given
+two sides and the included angle, two angles and the included side, two angles
+and a side opposite one of them, solved by dropping a perpendicular into two
+right triangles, and finally all three sides. Each rule is worked by
+multiplying and dividing by sines and by the "whole", the radius, with values
+looked up in the "fecund canon" and the canon of tangents.
+
 ## Why it matters
 
 The manual shows the computing that lay behind the reductions of the Uraniborg

@@ -32,6 +32,32 @@ describing the instruments, their errors and the methods of reduction, and the
 tables of observations with their reductions. The magnetical and meteorological
 observations, and those made with the other instruments, are not included.
 
+## Contents
+
+The introduction has four parts. The first lists the staff in 1859, the First
+Assistant Robert Main with Dunkin, Ellis, Criswick, Lynn and Carpenter, the
+computers who also observed, and Major Saïd of the Turkish service, with the
+signatures by which each observation is marked and the duties of each. The
+second describes the instruments: the relics of Halley, Bradley and Maskelyne
+kept in the Transit-Circle Room; the Great Transit-Circle of Ransomes and May
+and Simms, with its North and South collimators, Bohnenberger eyepiece and
+six-foot circle; the galvanic chronograph with its conical-pendulum clock and
+revolving barrel; the Altazimuth of 1847; Ramsden's equatorial in the North
+Dome and the Cauchoix object-glass in the East Dome on Grubb's mounting; the
+Reflex Zenith-Tube, and the trouble with tremor in its mercury that ended in a
+well and stages hung on vulcanized caoutchouc in 1856; the clocks, and the
+galvanic motor clock that drops the time-ball at one o'clock. The third sets
+out what was observed in 1859, from the Sun, Moon and planets to the Nautical
+Almanac stars and γ Draconis; the fourth explains each printed section,
+including the personal equations of the transit observers by the galvanic and
+the eye-and-ear methods. The observations follow: the transits and apparent
+right ascensions; the collimator readings for the errors of collimation, level
+and azimuth; the right ascensions of α Ursae Minoris, Polaris and δ Ursae
+Minoris; the zenith distances, with the runs of the microscope-micrometers and
+the zenith points; the mean north polar distances by day; the catalogue of mean
+places of stars for 1 January 1859, with new constants for stars not observed
+before; and the observations of γ Draconis with the Reflex Zenith-Tube.
+
 ## About this edition
 
 The volume was written in English. This is a transcription of it, not a

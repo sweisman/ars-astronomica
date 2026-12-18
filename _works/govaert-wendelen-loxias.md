@@ -44,9 +44,27 @@ Wendelen opens with the observations of his predecessors, from Eratosthenes and
 Ptolemy through al-Battānī, al-Zarqālī, Peuerbach, Copernicus and Tycho, to his
 own measurements at Forcalquier in Provence between 1609 and 1612. From Eratosthenes
 to Peuerbach he finds a steady decrease; after Peuerbach the figures rise and
-fall. He concludes that the obliquity is not fixed, and in seven chapters works
-out a rule for its variation. The book closes with a table of the solar
+fall. He concludes that the obliquity is not fixed, and works out a rule for its
+variation. The book closes with a table of the solar
 obliquities and instructions for its use.
+
+## Contents
+
+Commendatory poems and an epigram precede the treatise. Chapter I gathers the
+observations of the authors. Chapter II treats solar refraction and Chapter III
+the Sun's parallax. Chapter IV fixes the latitude of Alexandria, where the
+oldest observations were made, at 31° 10′ rather than the 30° 58′ taken from
+Ptolemy, on the evidence of Eratosthenes and Hipparchus, of Bartolomeo
+Crescenzio's *Nautica Mediterranea*, and of sailors and merchants. Chapter V corrects the observations, and
+Chapter VI, on the apocatastasis of the obliquities, sets out six propositions:
+a least obliquity of 23° 30′, a greatest of 24° 30′ and a mean of 24°, a
+libration on a small circle of 30′ radius centred on the solstitial colure, a
+period of 9,840 tropical years, and the least obliquity due in 1860. Chapter
+VII draws the corollaries: that the obliquity fell continuously from Thales to
+Walther, so that Tycho was wrong to think it rising again, that his solar
+parallaxes and refractions must be cut back, and that the Sun's greatest
+parallax is a single minute. The table gives the obliquity for each degree of
+anomaly.
 
 ## Why it matters
 

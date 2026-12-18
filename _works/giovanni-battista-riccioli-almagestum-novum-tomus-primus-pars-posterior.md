@@ -44,6 +44,37 @@ second part turns from the individual heavens to the shape of the whole.
 Books VIII to X treat comets and new stars, the systems of the world, and a
 book of practical astronomical problems.
 
+## Contents
+
+Book VIII has two sections. *On Comets* gives a chronological history of 154
+comets with their observations, their observed properties, their supposed
+prognostics, the theories of their matter and cause, twelve arguments against
+Aristotle's view of them, and the parallax and height of the comets of 1577,
+1582, 1585, 1607 and 1618. *On New Stars* catalogues the new stars, examines
+whether Tycho, Galileo or Scipione Chiaramonti proved the star of 1572 in
+Cassiopeia to lie beyond the Moon, treats the stars of 1600 in Cygnus and 1604
+in Serpentarius, and ends with the star of the Magi. Book IX has five sections:
+the substance of the heavens, read from the six days of Genesis, with whether
+they are solid or fluid, animate or infinite; their movers and motions; the
+systems of a resting Earth, from the Pythagoreans, Plato, Eudoxus and
+Aristotle, Averroes and Fracastoro to Tycho and Riccioli's own; the system of
+the moving Earth; and the harmonic system, on consonances, the musical scale and
+Kepler's harmonies. The fourth section weighs each argument in turn, among them
+the satellites of Jupiter, the sunspots of Scheiner, Galileo's theory of the
+tides with tables of high water, thirteen classes of experiments on falling
+bodies, cannon fire, and the distance and size of the fixed stars, then the
+passages of Scripture, the decree against Copernicus and the sentence on
+Galileo.
+
+Book X is a manual of problems in six sections: plane and spherical triangles
+with logarithms; 231 problems of the primum mobile; 60 problems of time, from
+converting Babylonian, Italian and European hours to heliacal risings; 125
+geographical problems, among them the size of the Earth by the methods of
+Eratosthenes, Posidonius, Snellius, Grimaldi and Riccioli, the heights of Etna,
+the Pico, Athos and the Caucasus, and longitude from eclipses, clocks and the
+satellites of Jupiter; parallax, including the parallax of the annual orb; and
+the refraction of the stars, ending with tables of refractions.
+
 ## Why it matters
 
 Its centre is Book IX, where Riccioli lays out 126 arguments for and against

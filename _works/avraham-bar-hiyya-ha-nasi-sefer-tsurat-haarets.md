@@ -56,6 +56,25 @@ the clarification of its motion, including the compound lunar motion that any
 serious account of the calendar or of eclipses depends on. The fourth gate treats
 eclipses of the two luminaries directly.
 
+## Contents
+
+The author's preface lists ten gates. The first gives the round earth standing
+at the center of the heavens, the two great motions of the sky, the seven
+climates with their latitudes and lengths of day, and the right and inclined
+horizons. The second sets out the nine firmaments, seven of them for the
+planets, and the Sun's path and its measure day by day. The third builds the
+Moon's deferent, epicycle and nodes and its compound motion. The fourth explains
+the Moon's waxing and waning, the lunar eclipse and its magnitude in digits,
+the parallax between the Moon's true and apparent place, and the solar eclipse.
+The later gates turn to the stars off the ecliptic, the hiding of stars and
+planets beneath the Sun's rays and their reappearance, and the measurement of
+the earth, with the distances of the planetary spheres and the sizes of the
+planets and fixed stars compared with the earth. The last gate treats the motion
+of the fixed stars, one degree in a hundred years and the whole circuit in
+36,000, the theory of trepidation over 1,600 years, the measurements of Ptolemy
+and al-Battānī, and the astronomers of al-Maʾmūn's day who set out to refute
+those of India.
+
 ## Why it matters
 
 Its importance is as much linguistic as astronomical: this is one of the first

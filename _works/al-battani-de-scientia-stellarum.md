@@ -33,6 +33,34 @@ of the ecliptic, the length of the solar year and the motion of the solar apogee
 and it set out the methods and tables needed to compute the positions of the Sun,
 Moon and planets.
 
+## Contents
+
+The book runs to fifty-seven chapters. After the proem, the second and third
+chapters give the arithmetic of the sexagesimal circle and a table of half
+chords, the sines, with additions by Regiomontanus printed after them. The
+fourth gives the obliquity of the ecliptic as al-Battānī found it by
+observation, and chapters five to twenty-six are spherical astronomy: the
+ascensions of the signs, the inhabited places of the earth by longitude and
+latitude, the rising amplitudes, the latitude of a place from the longest day
+and the longest day from the latitude, altitudes and shadows, the meridian
+line, the hours of day and night found from the Sun and the stars, and the
+positions and distances of the stars. The twenty-seventh measures the length of
+the year with instruments and derives the Sun's mean motions; the next treat
+the Sun's anomaly, the equation of days, the Moon and its motions, and the
+heavens of the planets. Chapter thirty-two explains the eras of the Arabs,
+Romans, Persians and Copts, and the chapters that follow find the places of the
+Sun and Moon, the hours reckoned from al-Raqqa, the ascendant and the twelve
+houses, the lunar nodes and latitude, the Moon's parallax and distance, the
+first and last visibility of the crescent, the conjunctions and oppositions,
+and lunar and solar eclipses. Chapters forty-five to fifty take up the five
+planets (their places, retrogradations, latitudes and visibility), the aspects
+with the Sun, and the distances and sizes of the stars; the fifty-first gives
+the motion of the fixed stars and a table of their places, and the fifty-second
+rejects the supposed forward and backward motion of the heaven. The last
+chapters treat the solar year's revolutions, the astrological rays, the plane
+sundial, and the construction of an instrument in the likeness of the heaven,
+called "of all", and of two sighting instruments.
+
 ## Why it matters
 
 Plato of Tivoli's twelfth-century Latin version, known as *De motu stellarum* or

@@ -49,6 +49,28 @@ strophes, an admonition-poem, the text of the mezuzah with a scribal note on
 tefillin, blessings on seeing, the Wayfarer's Prayer. The calendar science is
 embedded in a devotional compilation rather than isolated as a technical treatise.
 
+## Contents
+
+The leaves translated here open with the close of a rhymed hymn and its scribe's
+colophon, the numbered poem of reproofs and the mezuzah text, and then a
+painted wheel of the zodiac signs (f. 516v). A cycle of full-page miniatures
+follows: the firmament with Moon and stars, a giant bird brooding over its egg,
+the Judgment of Solomon, the Leviathan, Samson and the lion, Adam and Eve at the
+Tree of Knowledge, Noah's ark with the dove and the raven, the binding of Isaac,
+the cherubim over the mercy seat, Aaron kindling the menorah, David and Goliath,
+Moses upheld by Aaron and Hur, and Mordecai led on horseback by Haman. Folios
+529–535 are a liturgical anthology: blessings on seeing, the Priestly Blessing,
+the laws of tzitzit, the Blessing of the Moon, Kiddush and Havdalah, the Grace
+after Meals, and piyyutim for Shabbos, for Purim and on the Exodus. The calendar
+proper begins on f. 536 with a table of the moladot by nineteen-year cycle; then the *luach kevi'ut* walks through each type of common and
+leap year, assigning every weekly Torah portion, festival and fast its day, and
+closes with a rhymed colophon on "the twelve cycles". The last section, on "the
+tequfot that revolve perpetually", explains that the tequfah of Nisan always
+falls at the start of the day or night, at midday or at midnight, draws a wheel
+pairing the twelve signs with the twelve months and the seven planets, and ends
+with a year-by-year list giving the weekday of Pesach and the hour, weekly
+portion and day of the month of each of the four tequfot.
+
 ## Why it matters
 
 Calendar computation was one of the few domains where medieval Ashkenazi

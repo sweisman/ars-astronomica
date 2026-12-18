@@ -41,6 +41,32 @@ and the planets. It sets the Ptolemaic, Copernican and Tychonic world systems
 side by side and weighs each against observation and Scripture. The volume
 closes with Gassendi's inaugural oration on the dignity of mathematics.
 
+## Contents
+
+A preface on the name and origins of astronomy leads into three books. Book I,
+the doctrine of the sphere (twenty-seven chapters), takes the armillary sphere
+and the celestial globe, the Earth at the centre, the axis and poles, the
+horizon, meridian, equator, tropics, polar circles, colures and zodiac with its
+signs; the vertical and altitude circles and the circles of declination and
+latitude, with right ascension; the right, oblique and parallel sphere; zones,
+winds and climates; twilight and atmospheric refraction; the horizontal and
+heliacal risings and settings of the stars; and the measures of time, the day,
+hour, week, month and year, Julian and Gregorian, with the Dionysian era, the
+Julian Period and the epochs of Nabonassar and the Hegira. Book II, the
+doctrine of theories (eighteen chapters), sets out the Ptolemaic hypothesis of
+eccentrics and epicycles for the Sun, the Moon, Saturn, Jupiter and Mars, Venus
+and Mercury and the firmament with its crystalline spheres; explains why planets
+look larger and smaller, faster and slower, direct, stationary and retrograde;
+and treats parallax, the distances and true sizes of the planets and fixed
+stars, the aspects, the phases of the Moon, and eclipses of the Moon and Sun.
+Book III (fifteen chapters) gives the Copernican system, its threefold motion
+of the Earth, diurnal, annual and the third motion of the axis, and the
+Copernicans' answers to objections from astronomy, from physics and from Holy
+Scripture, then the system of Tycho Brahe, the reasons that led him to it, how
+his followers defend it, and the distances and sizes of the stars on his
+reckoning. The inaugural oration was delivered at the Royal College on
+23 November.
+
 ## Why it matters
 
 Reprinted many times across Europe, the *Institutio* shaped how a generation

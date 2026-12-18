@@ -34,11 +34,32 @@ witches can and cannot actually do.
 
 Erastus grants the premise that witches exist, have made a pact with the devil
 and deserve death, and then spends the book dismantling, on medical and physical
-grounds, nearly every marvel attributed to them. Transformation into wolves,
-bodily flight to the sabbath, the raising of storms, intercourse with demons in
-assumed bodies: these he explains as demonic illusion, melancholic delusion, or
+grounds, nearly every marvel attributed to them. Bodily flight to the sabbath, the
+raising of storms, intercourse with demons in assumed bodies: these he explains as demonic illusion, melancholic delusion, or
 the ordinary action of poisons on the imagination. His speaker Furnius presses
 the popular and legal case; Erastus answers as a doctor.
+
+## Contents
+
+The dialogue runs without chapter divisions, but Furnius sets its four heads at
+the outset: a definition of the *sagae*, how they differ from the wicked *magi*,
+why they may rightly be put to death, and answers to his objections. The first
+part sorts out their many names, *pharmakides*, *magae*, *lamiae*, *striges*,
+*veneficae* and *incantatrices*, from Plato, Aristotle, Aristophanes and the
+Persian magi, with the apparition at Augsburg and the song of the Sirens along
+the way. Erastus then argues that the *sagae* are not melancholics, that they
+make their covenant with the devil awake and not in sleep, and that demons
+cannot produce natural things or work beyond nature, though they can bring on
+diseases. Against six arguments that it is unjust to put a *saga* to death he
+sets seven of his own: that God commanded it in Exodus 22, that the *striges*
+are the worst of idolaters, lead others astray, are murderers and practise a
+capital art, and that the devil couples with them. The last and longest part
+answers the objections to each argument in turn: the meaning of the Hebrew word
+in Exodus and the Septuagint's rendering, whether there were *sagae* in the
+times of Moses and Christ, the denial of Saint Peter, the woman of Endor,
+confessions made without torture, a saying of Athalaric, king of the Goths, and
+incubi and succubi, before refuting what is falsely cited from Clement's
+*Itinerary of Peter* and showing that the *sagae* are not possessed.
 
 ## Why it matters
 

@@ -63,6 +63,25 @@ continuous use. Each year is set out as the logbooks kept it: positions of the
 Sun, Moon and planets, and measurements of the fixed stars. An appendix to the
 observations of 1589 includes a catalogue of the stars in the zodiac.
 
+## Contents
+
+Each of the four years is divided by body: observations of the Sun, with
+computed places of the Sun; of the Moon, with its places; then Saturn, Jupiter,
+Mars, Venus and Mercury in turn. The fixed stars are the second great subject.
+For 1586 the volume gives stars of the southern constellations, a recapitulation
+of meridian altitudes and declinations, and their limitation by the armillae and
+by altitudes. In 1587 the zodiacal stars are taken sign by sign from Aries to
+Pisces, followed by the northern constellations, a close survey of the stars of
+Cassiopeia measured by distances in imitation of Thaddaeus, and the
+southern constellations. The year 1588 repeats the zodiacal and extra-zodiacal
+surveys, records the lunar eclipse of 2 March with a mechanical examination of
+it and the Moon's true place reckoned from the fixed stars, and lists the stars
+Mästlin had used for the comet of 1580. The appendix to 1589 is the catalogue of
+the zodiacal stars measured that year in the underground observatory at
+Uraniborg: right ascensions and declinations, and from them longitudes and
+latitudes, built on reference stars such as the bright star of Aries, the eye of
+Taurus, the heart of Leo, Spica and the head of Andromeda.
+
 ## Why it matters
 
 The published books of Tycho Brahe give his conclusions. The logbooks give the

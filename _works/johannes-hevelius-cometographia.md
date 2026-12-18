@@ -48,6 +48,28 @@ their motion. The work closes with a history of every comet recorded from
 antiquity to his own day, annotated by the author, and a universal table of
 comets.
 
+## Contents
+
+There are twelve books. Book I gives the observations of the comet of 1652 and
+the full calculation of its apparent motion against the ecliptic and the
+equator. Book II argues from that motion that the comet was ethereal; Book III
+works out the parallaxes that would follow if comets sat in the various regions
+of the air and finds they move in the highest ether; Book IV derives the true
+vertical and horizontal parallaxes of the 1652 comet by a more exact method;
+Book V fixes its place and distance from the Earth and proves comets celestial
+rather than sublunary. Book VI measures the apparent and true size of head and
+tail, with their light and colour. Book VII gives Hevelius's account of the
+origin, matter, form and dissolution of comets, condensed from the exhalations
+that the Sun and the planets throw off. Book VIII treats the tails and their
+appearances, drawn from life. Book IX sets out the motion of comets and the
+single hypothesis by which the course of every comet can be saved. Books X and
+XI give the observations and theory of the comet of 1661 and of the comets of
+1664 and 1665, completing what his *Prodromus* and *Mantissa* had left unsaid.
+Book XII is the history of comets before and after the birth of Christ, drawn
+from historians, philosophers and astronomers, with the summary table. A
+catalogue of the several hundred authors cited, from Aristotle and Seneca to
+Kepler, Riccioli and Cassini, and a list of the figures stand at the front.
+
 ## Why it matters
 
 Hevelius argued that comets follow curved, near-parabolic paths rather than

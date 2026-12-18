@@ -45,6 +45,27 @@ Tycho Brahe's.
 Decades of eclipses, occultations, solar meridian altitudes, solstices and
 equinoxes, and positions of the planets and fixed stars.
 
+## Contents
+
+The preface to the reader explains how each book is laid out and announces the
+ten new constellations Hevelius formed from stars Tycho had left unobserved,
+among them the Hunting Dogs, the Camelopard, the Lizard, the Little Lion, the
+Lynx, Monoceros, the Little Triangle and the Little Fox with the Goose, holding
+130 new stars, part of some 650 new stars in all. Book II gives every
+observation day by day, beginning in 1630 with a solar eclipse seen from a ship
+in the Baltic and an occultation of Saturn observed off Hven: nearly forty
+eclipses of the Sun and Moon, close to fifty occultations, the comet of 1652,
+and distances and meridian altitudes of the planets and fixed stars, each entry
+with the hour by the pendulum clock and the instrument used. Book III gives the
+Sun's meridian altitudes from 1652, with the solstices and equinoxes, then the
+planets one by one: Saturn followed through its whole circuit from 1644, about
+2,500 observations of Jupiter, Mars, Venus, more than 2,000 positions of the
+Moon taken between 1658 and 1679, and Mercury, seen in every sign but two. Book
+IV sets out, alphabetically by constellation from Andromeda, the distances of
+the fixed stars from one another as Hevelius measured them, beside those of
+Tycho, the Landgrave of Hesse, Gassendi, Metius and Riccioli, and those
+computed from Tycho's and Hevelius's own longitudes and latitudes.
+
 ## Why it matters
 
 It appeared in 1679, the year Edmond Halley came to Danzig to test Hevelius's open

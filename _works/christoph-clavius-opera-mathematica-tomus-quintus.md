@@ -60,6 +60,19 @@ record what was at stake institutionally: the exposition is addressed to Pope
 Clement VIII, with a papal document *ad perpetuam rei memoriam*, while the
 volume as a whole is dedicated like its fellows to Prince Johann Gottfried.
 
+## Contents
+
+The *Explicatio* sets the Church's calendar as it stood from the Council of
+Nicaea to the reform beside the new one, with thirty calendars of the golden
+numbers, and works through the ecclesiastical computus in its parts, with tables
+of dominical letters and indictions. The first book of the *Apologia* takes up
+the period of the anomaly of the equinoxes and the inequality of the years on
+Copernicus' doctrine; the second continues against Maestlin. The appendix
+prints Joseph Scaliger's *Elenchus* of the calendar, on the omitted leap days
+and on epacts advancing by eleven, with Clavius's reply and his refutation of
+Scaliger's squaring of the circle, the *Admonitio* of Theodosius Rubeus in
+Clavius's defence, and Lorenzo Castellani's answer to François Viète.
+
 ## Why it matters
 
 The Gregorian calendar is the most widely adopted technical standard ever

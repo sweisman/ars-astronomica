@@ -45,6 +45,24 @@ an astrolabe — and ibn Tibbon's redesign extended what could be read off one,
 bringing much of the astrolabe's functionality onto an instrument that was easier
 to make and to carry.
 
+## Contents
+
+The first gate explains the markings on the instrument. The second finds the
+Sun's degree from the day of the Christian month, its lunar mansion, the weekday
+on which a month begins and the date of Easter. The third finds the altitude of
+the Sun and stars, the latitude of the city and the hour. The fourth gives the
+declination of each degree of the zodiac; the fifth, the lengths of day and
+night, including where the longest day lasts a whole day or a month. The sixth
+and seventh give the ascensions of the signs in the right sphere and at any
+inclined horizon; the eighth through tenth, the ascendant and the mid-heaven
+degree by day and from the stars by night, with the arcs of a star's day and
+night and the degrees at which it rises and sets. The eleventh converts between
+arcs and chords, the twelfth between the Sun's altitude and the right and
+reversed shadows, and the thirteenth finds the hours of day and night. The
+fourteenth finds the latitudes of the tropics and of any degree, and when the
+Sun or a star stands at the zenith. The fifteenth measures towers and the depth
+of pits, and the sixteenth explains how to construct the instrument.
+
 ## Why it matters
 
 This is one of the most influential medieval works on astronomical instruments,
@@ -58,7 +76,7 @@ invention entering the Latin mainstream.
 ## About this edition
 
 The translated witness is BnF Hébreu 1031, folios 131r–147v — the same richly
-rubricated Hebrew astronomy anthology that carries ibn al-Aḥdab's *Keli Ḥemda*,
+rubricated Hebrew astronomy anthology that carries ibn al-Aḥdab's [*Keli Ḥemda*](/works/isaac-ibn-al-ahdab-keli-hemda/),
 a Hebrew *De Sphaera*, and works of ibn Ezra. The manuscript copy is later than
 the composition of around 1288.
 

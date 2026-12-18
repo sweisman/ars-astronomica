@@ -56,6 +56,24 @@ the first discoverer after the censor, with the antitheses of censor and Apelles
 out point against point. The reading layout is dense — two columns, heavy
 marginal and interlinear glossing, interleaved with full-page plates.
 
+## Contents
+
+Book I is the priority quarrel, opening with Scheiner's arrival in Italy in 1624.
+Book II sets out the instruments and their optics: the Sun's daily path on the
+ecliptic, the eye and the nature of vision, the telescope and the projection of
+the solar image. Book III presents the phenomenon itself: the modes of observing
+the Sun, the deceptions of sight to be ruled out, and seventy engraved Images of
+the Sun, each with its notes, following spots and faculae across the disc as
+observed between 1618 and 1627 at Rome, Ingolstadt, Freiburg and Douai by
+Scheiner, Grienberger, Schönberger and Malapert; it also describes the
+heliotropic telescope, mounted to follow the Sun. Book IV draws the conclusions. Its first part shows that the spots
+lie on or very near the Sun, on a sphere no larger than the Sun, and treats the
+brightness of the faculae; its second part gives the theory of the phenomenon,
+the poles and axis of the Sun's rotation and its apparent diameter, and closes
+with celestial physics: whether the heavens are fiery or liquid, by the
+authority of the Church Fathers, Scripture's commentators, the ancient
+philosophers and the astronomers.
+
 ## Why it matters
 
 The rotation of the Sun and the tilt of its axis are established here, and

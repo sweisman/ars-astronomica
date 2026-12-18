@@ -48,6 +48,22 @@ diagrams throughout. An appendix treats the new stars of 1572 and 1604 and the
 comets of 1607 and 1618 — the phenomena that had broken the old cosmology
 and that the Tychonic system was built to accommodate.
 
+## Contents
+
+Part One opens with the preliminary notions of astronomy: the definitions, the
+analysis of plane and spherical triangles, and the prosthaphaeretic doctrine
+with its rules for solving spherical triangles in numbers. Two books on the
+sphere follow, the first on its composition, restored from the armillary sphere,
+the second on the spherical doctrine applied to the heavens: risings and
+settings, the construction of the celestial houses and astrological
+directions, refraction and twilight, and the zones, climates and parallels. Part Two is the
+theory. Its first book sets out the three systems of the world, the Ptolemaic,
+the Copernican and the Tychonic, and the hypotheses of the planets, then
+restores the fixed stars, with the catalogue of the stars, and the motions of
+the Sun and Moon. Its second book restores the motions of Saturn, Jupiter, Mars,
+Venus and Mercury from the observations. Precepts for computing from the tables
+follow, and the appendix on the new stars and comets.
+
 ## Why it matters
 
 Longomontanus had been Tycho's assistant, and *Astronomia Danica* is the

@@ -43,6 +43,22 @@ The structure matters to the argument. Each well is a descent toward the same
 source, so the book returns repeatedly to the same principle from different
 directions rather than advancing through a list of objections.
 
+## Contents
+
+Each well answers a complaint against the Sages. The first is that they added
+to the Torah with their decrees, against "You shall not add." The second, that
+they spoke of matters unfit to be spoken of. The third, that their midrashic
+expositions stray far from the plain sense of the verse. The fourth takes up,
+passage by passage, sayings that Maimonides had defended only in general terms,
+and asks the reader to study them before judging. The fifth treats sayings that
+seem to have nothing in them at all, whose secret is disclosed elsewhere, as in
+the Zohar. The sixth answers the charge that the Sages were ignorant of human
+science, and centres on astronomy: the passage in Pesachim 94 where the sages
+of Israel and the sages of the nations disagree on whether the sphere or the
+constellations turn and where the Sun goes at night, the Sun's four paths, and
+the size of the world. The seventh answers the charge that the Sages were unjust
+to those who were not sages.
+
 ## Why it matters
 
 The challenge Maharal answers was sharpened by his own century. Where earlier
@@ -53,7 +69,7 @@ been wrong, and that their authority in other matters fell with it.
 
 That places this book squarely in the corpus's central question. Maharal was in
 Prague in the years when David Gans, his younger contemporary, was visiting
-Tycho Brahe at Benátky; *Be'er HaGolah* and *Nechmad VeNa'im* are two
+Tycho Brahe at Benátky; *Be'er HaGolah* and [*Nechmad VeNa'im*](/works/david-gans-nechmad-venaim/) are two
 responses to the same pressure, one arguing about how the tradition should be
 read, the other bringing the new science into Hebrew directly.
 

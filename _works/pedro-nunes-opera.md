@@ -61,6 +61,23 @@ twilight. The treatise also introduced the nonius, Nunes's method of reading
 fractions of a scale division by nested concentric arcs, the ancestor of the
 vernier that displaced it.
 
+## Contents
+
+The first book of *De arte atque ratione navigandi* is the rhumb line and the
+great circle. The second, on the rules and instruments for the appearances of
+sea and sky, works through the sea chart and finding the difference of
+longitude from it, the Sun's declination and an instrument for it, the
+instruments for taking the altitudes and distances of stars, finding the
+latitude from the meridian altitudes of the Sun and stars, with the methods of
+Peter Apian and Jacob Ziegler examined, the Sun's relation to the zenith at
+different places, an instrument giving chords and sines without tables, and the
+distance between two places from their latitudes and longitudes. The
+annotations on Peurbach go planet by planet: the Sun, the Moon, Mars, Jupiter
+and Saturn, Venus and Mercury. *De erratis Orontii Finaei* refutes Finé's
+mean proportionals, quadrature and trisection, and his descriptions of the
+nocturnal dial and of horizontal and vertical sundials. *De crepusculis*, in two
+parts with appendices, is followed by Alhazen's book on twilight.
+
 ## Why it matters
 
 Nunes is where the Portuguese voyages meet mathematics. The problems he takes up

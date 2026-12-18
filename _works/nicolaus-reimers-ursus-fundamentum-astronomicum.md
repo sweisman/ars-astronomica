@@ -36,6 +36,16 @@ with a new hypothesis of the world system: a geo-heliocentric arrangement in
 which the planets circle the Sun, the Sun circles the Earth, and the Earth turns
 daily on its axis. Three folded plates accompany the text.
 
+## Contents
+
+After commendatory verses to the author, the book runs to five chapters.
+Chapter I treats astronomical logistic, the sexagesimal arithmetic of the
+astronomer. Chapter II constructs the canon of sines, and Chapter III gives the
+doctrine of triangles, plane and spherical, solved with its help. Chapter IV
+turns to observing the places of the fixed stars, and Chapter V to observing the
+motions of the planets, where Ursus sets out his new hypotheses of the world
+system.
+
 ## Why it matters
 
 Tycho Brahe held that Ursus had taken the system from his papers during a visit

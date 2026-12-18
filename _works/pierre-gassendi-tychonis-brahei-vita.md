@@ -53,6 +53,21 @@ Some unpublished pieces and Tycho's poems close it out, with an index to the lif
 Three shorter lives — of Copernicus, Peurbach, and Regiomontanus — round out
 the book, setting Brahe within the tradition he inherited.
 
+## Contents
+
+Book I covers Tycho's family, his studies and travels, and the new star of 1572.
+Book II follows him home to Denmark, his plan to settle at Basel, the gift of
+Hven and the building of Uraniborg. Book III is built around the comet of 1577
+and the correspondence it began with the Landgrave of Hesse. Book IV opens with
+the visit of James VI of Scotland and covers the busiest years on Hven. Book V
+follows his departure in 1597, by way of Rostock and Wandsbek, to the Emperor's
+service in Bohemia. Book VI is the last year, 1601, and his death in Prague. The
+appendix holds the funeral oration, elegy and eulogy, the piece on his elixir,
+his preface to the restoration of the fixed stars, a table of star positions
+compared across his catalogues, unpublished pieces and his poems. The lives of
+Copernicus, written as a letter to a friend, and of Peurbach and Regiomontanus
+together, each have their own index.
+
 ## Why it matters
 
 Gassendi was a first-rate astronomer and philosopher writing barely fifty years

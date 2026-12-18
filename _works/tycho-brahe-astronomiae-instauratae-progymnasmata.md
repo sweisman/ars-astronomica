@@ -74,6 +74,26 @@ supposedly changeless heavens could give birth to something new. Brahe
 assembles not only his own observations but a critical survey of what others had
 recorded, weighing their instruments and their competence.
 
+## Contents
+
+The book opens with an encomium by James VI of Scotland. The first part, in two
+chapters, restores the Sun and Moon: the solar epochs and the table of the
+ecliptic's declination; then the Moon's restored hypothesis, its mean motions,
+prosthaphaereses and parallaxes, and a short method for computing eclipses. The
+second chapter fixes the stars, beginning with fifteen observations of Venus
+against the Sun, then the reference stars Aldebaran, Pollux, Regulus, Spica,
+Ophiuchus, Altair and the wing of Pegasus, a table of precession, and the
+catalogue of the fixed stars for 1600, north, zodiacal and south. The second
+part (Chapters III–VII) is the new star itself: when it appeared and how long it
+lasted, with its magnitude, form and colour; the instruments used to observe it;
+its exact place, worked geometrically; its position in the universe, in the
+aether rather than the elemental region; and its true size beside the other
+heavenly bodies. The third part (Chapters VIII–X) reviews every other writer on
+the star: those who agreed it had no parallax and lay among the fixed stars,
+those who gave it a small parallax that still kept it above the Moon, among
+them Thomas Digges, and those who denied it was new or took it for a comet.
+A conclusion recapitulates the whole.
+
 ## Why it matters
 
 *Progymnasmata* means "preliminary exercises," and the modesty is deliberate:

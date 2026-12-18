@@ -77,6 +77,23 @@ crossed. The later chapters draw the consequence and set out Brahe's own
 arrangement of the cosmos: the Earth at rest at the centre, the Sun circling the
 Earth, and the remaining planets circling the Sun.
 
+## Contents
+
+The first part, in nine chapters, is Brahe's own work on the comet: the
+observations from 13 November 1577 to 26 January 1578 (I); the positions of the
+reference stars of Pegasus, Aquila and Lyra (II); the comet's longitude and
+latitude, day by day (III), and its right ascension and declination (IV); the
+inclination of its path to the ecliptic and equator (V); its parallax, worked
+several independent ways, which places it in the aether (VI); the direction of
+its tail (VII); the room for its course among the planets' circuits, and the
+hypothesis of its motion about the Sun (VIII); and the true size of its head and
+tail (IX). The second part,
+a single long chapter (X), weighs everyone else's observations and opinions of
+the same comet: those of the Landgrave of Hesse, from which Brahe works the
+parallax again, and the books of Michael Maestlin, Cornelius Gemma, Helisaeus
+Roeslin, Thaddaeus Hagecius, Bartholomaeus Scultetus, Andreas Nolthius and
+others.
+
 ## Why it matters
 
 The dispute Brahe entered was old — whether comets are sublunary weather or

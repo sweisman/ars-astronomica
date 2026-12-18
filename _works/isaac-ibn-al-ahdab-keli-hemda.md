@@ -53,12 +53,12 @@ teach both making and using.
 ## Why it matters
 
 This is one of a set of medieval Hebrew instrument treatises preserved together —
-alongside the quadrant *Roba' Yisrael*, the astrolabe *Keli ha-Neḥoshet*, and ibn
+alongside the quadrant [*Roba' Yisrael*](/works/jacob-ben-machir-ibn-tibbon-roba-yisrael/), the astrolabe [*Keli ha-Neḥoshet*](/works/avraham-ibn-ezra-keli-hanechoshet/), and ibn
 Verga's horizon instrument, all in the same codex. Read together they show a
 tradition thinking hard about how to get astronomical results without endless
 computation, each instrument attacking a different part of the problem. Ibn
 al-Aḥdab, who moved from Castile to Sicily, is also the author of the widely
-copied tables *Orah Selulah* — a reminder that the table-maker and the
+copied tables [*Orah Selulah*](/works/isaac-ibn-al-ahdab-orah-selulah/) — a reminder that the table-maker and the
 instrument-maker were often the same person, pursuing the same end by two
 routes.
 

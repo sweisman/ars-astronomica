@@ -42,6 +42,17 @@ committed to.
 The printed edition closes with an epilogue of geometry, and opens with a
 dedicatory letter and the editor's introduction.
 
+## Contents
+
+Chapter 1 names the four kinds of measurement, the rectangle, the triangle, the
+circle and the bow-shaped segment, and the parts of each. Chapter 2 gives the
+rules for their areas. Chapter 3 sets out the five kinds of quadrilateral, and
+Chapter 4 the right, acute and obtuse triangles, with the six-eight-ten right
+triangle as its example. Chapter 5 treats round figures and solids, among them
+the hemispherical dome, and includes the passage on the "Molten Sea" of
+Solomon's Temple. The editor's notes follow, with the conclusion of a related
+Hebrew treatise on area and mensuration.
+
 ## Why it matters
 
 Its importance is partly that it exists at all: a Hebrew geometry, in the practical

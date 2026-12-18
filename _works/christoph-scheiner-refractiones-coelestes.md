@@ -63,7 +63,7 @@ subject in its own right rather than a nuisance. The flattened Sun is the visibl
 symptom of a systematic error running through the observational record, and
 Scheiner's geometry both explains the appearance and quantifies the correction.
 The closing turn to lenses points forward: the same optics would occupy him in
-the solar work of *Rosa Ursina*.
+the solar work of [*Rosa Ursina*](/works/christoph-scheiner-rosa-ursina-sive-sol/).
 
 ## About this edition
 

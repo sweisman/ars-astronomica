@@ -61,6 +61,21 @@ sizes of the fixed stars — then turns that measurement into an argument, since
 stars of such apparent size, placed as far away as a moving Earth requires, would
 have to be implausibly vast.
 
+## Contents
+
+The prolegomena ask how far astronomy has advanced beyond the preceding age.
+Book I gives the observations of the Sun and the foundations of the solar
+hypotheses; Book II, select eclipses of Sun and Moon for the luni-solar motions,
+the Moon's first inequality and the diameters of the luminaries; Book III, the
+Moon outside eclipses, its monthly inequality, variation and libration; Book IV,
+the fixed stars from ancient and recent authorities, with tables carried to
+1700. Books V to IX take Saturn, Jupiter, Mars, Venus and Mercury in turn, each
+with its observations and the hypothesis of its motions. Book X gathers the
+supplementary matters on the fixed stars and planets: their apparent diameters,
+figure, belts, spots and rotation, their satellites and the satellites' motions,
+and their distances from the Sun and Earth. The second tome holds the precepts
+for computing and the new Almagestic tables of the planets.
+
 ## Why it matters
 
 Riccioli is the most careful of the astronomers who concluded against the Earth's

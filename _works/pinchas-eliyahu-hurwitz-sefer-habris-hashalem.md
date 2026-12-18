@@ -46,6 +46,19 @@ the earliest Jewish treatments of the subject — a question that only becomes
 askable once the plurality of worlds is on the table, and which Hurwitz addresses
 with the seriousness of someone who has read the astronomy.
 
+## Contents
+
+Part One runs through twenty-one treatises (*ma'amarim*), climbing from the
+heavens down to the human mind. They take up the celestial circle, the stars of
+the heavens, the two great luminaries, the foundations of the Earth, fire, the
+air and winds, the sources of water, and the globe of the Earth; then the
+mineral, vegetable, animal and human kingdoms, the qualities of each, the
+vegetative, animal and speaking souls, human knowledge, the way of faith, and
+the purpose of all things. Part Two turns inward. It begins with the souls of
+Israel, then treats the fear and love of God, the commandments and good deeds,
+the nature of prophecy and how to recognise it, and the attainment of the holy
+spirit.
+
 ## Why it matters
 
 *Sefer HaBris* was a bestseller in Hebrew, reprinted many times, and for a great

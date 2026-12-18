@@ -42,6 +42,26 @@ four *Apologiae* against the jurist Gianfrancesco Ponzinibio, who had argued tha
 the witches' flight was a dream and that the Inquisition had no jurisdiction over
 it.
 
+## Contents
+
+The *Quaestio* runs to thirty-three chapters. It opens with the case for the
+sceptics, that everything told of the *strigae* happens only in dreams by the
+devil's illusion, and with the brief of Pope Adrian VI against them. Spina then
+argues that demons can carry people over great distances, appear in human or
+animal form as incubi and succubi, and yet cannot truly change people into
+beasts; that what is reported of the *strigae* cannot happen only in dreams; and
+that it is proved by the judgements of the inquisitors, by sworn witnesses, by
+the experience of persons of rank and of common people, and by the cases of
+transformation into cats. He asks why God permits their gatherings, and spends
+six chapters on the *Canon Episcopi*, doubting its authority and limiting its
+reach. The last chapters answer the opening arguments one by one: the legend of
+Saint Germanus, the ointment, the sleeper's body seen lying at home while the
+*striga* is at the gathering, the delusion of the cats, and the pact to kill
+children. The *Tractatus de praeeminentia* argues that theology outranks every
+other science and that neither civil nor canon law can decide a theological
+question such as this one; the four *Apologiae* press the case against
+Ponzinibio.
+
 ## Why it matters
 
 Spina's reply to Ponzinibio is one of the fiercest exchanges of the Italian

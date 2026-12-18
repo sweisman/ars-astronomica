@@ -56,6 +56,22 @@ care, then determines a chain of triangles by angle alone, carrying the known
 length across the whole network by trigonometry. The Dutch landscape, flat and
 studded with church towers, was almost purpose-built for it.
 
+## Contents
+
+Book I (twenty chapters) runs through the shape and place of the Earth, the
+land-surveyors' methods and the uncertainty of ancient longitudes and latitudes;
+Eratosthenes' measurement between Alexandria and Syene and a close re-examination
+of his observations; Hipparchus; the method of Posidonius, with Canopus as seen
+from Rhodes, and his error in the distances between Rhodes and Alexandria;
+Ptolemy; and the geodesy of the Arabs. Book II (seventeen chapters) fixes the
+ancient feet, stadia and Roman miles against the Rhineland foot; lays out the
+baseline on the open fields near Leiden; climbs the towers for the angles and
+works the triangulation in some thirty problems, among them the distance from
+Leiden to The Hague; joins the network to the elevation of the pole; and from
+the size of the whole Earth, its surface and its solid content, derives the
+length of a degree on the meridian and on the parallels and the distances
+between places by latitude and longitude.
+
 ## Why it matters
 
 The title is a claim: Eratosthenes had measured the Earth in antiquity, and

@@ -61,6 +61,18 @@ sphere, and a treatise on the doctrine of sines, tangents and secants with the
 theory of plane and spherical triangles, accompanied by extensive numeric
 trigonometric tables.
 
+## Contents
+
+The Euclid runs to sixteen books: the plane geometry of Books I–IV, proportion
+in Books V–VI, the arithmetical Books VII–IX, the incommensurables of Book X,
+and the solid geometry of Books XI–XIII; then the supplementary Books XIV and
+XV on the regular solids, the first of them by Hypsicles, and a sixteenth, from
+François de Foix-Candale's treatise on the regular solids, followed by a
+summary of what Euclid treats in each of the fifteen. Theodosius' *Sphaerica*
+follows in three books. The trigonometry builds the doctrine of sines, then of
+tangents and secants, then the solution of plane triangles and of spherical
+triangles.
+
 ## Why it matters
 
 This is the volume the other four stand on. Renaissance astronomy is spherical

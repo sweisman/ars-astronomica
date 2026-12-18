@@ -42,6 +42,28 @@ books move outward through the planet's fires and waters to its metals, minerals
 fossils, poisons and subterranean creatures, and finally to alchemy and the
 transmutation of substances.
 
+## Contents
+
+The prefaces tell of Kircher's travels and his exploration of Vesuvius and the
+Sicilian islands. Book I, *Centrographicus*, treats the centre of gravity, the
+line of direction and the paradoxes of the Earth's centre. Book II, *Geocosmus*,
+describes the terrestrial globe, its mountains and their heights. Book III,
+*Hydrographicus*, covers the sea, its motions, the Mediterranean and the art of
+the tides. Book IV, *Pyrographicus*, turns to the central fire, Etna and the
+volcanoes of Sicily, and the cause of the winds. Book V treats lakes, springs and
+rivers, the differences of waters, the hydrometer, hot springs and the wonders
+of waters. Book VI is on the earth and its salts, niter, alum and vitriol, and
+Book VII on sand, gravel and the other earthy minerals, and the perpetual
+circulation of matter through the Earth. Book VIII is on stones and crystals, figured stones and
+fossils, asbestos and amber, and subterranean animals; Book IX on poisons,
+sulphur and the imperfect metals. Book X, *Metallurgia*, covers the mines and
+the diseases and remedies of miners, the divining rod and reports from working
+mines. Book XI, *Chymiotechnicus*, sets out chemistry, exposes sophistical
+alchemy and adds a jurist's question on whether chemical gold is lawful. Book XII is on the universal
+seed of things, the spontaneous generation of insects, distillation, and the
+workshops of the arts: assaying by weight, glassmaking, fireworks and the
+secrets of the goldsmiths.
+
 The book is famous for its engravings, above all the cross-section of a globe
 threaded with fire and burning at its core — one of the most reproduced images
 in the history of the earth sciences, and the picture most people carry of what

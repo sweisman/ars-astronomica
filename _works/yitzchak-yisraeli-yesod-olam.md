@@ -44,12 +44,29 @@ how the calendar is computed, but why those computations are the right ones —
 what model of the heavens they presuppose, and what geometry that model in
 turn requires. The manuscript opens with the author's verse preface.
 
+## Contents
+
+After the verse preface and a prose introduction, the first treatise is the
+mathematical groundwork: lines, angles and figures taught lesson by lesson,
+then the inquiries of spherical trigonometry. The second and third treatises
+build the heavens: the order of the spheres, the declination of the Sun and the
+length of the day, the nodes, eccentrics and epicycles, the motions of Sun and
+Moon, equal and seasonal hours, eclipses, and why the same moment falls at
+different hours in different cities. The fourth treatise is the calendar, in
+nineteen chapters: the mean and true Sun, the lunar equation, the molad, the
+postponements, the nineteen-year cycle and its intercalated years, the gates
+that fix the order of the year, the seasons (*tequfot*) by mean and by true
+reckoning, the festivals, and the years of the world. The fifth treatise gives
+the astronomical tables and their use, chiefly for computing eclipses, and the
+manuscript ends with the tables themselves: months and years, the seasons,
+solar and lunar corrections, and the longitudes and latitudes of cities.
+
 ## Why it matters
 
 Toledo in this period was where Arabic, Latin and Hebrew learning met, and
 Yisraeli writes as an inheritor of all three. The book became a standard reference
 for later Hebrew writers on the calendar, and it is the natural companion to bar
-Ḥiyya's *Sefer HaIbbur* two centuries earlier — where bar Ḥiyya established the
+Ḥiyya's [*Sefer HaIbbur*](/works/avraham-bar-hiyya-ha-nasi-sefer-haibbur/) two centuries earlier — where bar Ḥiyya established the
 discipline, Yisraeli gives it its most complete medieval statement.
 
 ## About this edition

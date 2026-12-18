@@ -76,6 +76,20 @@ armillae of one and a half circles.
 The book also tours the observatories themselves: Uraniborg, and the half-buried
 Stjerneborg, sunk into the ground so that wind could not shake the instruments.
 
+## Contents
+
+After the preface to Rudolf II come the engraved instruments, each with its
+construction and use, from the lesser gilt quadrant to the great quadrant Brahe
+had built near Augsburg twenty-six years before. A brief notice follows of
+instruments not yet engraved: the bifurcated sextant, a large semicircle for
+greater distances, the astronomical radius and ring, a portable armilla and the
+astrolabe; then the great brass globe on which the star positions were marked.
+Brahe next gives an account of what he had achieved in astronomy and still meant
+to do, with copies of letters. The appendix, on buildings suited to observation,
+explains Uraniborg and its principal house, Stjerneborg and the topography of
+Hven, and ends with a supplement on dividing the instruments' scales and on
+their sights.
+
 ## Why it matters
 
 Brahe's accuracy is the foundation the seventeenth century built on — Kepler's

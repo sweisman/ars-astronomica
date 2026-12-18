@@ -57,6 +57,23 @@ hour-line positions. The volume closes with a description of an instrument for
 drawing the lines mechanically, so that a dial could be laid out without
 recomputing its geometry from scratch.
 
+## Contents
+
+Book I treats timepieces in general and the horizontal dial. Book II covers
+vertical and polar dials, and Book III dials declining from the vertical and
+inclined to the horizon. Book IV carries the same dials to the right sphere at
+the equator, to the pole, and to the antipodes, where the order of the hours is
+reversed. Book V computes tables from which any kind of hour can be drawn on any
+plane without a thicket of construction lines. Book VI sets out, more plainly
+than its sources, the method of describing dials that Federico Commandino drew
+from Ptolemy's *Analemma*. Book VII gathers the rules for every kind of dial
+without their demonstrations, for the working dial-maker, and Book VIII treats
+portable travellers' dials, universal ones first. After the index come the
+instrument for drawing dials, and the *Horologiorum Nova Descriptio*, a shorter
+new method with twenty-four tables and practical exercises: astronomical hours
+from noon and midnight, Italian and Babylonian hours from sunset and sunrise,
+and the arcs of the signs on a declining dial.
+
 ## Why it matters
 
 Sundials were the period's public clocks, and putting one on an arbitrary wall

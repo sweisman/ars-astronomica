@@ -30,7 +30,7 @@ jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Book\",\"
 ---
 
 A complete medieval system of mathematical astronomy, formally Book V, Part 1
-of the *Wars of the Lord*. Across 136 chapters it sets out solar and lunar theory,
+of the [*Wars of the Lord*](/works/levi-ben-gershom-milchamot-hashem/). Across 136 chapters it sets out solar and lunar theory,
 eclipses, the motions of the planets, and the fixed stars, grounded throughout in
 its author's own instruments and observations.
 

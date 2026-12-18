@@ -47,6 +47,26 @@ Moon, eclipses, the fixed stars and the five planets. It opens with Riccioli's
 preface, his indexes, and a double chronicle of the astronomers who came before
 him.
 
+## Contents
+
+The preface, in seven articles, surveys what recent astronomy still lacks and
+the errors of earlier astronomers, and sets out the plan of the work. Indexes of
+the theological and physical matters follow, then the double chronicle of
+astronomers, by date and alphabetically. Book I gives the elements of the
+sphere. Book II is the Earth: its shape, its place at the centre and its
+immobility, gravity, its size by a new twofold method with a table of earlier
+estimates, the distance of the horizon, the heights of mountains, and springs
+and rivers. Book III is the Sun. Book IV is the Moon: its substance, its phases
+and their problems, its light and secondary light, the selenography with its
+map, the lunar mountains and valleys, and the libration. Book V treats eclipses
+of the Moon and Sun. Book VI is the fixed stars: their substance, light and
+twinkling, the zodiacal, northern and southern constellations, with the Pole
+Star and twelve new southern constellations, their number, their distance and
+parallax, refraction, and their apparent and true magnitudes. Book VII takes the
+five lesser planets: in general, the motions in longitude of Saturn, Jupiter
+and Mars and then of Venus and Mercury, and their behaviour in latitude, in
+longitude and in distance.
+
 ## Why it matters
 
 This part contains the map of the Moon that Riccioli drew with his colleague

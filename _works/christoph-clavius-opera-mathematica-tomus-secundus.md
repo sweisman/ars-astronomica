@@ -60,6 +60,19 @@ fractions, proportion, the rule of three, roots, worked through many numeric
 examples. The *Algebra* presents the cossist symbolic method — the
 *res*, *census* and *cubus* unknowns — for solving equations.
 
+## Contents
+
+Beyond the surveying, the later books of the *Geometria Practica* measure
+curved figures: Archimedes' measurement of the circle, the circumference from
+the diameter, segments of the circle, the surface of the sphere and its
+segments, the spheroid and the parabolic and hyperbolic conoids, cones and
+cylinders, casks, and wholly irregular bodies, with the extraction of square
+and cube roots. The *Epitome of Practical Arithmetic* runs from numeration
+through the four operations, fractions, the direct, inverse and compound rules
+of three, the rule of partnership and progressions. The *Algebra*, after a proem
+on its excellence, works through roots and irrational numbers, binomials and
+apotomes, and closes with riddles of abstract numbers to be solved by equation.
+
 ## Why it matters
 
 The Jesuit colleges were among the most systematic mathematical educators in

@@ -68,8 +68,8 @@ which the rest of the Hebrew calendrical tradition in this corpus stands.
 ## About this edition
 
 The printed volume carries an editor's apparatus alongside the text: an
-introduction, a life of the author surveying his other works — *Tsurat ha-Arets*,
-*Cheshbon Mahalechot ha-Kochavim*, the *Luchot ha-Nasi* tables, *Hegyon
+introduction, a life of the author surveying his other works — [*Tsurat ha-Arets*](/works/avraham-bar-hiyya-ha-nasi-sefer-tsurat-haarets/),
+[*Cheshbon Mahalechot ha-Kochavim*](/works/avraham-bar-hiyya-ha-nasi-cheshbon-mahalechot-hakochavim/), the *Luchot ha-Nasi* tables, *Hegyon
 ha-Nefesh* and *Megillat ha-Megalleh* — and explanatory notes, including the
 editor's own attempt at a difficult dictum in the ninth gate of the second
 discourse, addressed to bar Ḥiyya directly.

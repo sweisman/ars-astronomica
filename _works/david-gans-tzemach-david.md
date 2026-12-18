@@ -51,6 +51,20 @@ Rudolph. Its preface — a defense of the value of studying secular history — 
 passage the book is best known for, and an early and unusually direct statement
 of Jewish openness to knowledge from outside the tradition.
 
+## Contents
+
+After the preface, Part One runs from Creation through the patriarchs, the
+judges and kings of Israel and the Second Temple, with a section on the kings of
+the house of Herod, then the Tannaim from Rabbi Judah the Prince onward, the
+Amoraim, Savoraim and Geonim, and the rabbis of Spain, France, Germany and
+Poland down to Gans's own day, closing with an index of names. Part Two, after
+its introduction on the eras by which the nations count, follows the four
+kingdoms of Daniel: the ancient kingdoms of Egypt and Babylon to Belshazzar's
+feast, Persia, Greece and Rome, then the emperors, popes, kings and wars of
+Europe, plagues and earthquakes, discoveries and new diseases, to the reign of
+Rudolph II, with its own chronological index. This Warsaw edition adds
+supplements for the sixth millennium from 1467 onward and new additions to 1871.
+
 ## Why it matters
 
 *Tzemach David* was the first history book printed in Hebrew, at Prague in 1592,

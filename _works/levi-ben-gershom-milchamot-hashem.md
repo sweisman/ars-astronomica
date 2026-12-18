@@ -46,10 +46,27 @@ knows individual future events, divine providence, the heavens and their movers,
 and the creation of the world.
 
 The fifth treatise is where this book meets the rest of the corpus. Its first part is a
-complete system of mathematical astronomy — *Sefer HaTechunah*, translated
+complete system of mathematical astronomy — [*Sefer HaTechunah*](/works/levi-ben-gershom-sefer-hatechunah/), translated
 separately here — because for Gersonides the question of the heavens and their
 movers could not be settled philosophically without first establishing, by
 observation, how the heavens actually move.
+
+## Contents
+
+The first treatise, on the soul, sets the views of Alexander of Aphrodisias,
+Themistius, Averroes and others on the material intellect and its conjunction
+with the Active Intellect against Gersonides' own, and asks in what human
+felicity and immortality consist. The second treats prophecy, dreams and
+divination, and the grades of prophecy; the third, whether God knows particular
+things; the fourth, divine providence and why the righteous suffer. The fifth,
+on the heavenly bodies, their movers and their order beneath God, here gives
+only the note that its astronomical first part is a great book in its own
+right; it continues with the causes of what is found in the heavens and the
+nature of their movers. The sixth, on the creation of the world, argues that
+the world was created yet not from absolute nothing, examines Aristotle on time,
+motion and the eternity of the world, and then reads the account of Creation in
+Genesis and asks how signs and miracles come about, who performs them and how a
+prophet is tested.
 
 ## Why it matters
 

@@ -45,6 +45,21 @@ letters: it is an early Hebrew witness to logarithms, then barely fifteen years 
 any language, and it engages post-Copernican astronomy directly rather than at
 second hand — Delmedigo had studied at Padua, where he attended Galileo.
 
+## Contents
+
+The volume opens with the life of the author and the approbations of the rabbis
+of Venice. The twelve springs begin with the resolution of triangles, plane and
+spherical, and how to test them against faulty instruments, and the seventy
+minor questions follow as worked problems. After the author's preface come the
+appended treatises. *Sod HaYesod* (The Secret of the Foundation) treats the
+solution of spherical triangles, starting from the principles Isaac Israeli took
+in *Yesod Olam* from Jabir ibn Aflah, and sets out its problems as "stones" and
+"corners". *Chukos Shamayim* (Statutes of Heaven) is a commentary on the
+*Almagest* with Ptolemy's worked examples. *Gevurat Yah* (The Mighty Acts of the
+Lord) is on measuring figures, the circle among them. *Ma'ayan Chatum* (The
+Sealed Spring), the fifth part, is a collection of mathematical paradoxes,
+beginning with how the part can be greater than the whole.
+
 ## Why it matters
 
 *Sefer Elim* is the clearest evidence that the scientific revolution was being read

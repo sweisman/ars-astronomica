@@ -65,7 +65,7 @@ compared results.
 Running through them is the argument Brahe pressed hardest against
 Copernicanism: that a moving Earth would require the fixed stars to lie at such
 distances that, given their apparent sizes, they would have to be impossibly vast.
-The same reasoning appears in Riccioli's *Astronomia Reformata* two generations
+The same reasoning appears in Riccioli's [*Astronomia Reformata*](/works/giovanni-battista-riccioli-astronomia-reformata/) two generations
 later, and it was a serious objection — it dissolved only when telescopic optics
 were understood well enough to show that the measured stellar discs were
 artifacts of the instrument.
@@ -74,6 +74,22 @@ What makes the letters valuable is that they are unpolished. Positions are stake
 out, conceded, and revised; instruments are praised and criticized; the tone runs
 from collegial to combative and back. This is the argument before it hardened into
 published doctrine.
+
+## Contents
+
+The volume is dedicated to Wilhelm's son, Landgrave Moritz, and opens with a
+general preface to all the planned books of letters and a sample letter from
+Heinrich Rantzau. The letters then run in sequence between Brahe, Wilhelm and
+Rothmann, Wilhelm's in German with Latin versions beside them. They carry
+observations of comets, tables comparing the places, distances and meridian
+altitudes of fixed stars as measured at Hven and at Kassel, and the long debate
+with Rothmann over the Tychonic and Copernican systems, the solid spheres,
+refraction and the nature of the heavens, with Brahe's notes to the reader on
+the letters he chose to print. Brahe's description of his instruments follows,
+room by room through Uraniborg and down into the crypts of Stjerneborg, with the
+plans of the castle and the observatory and a map of Hven. The book closes with
+letters exchanged with Moritz, a last letter to Rothmann, and Brahe's memorial
+verses for Wilhelm.
 
 ## Why it matters
 

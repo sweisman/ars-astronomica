@@ -51,7 +51,7 @@ Comtino taught Karaite as well as Rabbanite students, which is unusual enough to
 say something about how mathematics functioned in fifteenth-century
 Constantinople: it was common ground between communities that disagreed
 sharply about much else. The same crossing appears elsewhere in this corpus —
-Delmedigo's *Sefer Elim* is a reply to the Karaite Zerah ben Nathan — and
+Delmedigo's [*Sefer Elim*](/works/joseph-solomon-delmedigo-sefer-elim/) is a reply to the Karaite Zerah ben Nathan — and
 suggests the sciences were where these conversations could happen.
 
 The pairing of arithmetic with practical geometry in one volume is also
@@ -62,7 +62,7 @@ city, was writing in as well.
 ## About this edition
 
 The translated witness is BnF Hébreu 1031, folios 26r–65r — the same anthology
-that preserves ibn al-Aḥdab's *Keli Ḥemda* and ibn Tibbon's *Roba' Yisrael*.
+that preserves ibn al-Aḥdab's [*Keli Ḥemda*](/works/isaac-ibn-al-ahdab-keli-hemda/) and ibn Tibbon's [*Roba' Yisrael*](/works/jacob-ben-machir-ibn-tibbon-roba-yisrael/).
 
 ## From the translation
 

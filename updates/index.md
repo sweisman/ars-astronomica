@@ -9,6 +9,14 @@ permalink: /updates/
 
 # Updates
 
+**2026-12-21**
+
+- Added the *Homocentrica* (Girolamo Fracastoro, 1538), which explains the motions of the heavens with spheres that all share the earth's centre, without eccentrics or epicycles, together with his *De causis criticorum dierum*.
+- Added Pierre Gassendi's *De Motu Impresso a Motore Translato* (1642), two letters on the stones dropped from the mast of a moving galley at Marseille, and what they mean for the motion of the Earth.
+- Added Willebrord Snellius's *Doctrinae Triangulorum Canonicae* (1627), his textbook of trigonometry, published after his death by Martinus Hortensius.
+- Added the Paris Observatory's *Observations* for 1859 (Urbain Le Verrier, 1861), the French counterpart of the Greenwich volume for the same year.
+- New author pages for Fracastoro and Le Verrier.
+
 **2026-12-17**
 
 - Added the *De Scientia Stellarum* of al-Battānī (d. 929), the astronomical handbook that corrected Ptolemy from new observations and, in Latin as "Albategnius", was cited from Regiomontanus to Copernicus.
@@ -21,12 +29,12 @@ permalink: /updates/
 - Added the *Tiphys Batavus* (Willebrord Snellius, 1624), the mathematics of navigation, and the book that named the rhumb line *loxodromia*.
 - Added Robert Main's paper *On the Value of the Constant of Aberration* (1861), from eight years of Greenwich observations of γ Draconis, as a transcription of the English original.
 
+<!-- The most recent entries live in the README and are spliced in above
+     this archive by publish.py. Age an entry out by moving it here. -->
+
 **2026-11-27**
 
 - Added *De Opere Dei Creationis* (Helisaeus Roeslin, 1597): a complete account of the created world in numbered theses, closing with the systems of Ptolemy, Copernicus, Ursus and Tycho set beside the author's own.
-
-<!-- The most recent entries live in the README and are spliced in above
-     this archive by publish.py. Age an entry out by moving it here. -->
 
 **2026-11-20**
 

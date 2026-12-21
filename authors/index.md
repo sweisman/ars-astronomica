@@ -2,16 +2,16 @@
 layout: default
 title: "Authors"
 seo_title: "Authors in English Translation | Ars Astronomica"
-description: "The 38 authors in the Ars Astronomica corpus, each with a short life and their works in English translation."
+description: "The 40 authors in the Ars Astronomica corpus, each with a short life and their works in English translation."
 seo:
   type: WebPage
 permalink: /authors/
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/\",\"name\":\"Authors\",\"description\":\"The 38 authors in the Ars Astronomica corpus, each with a short life and their works in English translation.\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/\",\"name\":\"Authors\",\"description\":\"The 40 authors in the Ars Astronomica corpus, each with a short life and their works in English translation.\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"}]}]}"
 ---
 
 # Authors
 
-The 38 authors whose works are in the corpus. [Browse by work instead](/works/).
+The 40 authors whose works are in the corpus. [Browse by work instead](/works/).
 
 - **[al-Battānī](/authors/al-battani/)** (d. 929). Harran-born astronomer at al-Raqqa whose zīj corrected Ptolemy and, as Albategnius, became a standard authority of Latin astronomy. 1 work.
 - **[Athanasius Kircher](/authors/athanasius-kircher/)** (1602–1680). German Jesuit polymath in Rome whose illustrated folios ranged from magnetism and music to Egypt, China and the interior of the Earth. 1 work.
@@ -27,6 +27,7 @@ The 38 authors whose works are in the corpus. [Browse by work instead](/works/).
 - **[Ernesto Bozzano](/authors/ernesto-bozzano/)** (1862–1943). Italian psychical researcher of Genoa who spent fifty years collecting and classifying reported cases. 1 work.
 - **[George Biddell Airy](/authors/george-biddell-airy/)** (1801–1892). Astronomer Royal from 1835 to 1881, who reorganised the Royal Observatory, Greenwich, and its published annual observations. 1 work.
 - **[Giovanni Battista Riccioli](/authors/giovanni-battista-riccioli/)** (1598–1671). Jesuit astronomer of Bologna whose New Almagest weighed every argument about the Earth's motion and named the craters of the Moon. 3 works.
+- **[Girolamo Fracastoro](/authors/girolamo-fracastoro/)** (c. 1478–1553). Physician and poet of Verona, author of the poem Syphilis and De contagione, who tried to rebuild astronomy on spheres sharing the earth's centre. 1 work.
 - **[Govaert Wendelen](/authors/govaert-wendelen/)** (1580–1667). Flemish priest and astronomer, a careful observer who corresponded with Riccioli, Gassendi and Mersenne. 3 works.
 - **[Helisaeus Roeslin](/authors/helisaeus-roeslin/)** (1545–1616). Physician and astrologer in Alsace who set the rival systems of the world side by side in 1597 and added a geo-heliocentric one of his own. 1 work.
 - **[R. Immanuel Bonfils](/authors/immanuel-bonfils/)** (c. 1300–1377). Astronomer of Tarascon in Provence whose Six Wings were used across the Jewish world and translated into Latin and Greek. 1 work.
@@ -44,10 +45,11 @@ The 38 authors whose works are in the corpus. [Browse by work instead](/works/).
 - **[Nicolas Jacquier](/authors/nicolas-jacquier/)** (d. 1472). Dominican inquisitor who wrote the first sustained defence of the reality of the witches' sabbath. 1 work.
 - **[Nicolaus Reimers Ursus](/authors/nicolaus-reimers-ursus/)** (1551–1600). Self-taught mathematician from Dithmarschen, imperial mathematician to Rudolf II, and Tycho Brahe's bitterest rival. 1 work.
 - **[Pedro Nunes](/authors/pedro-nunes/)** (1502–1578). Royal cosmographer of Portugal and the leading mathematician of the age of discoveries, who founded the mathematics of navigation. 1 work.
-- **[Pierre Gassendi](/authors/pierre-gassendi/)** (1592–1655). French priest, philosopher and astronomer who revived the atomism of Epicurus and was the first to observe a transit of Mercury. 2 works.
+- **[Pierre Gassendi](/authors/pierre-gassendi/)** (1592–1655). French priest, philosopher and astronomer who revived the atomism of Epicurus and was the first to observe a transit of Mercury. 3 works.
 - **[R. Pinchas Eliyahu Hurwitz](/authors/pinchas-eliyahu-hurwitz/)** (1765–1821). Kabbalist from Vilna whose Sefer HaBris brought Enlightenment science to traditional Hebrew readers across Europe. 1 work.
 - **[Robert Main](/authors/robert-main/)** (1808–1878). Greenwich astronomer, First Assistant to George Airy and later Radcliffe Observer at Oxford. 1 work.
 - **[Thomas Erastus](/authors/thomas-erastus/)** (1524–1583). Swiss physician and theologian, professor of medicine at Heidelberg, opponent of Paracelsus, and the source of the word Erastianism. 1 work.
 - **[Tycho Brahe](/authors/tycho-brahe/)** (1546–1601). Danish nobleman whose island observatory produced the most accurate observations made before the telescope. 9 works.
-- **[Willebrord Snellius](/authors/willebrord-snellius/)** (1580–1626). Leiden professor of mathematics who measured the Earth by triangulation and found the law of refraction. 3 works.
+- **[Urbain Le Verrier](/authors/urbain-le-verrier/)** (1811–1877). French astronomer who predicted the position of Neptune in 1846 and directed the Paris Observatory from 1854. 1 work.
+- **[Willebrord Snellius](/authors/willebrord-snellius/)** (1580–1626). Leiden professor of mathematics who measured the Earth by triangulation and found the law of refraction. 4 works.
 - **[R. Yitzchak Yisraeli](/authors/yitzchak-yisraeli/)** (fl. c. 1310). Astronomer of Toledo and student of the Rosh, whose Yesod Olam grounds the Hebrew calendar in mathematical astronomy. 1 work.

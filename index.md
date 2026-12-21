@@ -12,7 +12,7 @@ A scholarly imprint producing first English translations of historical Hebrew an
 
 These texts span centuries, and most have never appeared in English. One -- Gersonides' 136-chapter mathematical astronomy -- was never printed and survives only in manuscript. They cite and answer one another, addressing the same cosmological questions, yet until now no one could read them side by side in a single language.
 
-**[Browse all 68 works](/works/)** · **[Browse the 38 authors](/authors/)** · **[Browse by subject](/topics/)**
+**[Browse all 72 works](/works/)** · **[Browse the 40 authors](/authors/)** · **[Browse by subject](/topics/)**
 
 ## Highlights
 
@@ -35,6 +35,14 @@ These are **reading-grade** editions: complete and accurate in substance, good e
 
 ## Updates
 
+**2026-12-21**
+
+- Added the *Homocentrica* (Girolamo Fracastoro, 1538), which explains the motions of the heavens with spheres that all share the earth's centre, without eccentrics or epicycles, together with his *De causis criticorum dierum*.
+- Added Pierre Gassendi's *De Motu Impresso a Motore Translato* (1642), two letters on the stones dropped from the mast of a moving galley at Marseille, and what they mean for the motion of the Earth.
+- Added Willebrord Snellius's *Doctrinae Triangulorum Canonicae* (1627), his textbook of trigonometry, published after his death by Martinus Hortensius.
+- Added the Paris Observatory's *Observations* for 1859 (Urbain Le Verrier, 1861), the French counterpart of the Greenwich volume for the same year.
+- New author pages for Fracastoro and Le Verrier.
+
 **2026-12-17**
 
 - Added the *De Scientia Stellarum* of al-Battānī (d. 929), the astronomical handbook that corrected Ptolemy from new observations and, in Latin as "Albategnius", was cited from Regiomontanus to Copernicus.
@@ -46,10 +54,6 @@ These are **reading-grade** editions: complete and accurate in substance, good e
 - Added the second part of Johannes Hevelius's *Machina Coelestis* (1679), the observations themselves, in a book a fire made one of the rarest in the history of astronomy.
 - Added the *Tiphys Batavus* (Willebrord Snellius, 1624), the mathematics of navigation, and the book that named the rhumb line *loxodromia*.
 - Added Robert Main's paper *On the Value of the Constant of Aberration* (1861), from eight years of Greenwich observations of γ Draconis, as a transcription of the English original.
-
-**2026-11-27**
-
-- Added *De Opere Dei Creationis* (Helisaeus Roeslin, 1597): a complete account of the created world in numbered theses, closing with the systems of Ptolemy, Copernicus, Ursus and Tycho set beside the author's own.
 
 [Earlier updates](https://arsastronomica.com/updates/)
 

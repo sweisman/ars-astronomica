@@ -21,7 +21,7 @@ topics:
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Longomontanus_Astronomia_Danica_Footnotes.pdf"
 grade: "citation"
-grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Internet Archive — astronomiadanica00long"
 source_url: "https://archive.org/details/astronomiadanica00long"
 citation_meta:

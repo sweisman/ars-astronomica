@@ -21,7 +21,8 @@ topics:
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Keli_Hemda_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Gallica / BnF — Hébreu 1031, ff. 208r–215v"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b10539303j"
 more_by_author:

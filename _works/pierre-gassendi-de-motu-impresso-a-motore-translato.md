@@ -20,7 +20,8 @@ topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Pierre_Gassendi_De_Motu_Impresso_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Österreichische Nationalbibliothek ABO +Z183249503"
 source_url: "https://data.onb.ac.at/ABO/%2BZ183249503"
 more_by_author:

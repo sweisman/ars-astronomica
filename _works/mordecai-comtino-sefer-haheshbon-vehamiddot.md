@@ -21,7 +21,8 @@ topics:
 redirect_from:
   - "/works/mordecai-comtino-sefer-ha-heshbon-ve-ha-middot/"
 footnotes: "https://books.arsastronomica.com/Mordecai_Comtino_Sefer_HaHeshbon_VeHaMiddot_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Gallica / BnF — Hébreu 1031, ff. 26r–65r"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b10539303j"
 citation_meta:

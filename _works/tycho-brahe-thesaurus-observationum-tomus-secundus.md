@@ -19,7 +19,8 @@ topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Thesaurus_Observationum_Tomus_Secundus_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Internet Archive — operaomniaedidit11brahuoft"
 source_url: "https://archive.org/details/operaomniaedidit11brahuoft"
 more_by_author:

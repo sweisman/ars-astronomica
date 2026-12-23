@@ -4,7 +4,7 @@ A scholarly imprint producing first English translations of historical Hebrew an
 
 These texts span centuries, and most have never appeared in English. One -- Gersonides' 136-chapter mathematical astronomy -- was never printed and survives only in manuscript. They cite and answer one another, addressing the same cosmological questions, yet until now no one could read them side by side in a single language.
 
-**[Browse all 72 works](https://arsastronomica.com/works/)** · **[Browse the 40 authors](https://arsastronomica.com/authors/)** · **[Browse by subject](https://arsastronomica.com/topics/)**
+**[Browse all 74 works](https://arsastronomica.com/works/)** · **[Browse the 42 authors](https://arsastronomica.com/authors/)** · **[Browse by subject](https://arsastronomica.com/topics/)**
 
 ## Highlights
 
@@ -21,11 +21,18 @@ These texts span centuries, and most have never appeared in English. One -- Gers
 
 Every text is translated in full into fluent modern English -- nothing dropped, summarized, or invented -- with technical vocabulary anchored to its modern equivalents and mathematical content reproduced cell by cell and degree by degree. The PDFs are prepublication texts; the diagrams are still in progress.
 
-These are **reading-grade** editions: complete and accurate in substance, good enough to work from and to read for pleasure, but not yet line-by-line verified against the printed page to the standard a scholar should cite. Eight works are further along: *Be'er HaGolah*, *Nechmad VeNa'im*, *Astronomia Reformata*, *Sefer HaTechunah*, *Astronomiae Instauratae Progymnasmata*, *De Mundi Aetherei Recentioribus Phaenomenis*, *Rosa Ursina sive Sol* and *Astronomia Danica* have been read complete against their sources and are **citation grade**. Quality is measured rather than asserted -- about one defect per thousand words on good Latin print, and some nine thousand numerals verified across Clavius's tables with essentially no misreadings.
+Every work is published at one of three grades. **Reading grade** is a complete, readable translation, good enough to work from and to read for pleasure; check the original before quoting a number, a name or an exact phrase. **Citation grade** adds a clause-by-clause comparison of the whole translation with a transcription of the page, and is suitable for quotation with a page reference: nineteen works are there, each marked in the corpus. **Full citation grade** adds a complete second transcription by independent readers: the Vilna Gaon's *Ayil Meshulash* and Gemma Frisius's *Libellus de locorum describendorum ratione* are the first. Quality is measured rather than asserted -- about one defect per thousand words on good Latin print even at reading grade, and some nine thousand numerals verified across Clavius's tables with essentially no misreadings.
 
 [Read more about how the translations are made](https://arsastronomica.com/about/).
 
 ## Updates
+
+**2026-12-23**
+
+- Added *Ayil Meshulash* (the Gaon of Vilna, printed 1834), his treatise on geometry, found among his papers after his death.
+- Added the *Libellus de Locorum Describendorum Ratione* (Gemma Frisius, 1533), the first printed account of triangulation as a method of mapping.
+- New author pages for the Vilna Gaon and Gemma Frisius.
+- A new, stricter **full citation grade**, in which every page is transcribed a second time by independent readers; *Ayil Meshulash* and the *Libellus* are the first two works to reach it. Eleven more works are now marked citation grade, bringing that grade to nineteen. [What the grades mean](https://arsastronomica.com/about/#three-grades).
 
 **2026-12-21**
 
@@ -40,12 +47,6 @@ These are **reading-grade** editions: complete and accurate in substance, good e
 - Added the *De Scientia Stellarum* of al-Battānī (d. 929), the astronomical handbook that corrected Ptolemy from new observations and, in Latin as "Albategnius", was cited from Regiomontanus to Copernicus.
 - Added the *Megillat HaMegalleh* (Abraham bar Ḥiyya, 1120s), which asks when the redemption of Israel will come and reads its history twice, through Scripture and through the planetary conjunctions.
 - Added the Greenwich *Observations* for 1859 (George Biddell Airy, 1861), the Transit Circle and Reflex Zenith Tube sections, as a transcription of the English original.
-
-**2026-12-14**
-
-- Added the second part of Johannes Hevelius's *Machina Coelestis* (1679), the observations themselves, in a book a fire made one of the rarest in the history of astronomy.
-- Added the *Tiphys Batavus* (Willebrord Snellius, 1624), the mathematics of navigation, and the book that named the rhumb line *loxodromia*.
-- Added Robert Main's paper *On the Value of the Constant of Aberration* (1861), from eight years of Greenwich observations of γ Draconis, as a transcription of the English original.
 
 [Earlier updates](https://arsastronomica.com/updates/)
 

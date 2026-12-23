@@ -23,7 +23,7 @@ topics:
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Giovanni_Battista_Riccioli_Astronomia_Reformata_Footnotes.pdf"
 grade: "citation"
-grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "e-rara ETH-Bibliothek Zürich — title-info 141744"
 source_url: "https://www.e-rara.ch/zut/content/titleinfo/141744"
 more_by_author:

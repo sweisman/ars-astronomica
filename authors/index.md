@@ -2,16 +2,16 @@
 layout: default
 title: "Authors"
 seo_title: "Authors in English Translation | Ars Astronomica"
-description: "The 40 authors in the Ars Astronomica corpus, each with a short life and their works in English translation."
+description: "The 42 authors in the Ars Astronomica corpus, each with a short life and their works in English translation."
 seo:
   type: WebPage
 permalink: /authors/
-jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/\",\"name\":\"Authors\",\"description\":\"The 40 authors in the Ars Astronomica corpus, each with a short life and their works in English translation.\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"}]}]}"
+jsonld: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"url\":\"https://arsastronomica.com/authors/\",\"name\":\"Authors\",\"description\":\"The 42 authors in the Ars Astronomica corpus, each with a short life and their works in English translation.\"},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ars Astronomica\",\"item\":\"https://arsastronomica.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Authors\",\"item\":\"https://arsastronomica.com/authors/\"}]}]}"
 ---
 
 # Authors
 
-The 40 authors whose works are in the corpus. [Browse by work instead](/works/).
+The 42 authors whose works are in the corpus. [Browse by work instead](/works/).
 
 - **[al-Battānī](/authors/al-battani/)** (d. 929). Harran-born astronomer at al-Raqqa whose zīj corrected Ptolemy and, as Albategnius, became a standard authority of Latin astronomy. 1 work.
 - **[Athanasius Kircher](/authors/athanasius-kircher/)** (1602–1680). German Jesuit polymath in Rome whose illustrated folios ranged from magnetism and music to Egypt, China and the interior of the Earth. 1 work.
@@ -23,8 +23,10 @@ The 40 authors whose works are in the corpus. [Browse by work instead](/works/).
 - **[Christoph Scheiner](/authors/christoph-scheiner/)** (1573–1650). Jesuit astronomer who observed sunspots for two decades, showed that the Sun rotates, and disputed the discovery with Galileo. 2 works.
 - **[David Gans](/authors/david-gans/)** (1541–1613). Prague chronicler and astronomer, a student of the Maharal, who visited Tycho Brahe's observatory and described what he saw. 2 works.
 - **[David Origanus](/authors/david-origanus/)** (1558–1628). Professor of Greek and mathematics at Frankfurt an der Oder whose ephemerides were computed on both Tychonic and Copernican foundations. 1 work.
+- **[Elijah ben Solomon Zalman](/authors/elijah-ben-solomon-zalman/)** (1720–1797). The Gaon of Vilna, the towering rabbinic scholar of eighteenth-century Lithuania, who held that the sciences were needed to understand the Torah. 1 work.
 - **[R. Eliyahu Mizrahi](/authors/eliyahu-mizrahi/)** (c. 1455–1526). Chief rabbi of the Ottoman Empire, author of the standard supercommentary on Rashi, and one of the leading Jewish mathematicians of his age. 1 work.
 - **[Ernesto Bozzano](/authors/ernesto-bozzano/)** (1862–1943). Italian psychical researcher of Genoa who spent fifty years collecting and classifying reported cases. 1 work.
+- **[Gemma Frisius](/authors/gemma-frisius/)** (1508–1555). Mathematician, physician and instrument maker of Louvain, who first set out triangulation for mapping and proposed finding longitude with a clock. 1 work.
 - **[George Biddell Airy](/authors/george-biddell-airy/)** (1801–1892). Astronomer Royal from 1835 to 1881, who reorganised the Royal Observatory, Greenwich, and its published annual observations. 1 work.
 - **[Giovanni Battista Riccioli](/authors/giovanni-battista-riccioli/)** (1598–1671). Jesuit astronomer of Bologna whose New Almagest weighed every argument about the Earth's motion and named the craters of the Moon. 3 works.
 - **[Girolamo Fracastoro](/authors/girolamo-fracastoro/)** (c. 1478–1553). Physician and poet of Verona, author of the poem Syphilis and De contagione, who tried to rebuild astronomy on spheres sharing the earth's centre. 1 work.

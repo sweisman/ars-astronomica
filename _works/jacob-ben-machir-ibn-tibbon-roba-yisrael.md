@@ -22,7 +22,8 @@ topics:
   - title: "Medieval Hebrew Astronomy"
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Jacob_ben_Machir_ibn_Tibbon_Roba_Yisrael_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Gallica / BnF — Hébreu 1031, ff. 131r–147v"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b10539303j"
 citation_meta:

@@ -20,7 +20,8 @@ topics:
   - title: "Mathematics, Geometry and Measurement"
     url: "/topics/mathematics-and-geometry/"
 footnotes: "https://books.arsastronomica.com/Willebrord_Snellius_Doctrinae_Triangulorum_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Bayerische Staatsbibliothek, Munich — bsb10082845"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10082845"
 more_by_author:

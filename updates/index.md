@@ -9,6 +9,13 @@ permalink: /updates/
 
 # Updates
 
+**2026-12-23**
+
+- Added *Ayil Meshulash* (the Gaon of Vilna, printed 1834), his treatise on geometry, found among his papers after his death.
+- Added the *Libellus de Locorum Describendorum Ratione* (Gemma Frisius, 1533), the first printed account of triangulation as a method of mapping.
+- New author pages for the Vilna Gaon and Gemma Frisius.
+- A new, stricter **full citation grade**, in which every page is transcribed a second time by independent readers; *Ayil Meshulash* and the *Libellus* are the first two works to reach it. Eleven more works are now marked citation grade, bringing that grade to nineteen. [What the grades mean](https://arsastronomica.com/about/#three-grades).
+
 **2026-12-21**
 
 - Added the *Homocentrica* (Girolamo Fracastoro, 1538), which explains the motions of the heavens with spheres that all share the earth's centre, without eccentrics or epicycles, together with his *De causis criticorum dierum*.
@@ -23,14 +30,14 @@ permalink: /updates/
 - Added the *Megillat HaMegalleh* (Abraham bar Ḥiyya, 1120s), which asks when the redemption of Israel will come and reads its history twice, through Scripture and through the planetary conjunctions.
 - Added the Greenwich *Observations* for 1859 (George Biddell Airy, 1861), the Transit Circle and Reflex Zenith Tube sections, as a transcription of the English original.
 
+<!-- The most recent entries live in the README and are spliced in above
+     this archive by publish.py. Age an entry out by moving it here. -->
+
 **2026-12-14**
 
 - Added the second part of Johannes Hevelius's *Machina Coelestis* (1679), the observations themselves, in a book a fire made one of the rarest in the history of astronomy.
 - Added the *Tiphys Batavus* (Willebrord Snellius, 1624), the mathematics of navigation, and the book that named the rhumb line *loxodromia*.
 - Added Robert Main's paper *On the Value of the Constant of Aberration* (1861), from eight years of Greenwich observations of γ Draconis, as a transcription of the English original.
-
-<!-- The most recent entries live in the README and are spliced in above
-     this archive by publish.py. Age an entry out by moving it here. -->
 
 **2026-11-27**
 
@@ -66,19 +73,19 @@ permalink: /updates/
 
 **2026-09-08**
 
-- *Astronomiae Instauratae Progymnasmata* and *De Mundi Aetherei Recentioribus Phaenomenis* (Tycho Brahe), *Rosa Ursina sive Sol* (Christoph Scheiner) and *Astronomia Danica* (Longomontanus) are now citation grade, bringing to eight the works read complete against their sources. [What the grades mean](https://arsastronomica.com/about/#reading-grade-not-citation-grade).
+- *Astronomiae Instauratae Progymnasmata* and *De Mundi Aetherei Recentioribus Phaenomenis* (Tycho Brahe), *Rosa Ursina sive Sol* (Christoph Scheiner) and *Astronomia Danica* (Longomontanus) are now citation grade, bringing to eight the works read complete against their sources. [What the grades mean](https://arsastronomica.com/about/#three-grades).
 - Every work in the corpus has been reissued in a new page layout, carrying a pass of mechanical repairs across the translations.
 - *Astronomia Danica* is now dated from its first edition of 1622; the scan the translation follows is the revised second edition of 1640, as its edition note records.
 
 **2026-08-30**
 
 - Added *Sefer HaTechunah* (R. Chaim Vital, 1542-1620) -- his treatise on astronomy, from a manuscript written in a rabbinic hand in Damascus in the early seventeenth century, the city where its author spent his last two decades and within a generation of his death. It enters the corpus at **citation grade**, read complete against the manuscript rather than sampled.
-- *Nechmad VeNa'im* (David Gans) and *Astronomia Reformata* (Giovanni Battista Riccioli) are now citation grade, bringing to four the works read complete against their sources. [What the grades mean](https://arsastronomica.com/about/#reading-grade-not-citation-grade).
+- *Nechmad VeNa'im* (David Gans) and *Astronomia Reformata* (Giovanni Battista Riccioli) are now citation grade, bringing to four the works read complete against their sources. [What the grades mean](https://arsastronomica.com/about/#three-grades).
 - The rest of the corpus has been reissued, with small refinements applied across many works.
 
 **2026-08-13**
 
-- *Be'er HaGolah* (Maharal of Prague) is now citation grade, the first work in the corpus read complete against its source rather than sampled. 5,711 sentences were collated clause by clause against the Hebrew; the 38 defects found, four of them meaning-changing, are fixed. [What the grades mean](https://arsastronomica.com/about/#reading-grade-not-citation-grade).
+- *Be'er HaGolah* (Maharal of Prague) is now citation grade, the first work in the corpus read complete against its source rather than sampled. 5,711 sentences were collated clause by clause against the Hebrew; the 38 defects found, four of them meaning-changing, are fixed. [What the grades mean](https://arsastronomica.com/about/#three-grades).
 
 **2026-08-07**
 

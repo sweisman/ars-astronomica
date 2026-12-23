@@ -25,7 +25,7 @@ topics:
     url: "/topics/the-sun-and-sunspots/"
 footnotes: "https://books.arsastronomica.com/Christoph_Scheiner_Rosa_Ursina_sive_Sol_Footnotes.pdf"
 grade: "citation"
-grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb11348805"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb11348805"
 more_by_author:

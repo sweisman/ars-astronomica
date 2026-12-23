@@ -22,7 +22,8 @@ topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Helisaeus_Roeslin_De_Opere_Dei_Creationis_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Universitäts- und Landesbibliothek Sachsen-Anhalt, Halle Saale — shelfmark Ig 2800; urn:nbn:de:gbv:3:1-348324; doi:10.25673/opendata2-3379"
 source_url: "https://opendata2.uni-halle.de/handle/1516514412012/3381"
 citation_meta:

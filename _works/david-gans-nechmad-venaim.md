@@ -25,7 +25,7 @@ redirect_from:
   - "/works/david-gans-nechmad-ve-naim/"
 footnotes: "https://books.arsastronomica.com/David_Gans_Nechmad_VeNaim_Footnotes.pdf"
 grade: "citation"
-grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "National Library of Israel — Rosetta IE32709375, shelfmark 35 V 1770 catalog NNL_ALEPH990011964030205171"
 source_url: "https://www.nli.org.il/en/books/NNL_ALEPH990011964030205171/NLI"
 more_by_author:

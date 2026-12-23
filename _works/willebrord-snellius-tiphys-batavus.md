@@ -22,7 +22,8 @@ topics:
   - title: "Navigation and Geography"
     url: "/topics/navigation-and-geography/"
 footnotes: "https://books.arsastronomica.com/Willebrord_Snellius_Tiphys_Batavus_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Internet Archive A115061 — Biblioteca de la Universidad de Sevilla, Fondo Antiguo, shelfmark A 115/061"
 source_url: "https://archive.org/details/A115061"
 more_by_author:

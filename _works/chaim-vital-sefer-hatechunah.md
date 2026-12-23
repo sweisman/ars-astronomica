@@ -22,7 +22,7 @@ redirect_from:
   - "/works/chaim-vital-sefer-ha-techunah/"
 footnotes: "https://books.arsastronomica.com/Chaim_Vital_Sefer_HaTechunah_Footnotes.pdf"
 grade: "citation"
-grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Chester Beatty Library"
 source_url: "https://viewer.cbl.ie/viewer/image/Heb_762/5/LOG_0000/"
 citation_meta:

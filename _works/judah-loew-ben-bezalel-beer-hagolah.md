@@ -21,7 +21,7 @@ topics:
     url: "/topics/early-modern-hebrew-science/"
 footnotes: "https://books.arsastronomica.com/Judah_Loew_ben_Bezalel_Beer_HaGolah_Footnotes.pdf"
 grade: "citation"
-grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Sefaria — Be'er HaGolah"
 source_url: "https://www.sefaria.org/Be%27er_HaGolah"
 citation_meta:

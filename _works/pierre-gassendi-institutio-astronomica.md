@@ -20,7 +20,8 @@ topics:
   - title: "Astronomy After the Telescope"
     url: "/topics/seventeenth-century-astronomy/"
 footnotes: "https://books.arsastronomica.com/Pierre_Gassendi_Institutio_Astronomica_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Bayerische Staatsbibliothek / MDZ — bsb10049361 shelfmark 4 Astr.u. 64"
 source_url: "https://www.digitale-sammlungen.de/en/view/bsb10049361"
 more_by_author:

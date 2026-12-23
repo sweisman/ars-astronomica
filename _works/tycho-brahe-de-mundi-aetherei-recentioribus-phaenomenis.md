@@ -23,7 +23,7 @@ topics:
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_De_Mundi_Aetherei_Recentioribus_Phaenomenis_Footnotes.pdf"
 grade: "citation"
-grade_url: "https://arsastronomica.com/about/#reading-grade-not-citation-grade"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Internet Archive — bub_gb_2f-EqKxRN34C"
 source_url: "https://archive.org/details/bub_gb_2f-EqKxRN34C"
 more_by_author:

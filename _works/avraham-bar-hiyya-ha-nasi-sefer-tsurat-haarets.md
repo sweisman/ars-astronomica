@@ -112,6 +112,6 @@ includes its own note on how it was produced.
 
 ## From the translation
 
-> The proof of this is from the stars that begin to become visible at the eastern extremity: they appear as though emerging from beneath the earth, and as they grow distant from their place they rise [in the sky] and climb higher, increasing [their] elevation until they reach the middle of the firmament — at the highest point of [their] visibility to the eye. From there onward they appear to be descending and sinking, drawing nearer to the earth, until they reach the setting-point [נקודת מערב] at the west and are hidden by it. These are, in fact, the [same] stars that were [visible] beneath the earth, hidden from the eyes of men — they appeared not at all during the period in which they were [below], [whereas] they were visible above the earth; and afterward [the cycle] returns [שבים, "they return"].
+> This gate is divided into many arguments [לטעמי׳ / רבים] that hang one upon another, and I begin among them with the structure of the heavens. I say: all the wise men, the early ones and the later ones, who look into this wisdom have agreed with one mind that the firmament is like a ball, round on all its sides. The uppermost firmament, which covers all the firmaments that are beneath it, rolls and turns about in the way that a ball rolls, from east to west, and it carries round with it all the firmaments that are beneath it, once in every day.
 
 [Read the whole translation (PDF)](https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Sefer_Tsurat_HaArets.pdf)

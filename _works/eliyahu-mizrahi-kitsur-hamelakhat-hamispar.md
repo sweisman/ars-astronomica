@@ -13,7 +13,7 @@ description: "Arithmetic taught step by step by the chief rabbi of the Ottoman E
 seo_title: "Eliyahu Mizrahi’s Kitsur HaMelakhat HaMispar — English Translation"
 pdf: "https://books.arsastronomica.com/Eliyahu_Mizrahi_Kitsur_HaMelakhat_HaMispar.pdf"
 pdf_label: "Read the translation (PDF)"
-credit: "First complete English translation, by Scott Weisman"
+credit: "First English translation, by Scott Weisman"
 credit_url: "/about/#the-translator"
 aka: "Compendium of the Art of Number · Melekhet ha-Mispar · קיצור המלאכת המספר"
 topics:
@@ -95,8 +95,10 @@ ha-Arets*. It opens with Münster's address to the studious and fair-minded read
 
 ## From the translation
 
-> Know that, according to the masters of the [astronomical] science [ḥakhmei ha-tevunah], the parts of the celestial sphere — that is, the sphere of the zodiac (galgal ha-mazalot) — number twelve. They divided the sphere of the zodiac into twelve equal parts and named each part after the figure [tzurah] that lies beneath it: that is, the figures [constellations] composed of the fixed stars set within the sphere of the zodiac.
+> This gate makes known the way of knowing the 4 kinds of number, which are gathering, subtraction, multiplication and division, in the fractions of astronomy. And this gate is divided into four chapters. The first chapter makes known the gathering of the fractions of astronomy. The 2nd chapter makes known their multiplication. The third chapter makes known their subtraction. The fourth chapter makes known their division.
 >
-> They named the **first part** the sign of Aries [mazal Ṭaleh], because the figure beneath it has the form [תמונה] of a ram [ṭaleh], formed from the fixed stars joined together [into that figure] within the sphere of the zodiac. The **second part** they named the sign of Taurus [mazal Shor], because the figure beneath it has the form of a bull, [made up] of the fixed stars joined together.
+> Know that the sages of astronomy divided the smooth sphere that surrounds the sphere of the signs of the zodiac into 12 equal parts, and they called each part by the name of the image that is beneath that part, from among the images of the joining together of the standing stars that are marked in the sphere of the signs of the zodiac.
+>
+> And so the first part they called the sign Aries, because there is beneath it the likeness of an image of a ram, joined together from the joining of the stars that are marked in the sphere of the signs of the zodiac. And the second part they called the sign Taurus, because there is within it the likeness of an image of an ox, joined together from the gathering of the standing stars.
 
 [Read the whole translation (PDF)](https://books.arsastronomica.com/Eliyahu_Mizrahi_Kitsur_HaMelakhat_HaMispar.pdf)

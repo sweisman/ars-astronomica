@@ -25,11 +25,11 @@ Every work is published at one of three grades. A grade records how thoroughly t
 
 At every grade, what the page leaves in doubt is marked, not guessed. No grade is a promise that no error remains, and none means that a human scholar has reviewed every line. Where a point is critical, consult the original, which is linked from every work's page.
 
-Of the 74 works here, two are full citation grade: the Vilna Gaon's *Ayil Meshulash* and Gemma Frisius's *Libellus de locorum describendorum ratione*. Nineteen are citation grade, and each is marked in [the corpus](/works/). The rest are reading grade and are offered as nothing more.
+Of the 74 works here, two are full citation grade: the Vilna Gaon's *Ayil Meshulash* and Gemma Frisius's *Libellus de locorum describendorum ratione*. Twenty are citation grade, and each is marked in [the corpus](/works/). The rest are reading grade and are offered as nothing more.
 
 Eight of the citation-grade works were checked before the present method was settled, in a different way: each was read complete against its source, and a sample of whole pages was transcribed again independently and compared with the translation. They are the Maharal's *Be'er HaGolah*, David Gans's *Nechmad VeNa'im*, Riccioli's *Astronomia Reformata*, R. Chaim Vital's *Sefer HaTechunah*, Tycho Brahe's *Astronomiae Instauratae Progymnasmata* and *De Mundi Aetherei Recentioribus Phaenomenis*, Scheiner's *Rosa Ursina sive Sol* and Longomontanus's *Astronomia Danica*. The front matter of every PDF states which checks it received.
 
-Nine of the reading-grade works have had part of the stricter check, and their PDFs open with a note headed "This edition has been checked at citation grade." A stratified sample of each was re-read from the page by readers who had not seen the translation, and every disagreement in what a citing reader depends on -- figures, names, headings, whether a passage is there at all -- was settled before publication. As the note says, that is a claim about a sample. Without the clause-by-clause comparison of the whole book, they are listed here as reading grade.
+Eleven of the reading-grade works have had part of the stricter check, and their PDFs open with a note headed "This edition has been checked at citation grade." A stratified sample of each was re-read from the page by readers who had not seen the translation, and every disagreement in what a citing reader depends on -- figures, names, headings, whether a passage is there at all -- was settled before publication. As the note says, that is a claim about a sample. Without the clause-by-clause comparison of the whole book, they are listed here as reading grade.
 
 Grade matters because errors in machine-assisted translation do not show in the finished prose. A misread word can still yield fluent English, and a wrong reading reads as naturally as a right one. Fluency says little about reliability. What matters is how the translation was checked.
 
@@ -88,7 +88,7 @@ The four meaning-changing defects are the argument for reading everything rather
 
 That book was translated from a fully digitized Hebrew text rather than from page images, so none of its defects began as a misread scan. It measures something different from the table above: what survives translation when the source text is not in doubt.
 
-The result, at citation grade and above, is a text whose remaining uncertainties are written down rather than assumed absent. Twenty-one works have now reached that standard. The pipeline makes the first English text cheap enough that the final check is the affordable part.
+The result, at citation grade and above, is a text whose remaining uncertainties are written down rather than assumed absent. Twenty-two works have now reached that standard. The pipeline makes the first English text cheap enough that the final check is the affordable part.
 
 ## Fidelity and readability
 

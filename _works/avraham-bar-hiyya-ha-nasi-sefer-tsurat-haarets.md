@@ -103,12 +103,12 @@ Hebrew astronomy belongs to.
 ## About this edition
 
 The translation is made from the richly illustrated first printed edition (Basel,
-1546), which carries Latin notes by the Hebraist Sebastian Münster. That volume
-is bilingual — each work printed once in Hebrew, then again in Latin with the
-apparatus of Münster and Erasmus Oswald Schreckenfuchs — and only the
-Hebrew portion was translated, with Münster's facing annotations used as a
-parallel witness to resolve the difficult sixteenth-century type. The edition
-includes its own note on how it was produced.
+1546, printed by Heinrich Petri), from the copy digitized by the New York Public
+Library. That volume prints two works in Hebrew and then both again in Latin.
+The Hebrew part is translated here, together with the Latin letters and notes by
+the Hebraist Sebastian Münster that are printed with it. Its companion in the
+volume, Eliyahu Mizrahi's [*Kitsur HaMelakhat HaMispar*](/works/eliyahu-mizrahi-kitsur-hamelakhat-hamispar/),
+is issued separately. The edition includes its own note on how it was produced.
 
 ## From the translation
 

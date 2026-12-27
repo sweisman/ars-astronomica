@@ -9,6 +9,11 @@ permalink: /updates/
 
 # Updates
 
+**2026-12-27**
+
+- Added the first volume of John Flamsteed's *Historia Coelestis Britannica* (1725): the first Astronomer Royal's observations at Greenwich from 1675 to 1689, made with the sextant and micrometer, with the earlier observations of William Gascoigne and William Crabtree.
+- New author page for Flamsteed.
+
 **2026-12-23**
 
 - Added *Ayil Meshulash* (the Gaon of Vilna, printed 1834), his treatise on geometry, found among his papers after his death.
@@ -24,14 +29,14 @@ permalink: /updates/
 - Added the Paris Observatory's *Observations* for 1859 (Urbain Le Verrier, 1861), the French counterpart of the Greenwich volume for the same year.
 - New author pages for Fracastoro and Le Verrier.
 
+<!-- The most recent entries live in the README and are spliced in above
+     this archive by publish.py. Age an entry out by moving it here. -->
+
 **2026-12-17**
 
 - Added the *De Scientia Stellarum* of al-Battānī (d. 929), the astronomical handbook that corrected Ptolemy from new observations and, in Latin as "Albategnius", was cited from Regiomontanus to Copernicus.
 - Added the *Megillat HaMegalleh* (Abraham bar Ḥiyya, 1120s), which asks when the redemption of Israel will come and reads its history twice, through Scripture and through the planetary conjunctions.
 - Added the Greenwich *Observations* for 1859 (George Biddell Airy, 1861), the Transit Circle and Reflex Zenith Tube sections, as a transcription of the English original.
-
-<!-- The most recent entries live in the README and are spliced in above
-     this archive by publish.py. Age an entry out by moving it here. -->
 
 **2026-12-14**
 

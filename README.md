@@ -4,7 +4,7 @@ A scholarly imprint producing first English translations of historical Hebrew an
 
 These texts span centuries, and most have never appeared in English. One -- Gersonides' 136-chapter mathematical astronomy -- was never printed and survives only in manuscript. They cite and answer one another, addressing the same cosmological questions, yet until now no one could read them side by side in a single language.
 
-**[Browse all 74 works](https://arsastronomica.com/works/)** · **[Browse the 42 authors](https://arsastronomica.com/authors/)** · **[Browse by subject](https://arsastronomica.com/topics/)**
+**[Browse all 75 works](https://arsastronomica.com/works/)** · **[Browse the 43 authors](https://arsastronomica.com/authors/)** · **[Browse by subject](https://arsastronomica.com/topics/)**
 
 ## Highlights
 
@@ -27,6 +27,11 @@ Every work is published at one of three grades. **Reading grade** is a complete,
 
 ## Updates
 
+**2026-12-27**
+
+- Added the first volume of John Flamsteed's *Historia Coelestis Britannica* (1725): the first Astronomer Royal's observations at Greenwich from 1675 to 1689, made with the sextant and micrometer, with the earlier observations of William Gascoigne and William Crabtree.
+- New author page for Flamsteed.
+
 **2026-12-23**
 
 - Added *Ayil Meshulash* (the Gaon of Vilna, printed 1834), his treatise on geometry, found among his papers after his death.
@@ -41,12 +46,6 @@ Every work is published at one of three grades. **Reading grade** is a complete,
 - Added Willebrord Snellius's *Doctrinae Triangulorum Canonicae* (1627), his textbook of trigonometry, published after his death by Martinus Hortensius.
 - Added the Paris Observatory's *Observations* for 1859 (Urbain Le Verrier, 1861), the French counterpart of the Greenwich volume for the same year.
 - New author pages for Fracastoro and Le Verrier.
-
-**2026-12-17**
-
-- Added the *De Scientia Stellarum* of al-Battānī (d. 929), the astronomical handbook that corrected Ptolemy from new observations and, in Latin as "Albategnius", was cited from Regiomontanus to Copernicus.
-- Added the *Megillat HaMegalleh* (Abraham bar Ḥiyya, 1120s), which asks when the redemption of Israel will come and reads its history twice, through Scripture and through the planetary conjunctions.
-- Added the Greenwich *Observations* for 1859 (George Biddell Airy, 1861), the Transit Circle and Reflex Zenith Tube sections, as a transcription of the English original.
 
 [Earlier updates](https://arsastronomica.com/updates/)
 

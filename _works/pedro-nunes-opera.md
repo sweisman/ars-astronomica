@@ -22,7 +22,8 @@ topics:
   - title: "Navigation and Geography"
     url: "/topics/navigation-and-geography/"
 footnotes: "https://books.arsastronomica.com/Pedro_Nunes_Opera_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Internet Archive — bub_gb_N7WJTq-MwDQC"
 source_url: "https://archive.org/details/bub_gb_N7WJTq-MwDQC"
 citation_meta:
@@ -57,7 +58,7 @@ ever reaching it. The line was later named the loxodrome. From this follows his
 critique of the plane chart, which draws such a course as a straight line and so
 misrepresents both the distance sailed and the landfall.
 
-The annotations on Peurbach's *Theoricae novae planetarum* take up the standard
+The annotations on Peuerbach's *Theoricae novae planetarum* take up the standard
 university textbook of planetary theory and work through its constructions,
 correcting and extending as they go.
 
@@ -89,7 +90,7 @@ latitude from the meridian altitudes of the Sun and stars, with the methods of
 Peter Apian and Jacob Ziegler examined, the Sun's relation to the zenith at
 different places, an instrument giving chords and sines without tables, and the
 distance between two places from their latitudes and longitudes. The
-annotations on Peurbach go planet by planet: the Sun, the Moon, Mars, Jupiter
+annotations on Peuerbach go planet by planet: the Sun, the Moon, Mars, Jupiter
 and Saturn, Venus and Mercury. *De erratis Orontii Finaei* refutes Finé's
 mean proportionals, quadrature and trisection, and his descriptions of the
 nocturnal dial and of horizontal and vertical sundials. *De crepusculis*, in two

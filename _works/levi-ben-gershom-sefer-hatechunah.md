@@ -21,7 +21,7 @@ topics:
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Levi_ben_Gershom_Sefer_HaTechunah_Footnotes.pdf"
 grade: "reading"
-source_title: "Gallica / BnF — MS Hébreu 724, ff. 1r–257v"
+source_title: "Gallica, Bibliothèque nationale de France, Hébreu 724 — ff. 1r–257v"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b10544205n"
 more_by_author:
   - title: "Milchamot HaShem"

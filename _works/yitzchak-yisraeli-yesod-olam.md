@@ -23,7 +23,7 @@ topics:
     url: "/topics/medieval-hebrew-astronomy/"
 footnotes: "https://books.arsastronomica.com/Yitzchak_Yisraeli_Yesod_Olam_Footnotes.pdf"
 grade: "reading"
-source_title: "Digital Bodleian — MS. Huntington 299"
+source_title: "Digital Bodleian, University of Oxford, MS. Huntington 299"
 source_url: "https://digital.bodleian.ox.ac.uk/objects/aa14af19-443e-4f76-99da-7f3a4cd067a0/"
 citation_meta:
   - name: "citation_title"

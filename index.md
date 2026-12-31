@@ -12,7 +12,7 @@ A scholarly imprint producing first English translations of historical Hebrew an
 
 These texts span centuries, and most have never appeared in English. One -- Gersonides' 136-chapter mathematical astronomy -- was never printed and survives only in manuscript. They cite and answer one another, addressing the same cosmological questions, yet until now no one could read them side by side in a single language.
 
-**[Browse all 75 works](/works/)** · **[Browse the 43 authors](/authors/)** · **[Browse by subject](/topics/)**
+**[Browse all 76 works](/works/)** · **[Browse the 43 authors](/authors/)** · **[Browse by subject](/topics/)**
 
 ## Highlights
 
@@ -29,11 +29,16 @@ These texts span centuries, and most have never appeared in English. One -- Gers
 
 Every text is translated in full into fluent modern English -- nothing dropped, summarized, or invented -- with technical vocabulary anchored to its modern equivalents and mathematical content reproduced cell by cell and degree by degree. The PDFs are prepublication texts; the diagrams are still in progress.
 
-Every work is published at one of three grades. **Reading grade** is a complete, readable translation, good enough to work from and to read for pleasure; check the original before quoting a number, a name or an exact phrase. **Citation grade** adds a clause-by-clause comparison of the whole translation with a transcription of the page, and is suitable for quotation with a page reference: twenty-one works are there, each marked in the corpus. **Full citation grade** adds a complete second transcription by independent readers: the Vilna Gaon's *Ayil Meshulash* and Gemma Frisius's *Libellus de locorum describendorum ratione* are the first. Quality is measured rather than asserted -- about one defect per thousand words on good Latin print even at reading grade, and some nine thousand numerals verified across Clavius's tables with essentially no misreadings.
+Every work is published at one of three grades. **Reading grade** is a complete, readable translation, good enough to work from and to read for pleasure; check the original before quoting a number, a name or an exact phrase. **Citation grade** adds a clause-by-clause comparison of the whole translation with a transcription of the page, and is suitable for quotation with a page reference: twenty-three works are there, each marked in the corpus. **Full citation grade** adds a complete second transcription by independent readers: four works have reached it, among them the Vilna Gaon's *Ayil Meshulash* and the *Mishnat HaMiddot*, the earliest Hebrew geometry. Quality is measured rather than asserted -- about one defect per thousand words on good Latin print even at reading grade, and some nine thousand numerals verified across Clavius's tables with essentially no misreadings.
 
 [Read more about how the translations are made](https://arsastronomica.com/about/).
 
 ## Updates
+
+**2026-12-31**
+
+- Added two unprinted works by Moses Almosnino of Salonika, from a single manuscript: *Bet Elohim* (c. 1546), his commentary on Sacrobosco's *Sphere*, with the earliest mention of America in Jewish literature, and *Sha'ar HaShamayim* (1546), Peuerbach's *New Theories of the Planets* in Hebrew with his commentary.
+- New author page for Almosnino.
 
 **2026-12-27**
 
@@ -46,14 +51,6 @@ Every work is published at one of three grades. **Reading grade** is a complete,
 - Added the *Libellus de Locorum Describendorum Ratione* (Gemma Frisius, 1533), the first printed account of triangulation as a method of mapping.
 - New author pages for the Vilna Gaon and Gemma Frisius.
 - A new, stricter **full citation grade**, in which every page is transcribed a second time by independent readers; *Ayil Meshulash* and the *Libellus* are the first two works to reach it. Eleven more works are now marked citation grade, bringing that grade to nineteen. [What the grades mean](https://arsastronomica.com/about/#three-grades).
-
-**2026-12-21**
-
-- Added the *Homocentrica* (Girolamo Fracastoro, 1538), which explains the motions of the heavens with spheres that all share the earth's centre, without eccentrics or epicycles, together with his *De causis criticorum dierum*.
-- Added Pierre Gassendi's *De Motu Impresso a Motore Translato* (1642), two letters on the stones dropped from the mast of a moving galley at Marseille, and what they mean for the motion of the Earth.
-- Added Willebrord Snellius's *Doctrinae Triangulorum Canonicae* (1627), his textbook of trigonometry, published after his death by Martinus Hortensius.
-- Added the Paris Observatory's *Observations* for 1859 (Urbain Le Verrier, 1861), the French counterpart of the Greenwich volume for the same year.
-- New author pages for Fracastoro and Le Verrier.
 
 [Earlier updates](https://arsastronomica.com/updates/)
 

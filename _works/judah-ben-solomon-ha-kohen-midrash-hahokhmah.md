@@ -22,7 +22,8 @@ topics:
 redirect_from:
   - "/works/judah-ben-solomon-ha-kohen-midrash-ha-hokhmah/"
 footnotes: "https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "NLI Ktiv Palatina partner collection — DocId PNX_MANUSCRIPTS990000837360205171-1"
 source_url: "https://iiif.nli.org.il/IIIFv21/990000837360205171/manifest"
 citation_meta:
@@ -115,6 +116,10 @@ places rather than silently choosing.
 
 ## From the translation
 
-> And if you wish to refer the form of the resemblance back to father or to mother: if [the offspring] was male and resembles the father, it is because of the strength of the man's seed, an extra strength in forming it; and likewise if it was female and resembles the mother. [Margin: יתירה ("extra")] But if it was a male resembling the mother, or a female resembling the father — [this is] only because the nature did not proceed as [it should for] that which is the man's seed; rather the female's seed prevailed [over it] in one of its accidents, and that accident is the resemblance. And its formation will not be in vain, but proceeds in accordance with nature.
+> Every animal that has blood has a heart, a *tarpesha*, the three kinds of intestines, a lung, a windpipe and a gullet, except for the fish. Some of the animals that have blood have a gall and some do not. Aristotle forgot to mention one more kind that has no gall, and that is the dove, as the Sages of blessed memory mentioned in the *Yerushalmi*. So too I heard from the mouth of my teacher Rabbeinu Meir HaLevi, of saintly blessed memory.
+>
+> It is possible for the lung to be found or to be lacking within one and the same kind of animal, such as the mouse, for some mice have a lung and some do not. And even within one kind it will be large, and small in some individuals, as in sheep and in the human kind.
+>
+> Why is it not found in some animals? Because the food of that animal is cold and moist, or because its body is hot like gall, so that it has no need of it. And why is it large in some animals? Because heat and dryness dominate its temperament, and therefore more of this residue is found in it. In some animals the gall is on the liver, and in some it hangs on the intestines, as in fish.
 
 [Read the whole translation (PDF)](https://books.arsastronomica.com/Judah_ben_Solomon_ha-Kohen_Midrash_HaHokhmah.pdf)

@@ -22,7 +22,8 @@ topics:
   - title: "The Moon and Eclipses"
     url: "/topics/the-moon-and-eclipses/"
 footnotes: "https://books.arsastronomica.com/Isaac_ibn_al-Ahdab_Orah_Selulah_Footnotes.pdf"
-grade: "reading"
+grade: "citation-full"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Gallica / BnF — Hébreu 1086"
 source_url: "https://gallica.bnf.fr/ark:/12148/btv1b105395090"
 more_by_author:
@@ -69,8 +70,8 @@ smoothed road through it.
 ## Contents
 
 In the preface, ibn al-Aḥdab says he made the tables at a friend's request,
-relying on the tables of al-Battānī and fitting his own to the tables used in
-Toledo. Nine gates of canons follow. The first names what
+relying on the tables of al-Battānī and fitting his own to the tables known in
+the city of Tunis. Nine gates of canons follow. The first names what
 every user must know: the ranks of the sexagesimal numbers, how to add and
 subtract them, and how to read the tables. The second sets the tables on the
 meridian of the West, with each day running from noon to noon. The third to

@@ -22,7 +22,8 @@ topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Internet Archive — gri_tychonisbrah00brah"
 source_url: "https://archive.org/details/gri_tychonisbrah00brah"
 more_by_author:
@@ -124,8 +125,8 @@ Brahe's preface to the Emperor Rudolf II, and a commendatory poem to the author.
 
 ## From the translation
 
-> Astronomy is the most ancient of the sciences, granted by God to the human race ever since Adam, the first-formed man, and by far the most excellent — excellent precisely in the degree to which the heavenly and sublime things surpass these earthly and inferior ones. This divine astronomy, I say, takes its origin from the very evidence of the eyes, as men observe the ever-shifting vicissitudes of the stars; and so, from the earliest creation of the world, it has long exercised the talents and genius of the most outstanding men in the pursuit of things beyond ordinary reach. So great, indeed, is the majesty of God, the Best and thrice-Greatest, that the wisdom of his works can be exhausted by none of his creatures.
+> Astronomy is a most ancient science, granted from heaven to the human race ever since Adam, the first man formed, and by far the most excellent, inasmuch, that is, as heavenly and lofty things surpass these earthly and lower ones. This divine Astronomy, I say, in its outward part draws its origin from the very sense of sight, as the eyes notice the wide-wandering changes of the stars, and for a long time, ever since the creation of things, it has wearied both the spirits and the intellects of the most outstanding men. So great indeed is the majesty of God, the Best and thrice Greatest, that the wisdom of His works can be exhausted by no creatures.
 >
-> Since mere ocular inspection could not grasp, with the subtlety and accuracy the task demanded, all the mysteries of that theater of the heavens — so far beyond our wonder — together with their intricate apparent variations, craftsmen in every age devised aids and instruments to assist the sight in perceiving the hidden motions of the stars. To this purpose belong those famous columns which Josephus, the historian of Jewish affairs, reports that the descendants of Adam set up in Syria, inscribing upon them, for the sake of posterity, the knowledge they had discovered. Here belong too the Egyptians' — and other peoples' — towering and immensely costly pyramids, and many other structures built for this use by the most ancient kings: such as could once be seen in India, Syria, Arabia, Chaldaea, Ethiopia, and Egypt, and especially in the Alexandrian portico there, and elsewhere too in the surrounding regions, wherever men lived diligently intent upon the science of the stars.
+> But since the gaze of the eye alone could not grasp all those mysteries of the heavenly theatre, which is wonderful beyond measure, and its intricate apparent variations, with the fineness and accuracy that were needed, various masters of the art in every age devised means and instruments to help the sight in perceiving the hidden motions of the stars. From this come those columns which, as Josephus, the writer on Jewish history, reports, the descendants of Adam erected in Syria, and on which they inscribed their discoveries for posterity, to preserve their memory. To this belong the very lofty and very costly pyramids of the Egyptians and of other nations, and many other devices built for this use by the most ancient kings, such as were once to be seen in India, Syria, Arabia, Chaldea, Ethiopia and Egypt, there especially in the Alexandrian portico, and also elsewhere in the surrounding regions, where men lived who were diligently intent on the science of the stars.
 
 [Read the whole translation (PDF)](https://books.arsastronomica.com/Tycho_Brahe_Astronomiae_Instauratae_Mechanica.pdf)

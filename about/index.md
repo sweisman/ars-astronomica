@@ -25,7 +25,7 @@ Every work is published at one of three grades. A grade records how thoroughly t
 
 At every grade, what the page leaves in doubt is marked, not guessed. No grade is a promise that no error remains, and none means that a human scholar has reviewed every line. Where a point is critical, consult the original, which is linked from every work's page.
 
-Of the 74 works here, two are full citation grade: the Vilna Gaon's *Ayil Meshulash* and Gemma Frisius's *Libellus de locorum describendorum ratione*. Twenty-one are citation grade, and each is marked in [the corpus](/works/). The rest are reading grade and are offered as nothing more.
+Of the 76 works here, four are full citation grade: the Vilna Gaon's *Ayil Meshulash*, Gemma Frisius's *Libellus de locorum describendorum ratione*, the anonymous *Mishnat HaMiddot* and Isaac ibn al-Aḥdab's *Orah Selulah*. Twenty-three are citation grade, and each is marked in [the corpus](/works/). The rest are reading grade and are offered as nothing more.
 
 Eight of the citation-grade works were checked before the present method was settled, in a different way: each was read complete against its source, and a sample of whole pages was transcribed again independently and compared with the translation. They are the Maharal's *Be'er HaGolah*, David Gans's *Nechmad VeNa'im*, Riccioli's *Astronomia Reformata*, R. Chaim Vital's *Sefer HaTechunah*, Tycho Brahe's *Astronomiae Instauratae Progymnasmata* and *De Mundi Aetherei Recentioribus Phaenomenis*, Scheiner's *Rosa Ursina sive Sol* and Longomontanus's *Astronomia Danica*. The front matter of every PDF states which checks it received.
 
@@ -54,7 +54,7 @@ Even reading grade is a solid text. Sampled checks of reading-grade work have fo
 
 Most of the difference between those figures comes from the scans, not the languages. A greyscale scan keeps a faint impression; a one-bit scan can erase it. Once the image has lost a letter, no later step can recover it. The Hebrew figure is a floor set by the digitization, not a verdict on Hebrew.
 
-The two full-citation-grade books show what the first transcription is worth when every page is read a second time. In the short Latin book, printed in clear roman type, the second reading found no misread word or number. In *Ayil Meshulash*, a Hebrew book of 59,000 words printed in worn type, the second reading and a comparison with a second copy of the same printing found and corrected 68 misread words, letters or numbers: about one in every 900 words. In Hebrew type many letters look alike, and a worn letter easily passes for another, so these checks matter more there than they do for clear Latin print.
+The first two full-citation-grade books show what the first transcription is worth when every page is read a second time. In the short Latin book, printed in clear roman type, the second reading found no misread word or number. In *Ayil Meshulash*, a Hebrew book of 59,000 words printed in worn type, the second reading and a comparison with a second copy of the same printing found and corrected 68 misread words, letters or numbers: about one in every 900 words. In Hebrew type many letters look alike, and a worn letter easily passes for another, so these checks matter more there than they do for clear Latin print.
 
 Comparing every clause of the English with the transcription, as citation grade requires, finds something to correct in one to three clauses in a hundred. Most are small words dropped, such as "now" or "and"; in the Latin book, none came from misreading the page.
 
@@ -88,7 +88,7 @@ The four meaning-changing defects are the argument for reading everything rather
 
 That book was translated from a fully digitized Hebrew text rather than from page images, so none of its defects began as a misread scan. It measures something different from the table above: what survives translation when the source text is not in doubt.
 
-The result, at citation grade and above, is a text whose remaining uncertainties are written down rather than assumed absent. Twenty-three works have now reached that standard. The pipeline makes the first English text cheap enough that the final check is the affordable part.
+The result, at citation grade and above, is a text whose remaining uncertainties are written down rather than assumed absent. Twenty-seven works have now reached that standard. The pipeline makes the first English text cheap enough that the final check is the affordable part.
 
 ## Fidelity and readability
 

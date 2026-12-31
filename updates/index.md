@@ -9,6 +9,11 @@ permalink: /updates/
 
 # Updates
 
+**2026-12-31**
+
+- Added two unprinted works by Moses Almosnino of Salonika, from a single manuscript: *Bet Elohim* (c. 1546), his commentary on Sacrobosco's *Sphere*, with the earliest mention of America in Jewish literature, and *Sha'ar HaShamayim* (1546), Peuerbach's *New Theories of the Planets* in Hebrew with his commentary.
+- New author page for Almosnino.
+
 **2026-12-27**
 
 - Added the first volume of John Flamsteed's *Historia Coelestis Britannica* (1725): the first Astronomer Royal's observations at Greenwich from 1675 to 1689, made with the sextant and micrometer, with the earlier observations of William Gascoigne and William Crabtree.
@@ -21,6 +26,9 @@ permalink: /updates/
 - New author pages for the Vilna Gaon and Gemma Frisius.
 - A new, stricter **full citation grade**, in which every page is transcribed a second time by independent readers; *Ayil Meshulash* and the *Libellus* are the first two works to reach it. Eleven more works are now marked citation grade, bringing that grade to nineteen. [What the grades mean](https://arsastronomica.com/about/#three-grades).
 
+<!-- The most recent entries live in the README and are spliced in above
+     this archive by publish.py. Age an entry out by moving it here. -->
+
 **2026-12-21**
 
 - Added the *Homocentrica* (Girolamo Fracastoro, 1538), which explains the motions of the heavens with spheres that all share the earth's centre, without eccentrics or epicycles, together with his *De causis criticorum dierum*.
@@ -28,9 +36,6 @@ permalink: /updates/
 - Added Willebrord Snellius's *Doctrinae Triangulorum Canonicae* (1627), his textbook of trigonometry, published after his death by Martinus Hortensius.
 - Added the Paris Observatory's *Observations* for 1859 (Urbain Le Verrier, 1861), the French counterpart of the Greenwich volume for the same year.
 - New author pages for Fracastoro and Le Verrier.
-
-<!-- The most recent entries live in the README and are spliced in above
-     this archive by publish.py. Age an entry out by moving it here. -->
 
 **2026-12-17**
 

@@ -26,7 +26,8 @@ topics:
 redirect_from:
   - "/works/avraham-bar-hiyya-ha-nasi-cheshbon-mahalechot-ha-kochavim/"
 footnotes: "https://books.arsastronomica.com/Avraham_bar_Hiyya_ha-Nasi_Cheshbon_Mahalechot_HaKochavim_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "HebrewBooks.org — ID 22072"
 source_url: "https://hebrewbooks.org/22072"
 more_by_author:

@@ -20,7 +20,8 @@ topics:
   - title: "Tycho Brahe and His Circle"
     url: "/topics/tycho-brahe-and-his-circle/"
 footnotes: "https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita_Footnotes.pdf"
-grade: "reading"
+grade: "citation"
+grade_url: "https://arsastronomica.com/about/#three-grades"
 source_title: "Internet Archive — den-kbd-pil-130018157889-001"
 source_url: "https://archive.org/details/den-kbd-pil-130018157889-001"
 more_by_author:
@@ -106,6 +107,7 @@ also in this corpus.
 
 ## From the translation
 
-> Otto Brahe was lord of Knudstorp [Knutstorp], a hereditary fief situated in Scania [Skåne], beyond the shore of the Baltic, not far from Helsingborg. While he was living there, he took Beate Bille to wife, and by her he had ten children, five of them sons and five daughters. He himself recorded them, born in this order, in his private papers: Elizabeth, Tycho, Steno, Marina, Axelia, Margareta, Christiana, Georgius [Jørgen], Canutus [Knud], Sophia. From this it follows that Tycho was the firstborn of the sons — something he himself testified more than once, and which he noted in particular about himself, in the elegy he composed on his departure from Denmark, in this couplet:
+> VERY illustrious among the Danes is the family called Braha, or the family of the Brahes. It is said to have come originally from Sweden, where a branch, that of the Counts Brahe, flourishes even now; whereas in Denmark no distinction of Counts, Marquises and Dukes is observed. Tycho, then, who drew his origin from this stock, the one among the Danes, had as his father Otto Brahe, who was born of another Tycho and of Sophie Rud. That Tycho, the grandfather of ours, was the son of Axel Brahe and Maren Lange; and Sophie, his wife, was the daughter of Jørgen Rud and Kirstine Rosenkrantz. As for his mother, she was Beata Bille, born of Claus and Lisbeth Ulfstand. Now Claus was
+> the son of Steen and Margrethe Rønnow, while Lisbeth was the daughter of Jens and Margrethe Trolle. The names of these families can be read, set beside their coats of arms, on the arch under which Tycho's portrait is placed (engraved in copper, that is) in some of his Works. On the very columns that support the arch, the families of his great-great-grandfathers [Abanorum] [recte: Abauorum] and of his great-great-grandmothers [Abauiarum] alike are also shown; but the individual names of those men, as of those women, are not equally well known to us.
 
 [Read the whole translation (PDF)](https://books.arsastronomica.com/Pierre_Gassendi_Tychonis_Brahei_Vita.pdf)
